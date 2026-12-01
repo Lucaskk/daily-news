@@ -1,7 +1,7 @@
 ---
 title: "科技產品新聞最近 14 天比對表"
 type: product-news-ledger-recent
-updated: 2026-11-30
+updated: 2026-12-01
 status: generated
 tags: [daily-news, tech-products, deduplication, recent]
 ---
@@ -10,12 +10,14 @@ tags: [daily-news, tech-products, deduplication, recent]
 
 本檔只整理產製日前 14 天的日報，可完整讀取做去重確認；不搜尋更早日報、完整歷史表或來源筆記。實際發布窗仍以當日研究截點與來源筆記判定。
 
-- 掃描日報：13 份。
-- 最近 14 天項目：33 則。
-- 日報日期範圍：2026-11-18 至 2026-11-30。
+- 掃描日報：14 份。
+- 最近 14 天項目：35 則。
+- 日報日期範圍：2026-11-18 至 2026-12-01。
 
 | 公司 | 產品 | 更新內容 | 發佈時間 | 收錄日期 | 狀態 | 來源網址 | 比對鍵 |
 |---|---|---|---|---|---|---|---|
+| Microsoft | Decision-1.1 正式開放 | Microsoft-Decision-1.1 正式開放，新增影像輸入 | 2026-11-17（來源日期） | 2026-12-01 | 首次收錄 | https://commandline.microsoft.com/microsoft-decision-model-ga/ | d1a68f24637a |
+| Amazon / AWS | 公布 Quick Docs、Sheets 與 Slides 的預覽時程 | AWS 公布 Quick Docs、Sheets 與 Slides 的預覽時程 | 2026-11-30（來源日期） | 2026-12-01 | 首次收錄 | https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work | 6be5442f97a1 |
 | RIVAL 上架女子運動社群 App，整合賽程與免費賽果預測 | RIVAL 上架女子運動社群 App | RIVAL 上架女子運動社群 App，整合賽程與免費賽果預測 | 2026-11-21（來源日期） | 2026-11-30 | 首次收錄 | https://www.prnewswire.com/news-releases/rival-launches-womens-sports-platform-to-redefine-how-fans-participate-connect-and-belong-302948235.html<br>https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/ | 63b33dde6dcd |
 | X | 青少年帳號家長監護 | X 推出青少年帳號家長監護，可限制使用時間與內容推薦 | 2026-11-26（來源日期） | 2026-11-29 | 首次收錄 | https://help.x.com/en/safety-and-security/parental-controls<br>https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/ | dda9c38ee3c9 |
 | 富士軟片 instax mini Evo | 2 在日本上市 | 富士軟片 instax mini Evo 2 在日本上市，先數位拍攝再選擇列印 | 2026-11-27（來源日期） | 2026-11-28 | 首次收錄 | https://www.fujifilm.com/jp/ja/news/list/14132 | 190da6d8a482 |
