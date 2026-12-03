@@ -1,7 +1,7 @@
 ---
 title: "科技產品新聞最近 14 天比對表"
 type: product-news-ledger-recent
-updated: 2026-12-01
+updated: 2026-12-02
 status: generated
 tags: [daily-news, tech-products, deduplication, recent]
 ---
@@ -11,11 +11,12 @@ tags: [daily-news, tech-products, deduplication, recent]
 本檔只整理產製日前 14 天的日報，可完整讀取做去重確認；不搜尋更早日報、完整歷史表或來源筆記。實際發布窗仍以當日研究截點與來源筆記判定。
 
 - 掃描日報：14 份。
-- 最近 14 天項目：35 則。
-- 日報日期範圍：2026-11-18 至 2026-12-01。
+- 最近 14 天項目：31 則。
+- 日報日期範圍：2026-11-19 至 2026-12-02。
 
 | 公司 | 產品 | 更新內容 | 發佈時間 | 收錄日期 | 狀態 | 來源網址 | 比對鍵 |
 |---|---|---|---|---|---|---|---|
+| Amazon / AWS | 權重模型 Ergo 正式在 Bedrock | Amazon 開放權重模型 Ergo 正式在 Bedrock 提供 | 2026-12-01（來源日期） | 2026-12-02 | 首次收錄 | https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/<br>https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html | 99ef2f006282 |
 | Microsoft | Decision-1.1 正式開放 | Microsoft-Decision-1.1 正式開放，新增影像輸入 | 2026-11-17（來源日期） | 2026-12-01 | 首次收錄 | https://commandline.microsoft.com/microsoft-decision-model-ga/ | d1a68f24637a |
 | Amazon / AWS | 公布 Quick Docs、Sheets 與 Slides 的預覽時程 | AWS 公布 Quick Docs、Sheets 與 Slides 的預覽時程 | 2026-11-30（來源日期） | 2026-12-01 | 首次收錄 | https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work | 6be5442f97a1 |
 | RIVAL 上架女子運動社群 App，整合賽程與免費賽果預測 | RIVAL 上架女子運動社群 App | RIVAL 上架女子運動社群 App，整合賽程與免費賽果預測 | 2026-11-21（來源日期） | 2026-11-30 | 首次收錄 | https://www.prnewswire.com/news-releases/rival-launches-womens-sports-platform-to-redefine-how-fans-participate-connect-and-belong-302948235.html<br>https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/ | 63b33dde6dcd |
@@ -46,8 +47,3 @@ tags: [daily-news, tech-products, deduplication, recent]
 | OpenAI | 核准機構申請使用兒少性剝削影像分類器 | OpenAI 開放核准機構申請使用兒少性剝削影像分類器 | 2026-11-16（官方發布日期） | 2026-11-20 | 首次收錄 | https://help.openai.com/en/articles/9624314-model-release-notes | a3f905333fe2 |
 | Google | Gemini 4 Neon | Google 發布 Gemini 4 Neon，分批開放付費 API 和 Gemini 應用 | 2026-11-18（官方發布日期） | 2026-11-20 | 首次收錄 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/ | 28a55ac246c5 |
 | Google | 開始推出 Gemini 記憶摘要 | Google 開始推出 Gemini 記憶摘要，讓使用者檢視及修改個人化資訊 | 2026-11-12 00:55:05（Asia/Taipei） | 2026-11-19 | 首次收錄 | https://support.google.com/gemini/answer/18617127?hl=en-MA<br>https://www.engadget.com/2315475/google-gemini-memory-summary-see-what-remembers-about-you/<br>https://www.tomsguide.com/ai/google-geminis-new-memory-summary-shows-what-it-remembers-about-you-and-lets-you-change-it-heres-how-you-can-use-it | 719dafb73a9d |
-| Panasonic | LUMIX SHX1 電影機 | Panasonic 發表 LUMIX SHX1 電影機，預計十二月起分區供應 | 2026-11-17（官方發布日期） | 2026-11-18 | 首次收錄 | https://news.panasonic.com/global/press/en261117-1 | 840fd650cfe8 |
-| OpenAI | GPT-6.2 Astra 與 Sol | OpenAI 發布 GPT-6.2 Astra 與 Sol | 2026-11-17（官方發布日期） | 2026-11-18 | 首次收錄 | https://openai.com/index/introducing-gpt-6-2-astra-sol/ | dc5a1ed20c3b |
-| OpenAI | ChatGPT for Sales | OpenAI 推出 ChatGPT for Sales，整合銷售流程與合作夥伴外掛 | 2026-11-17（官方發布日期） | 2026-11-18 | 首次收錄 | https://openai.com/index/introducing-chatgpt-for-sales/ | c4f6e156c726 |
-| Meta | 在土耳其與泰國測試獨立聊天 App Direct | Meta 在土耳其與泰國測試獨立聊天 App Direct | 2026-11-17 09:00:00（Asia/Taipei） | 2026-11-18 | 首次收錄 | https://about.fb.com/news/2026/11/introducing-direct-an-app-just-for-messaging/<br>https://www.engadget.com/2318452/meta-is-testing-direct-a-standalone-messaging-app-for-instagram/ | 3f68f98c9564 |
-| Anthropic | Claude Sheets 與 Whiteboards 測試版 | Anthropic 推出 Claude Sheets 與 Whiteboards 測試版，Claude Data 正式供應 | 2026-11-10（官方發布日期） | 2026-11-18 | 首次收錄 | https://claude.com/resources/articles/sheets-whiteboards-data | 661655232398 |

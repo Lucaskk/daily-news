@@ -1,0 +1,131 @@
+{
+  "images": {
+    "7": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0ff2a00d955-1796207264.jpg?resize=1920%2C1440",
+      "alt": "加薩暴雨後的臨時營地",
+      "caption": "加薩暴雨後的臨時營地",
+      "credit": "半島電視台／美聯社",
+      "source_url": "https://www.aljazeera.com/amp/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak",
+      "original_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0ff2a00d955-1796207264.jpg?resize=1920%2C1440",
+      "rights": "媒體預覽圖，僅連結；未下載重新託管。"
+    },
+    "t1": {
+      "src": "assets/gemini.png",
+      "alt": "Gemini 4 Live 與 Live Translate 官方公告圖",
+      "caption": "Gemini 4 Live 與 Live Translate 官方公告圖",
+      "credit": "Google",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "original_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+      "rights": "官方新聞稿素材，註明出處。"
+    },
+    "t2": {
+      "src": "assets/android.png",
+      "alt": "Android 12 月更新官方公告圖",
+      "caption": "Android 12 月更新官方公告圖",
+      "credit": "Google",
+      "source_url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+      "original_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_header_and_social_share_image_2784x1566.width-1300.png",
+      "rights": "官方新聞稿素材，註明出處。"
+    },
+    "t3": {
+      "src": "assets/aerial-sense.jpg",
+      "alt": "NVIDIA 無線感知與 Physical AI 公告示意圖",
+      "caption": "NVIDIA 無線感知與 Physical AI 公告示意圖",
+      "credit": "NVIDIA",
+      "source_url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "original_url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/NVIDIA-Wireless-Networks-Physical-AI-1280x720.jpg",
+      "rights": "官方新聞稿素材，註明出處。"
+    },
+    "t4": {
+      "src": "assets/fujifilm.jpg",
+      "alt": "FUJIFILM X-T6 官方產品照",
+      "caption": "FUJIFILM X-T6 官方產品照",
+      "credit": "FUJIFILM",
+      "source_url": "https://www.fujifilm.com/jp/en/news/hq/14248",
+      "original_url": "https://asset.fujifilm.com/www/jp/files/2026-12/0b1e2772d9204c3a72f4627cb2505bd7/news_14248_01.jpg",
+      "rights": "官方新聞稿素材，註明出處。"
+    }
+  },
+  "image_audit": {
+    "1": {
+      "checked_url": "https://apnews.com/article/5f9fcd99992f6305a0a738c6a37637cc",
+      "status": "cover_card",
+      "reason": "source_blocked",
+      "note": "直接查驗美聯社原文頁得到 HTTP 403；可取得通訊稿文字，未取得可驗證的原文預覽圖。"
+    },
+    "2": {
+      "checked_url": "https://apnews.com/article/26580317d2bd9f68709ebd09b1634b0a",
+      "status": "cover_card",
+      "reason": "source_blocked",
+      "note": "直接查驗美聯社原文頁得到 HTTP 403；可取得通訊稿文字，未取得可驗證的原文預覽圖。"
+    },
+    "3": {
+      "checked_url": "https://apnews.com/article/51875c3eaf00c36b7ec17e75d6cc60e4",
+      "status": "cover_card",
+      "reason": "source_blocked",
+      "note": "直接查驗美聯社原文頁得到 HTTP 403；可取得通訊稿文字，未取得可驗證的原文預覽圖。"
+    },
+    "4": {
+      "checked_url": "https://apnews.com/article/846ef3c9c20a771d0ebff57d53e177f9",
+      "status": "cover_card",
+      "reason": "source_blocked",
+      "note": "直接查驗美聯社原文頁得到 HTTP 403；可取得通訊稿文字，未取得可驗證的原文預覽圖。"
+    },
+    "5": {
+      "checked_url": "https://apnews.com/article/74696c454ff70edffadb6aaa49aa5200",
+      "status": "cover_card",
+      "reason": "source_blocked",
+      "note": "直接查驗美聯社原文頁得到 HTTP 403；可取得通訊稿文字，未取得可驗證的原文預覽圖。"
+    },
+    "6": {
+      "checked_url": "https://apnews.com/article/2b1424601a63d82aa4b6da5ab58cc510",
+      "status": "cover_card",
+      "reason": "source_blocked",
+      "note": "直接查驗美聯社原文頁得到 HTTP 403；可取得通訊稿文字，未取得可驗證的原文預覽圖。"
+    },
+    "7": {
+      "checked_url": "https://www.aljazeera.com/amp/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak",
+      "status": "link_preview"
+    },
+    "8": {
+      "checked_url": "https://apnews.com/article/698d20b45b9e69b0f443e7fbdf65068d",
+      "status": "cover_card",
+      "reason": "source_blocked",
+      "note": "直接查驗美聯社原文頁得到 HTTP 403；可取得通訊稿文字，未取得可驗證的原文預覽圖。"
+    },
+    "9": {
+      "checked_url": "https://apnews.com/article/19bcc80c8319ee53f42fb07ae51068c5",
+      "status": "cover_card",
+      "reason": "source_blocked",
+      "note": "直接查驗美聯社原文頁得到 HTTP 403；可取得通訊稿文字，未取得可驗證的原文預覽圖。"
+    },
+    "10": {
+      "checked_url": "https://apnews.com/article/c1173ba9d2de1ad739902e9b68c62b5e",
+      "status": "cover_card",
+      "reason": "source_blocked",
+      "note": "直接查驗美聯社原文頁得到 HTTP 403；可取得通訊稿文字，未取得可驗證的原文預覽圖。"
+    },
+    "t1": {
+      "checked_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "status": "official_asset"
+    },
+    "t2": {
+      "checked_url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+      "status": "official_asset"
+    },
+    "t3": {
+      "checked_url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "status": "official_asset"
+    },
+    "t4": {
+      "checked_url": "https://www.fujifilm.com/jp/en/news/hq/14248",
+      "status": "official_asset"
+    },
+    "t5": {
+      "checked_url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+      "status": "cover_card",
+      "reason": "not_relevant",
+      "note": "官方文章首圖展示 DGX Spark／Station，不以不同系列裝置代替 RTX Spark 筆電。"
+    }
+  }
+}
