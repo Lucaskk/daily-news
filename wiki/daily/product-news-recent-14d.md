@@ -1,7 +1,7 @@
 ---
 title: "科技產品新聞最近 14 天比對表"
 type: product-news-ledger-recent
-updated: 2026-12-02
+updated: 2026-12-03
 status: generated
 tags: [daily-news, tech-products, deduplication, recent]
 ---
@@ -11,11 +11,16 @@ tags: [daily-news, tech-products, deduplication, recent]
 本檔只整理產製日前 14 天的日報，可完整讀取做去重確認；不搜尋更早日報、完整歷史表或來源筆記。實際發布窗仍以當日研究截點與來源筆記判定。
 
 - 掃描日報：14 份。
-- 最近 14 天項目：31 則。
-- 日報日期範圍：2026-11-19 至 2026-12-02。
+- 最近 14 天項目：35 則。
+- 日報日期範圍：2026-11-20 至 2026-12-03。
 
 | 公司 | 產品 | 更新內容 | 發佈時間 | 收錄日期 | 狀態 | 來源網址 | 比對鍵 |
 |---|---|---|---|---|---|---|---|
+| 富士 | 富士發表 X-T6 無反相機 | 富士發表 X-T6 無反相機，換用第六代感光元件與處理器 | 2026-12-02（來源日期） | 2026-12-03 | 首次收錄 | https://www.fujifilm.com/jp/en/news/hq/14248<br>https://newsroom-us.fujifilm.com/press-releases/press-release-details/2026/Where-Tradition-Moves-Forward-Fujifilm-Introduces-FUJIFILM-X-T6-Mirrorless-Digital-Camera/default.aspx | 0fdb825bdaed |
+| NVIDIA | 公布 Aerial Sense 開源無線感知工具組 | NVIDIA 公布 Aerial Sense 開源無線感知工具組 | 2026-12-01（來源日期） | 2026-12-03 | 首次收錄 | https://blogs.nvidia.com/blog/wireless-networks-physical-ai/ | 20fe3402561a |
+| NVIDIA | RTX Spark | NVIDIA RTX Spark 開放試用 Ubuntu 與 Omarchy | 2026-12-01（來源日期） | 2026-12-03 | 首次收錄 | https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/#linux-experimental-distributions-now-available-on-nvidia-rtx-spark-systems | 64146f748b72 |
+| Google | Gemini 4 Live 與 Live Translate 即時語音模型 | Google 推出 Gemini 4 Live 與 Live Translate 即時語音模型 | 2026-12-02（來源日期） | 2026-12-03 | 首次收錄 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/ | bfaab8af2818 |
+| Google | Android 12 月更新擴大碰觸分享與手語轉錄 | Android 12 月更新擴大碰觸分享與手語轉錄 | 2026-12-01（來源日期） | 2026-12-03 | 首次收錄 | https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/ | e9beb64b5b05 |
 | Amazon / AWS | 權重模型 Ergo 正式在 Bedrock | Amazon 開放權重模型 Ergo 正式在 Bedrock 提供 | 2026-12-01（來源日期） | 2026-12-02 | 首次收錄 | https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/<br>https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html | 99ef2f006282 |
 | Microsoft | Decision-1.1 正式開放 | Microsoft-Decision-1.1 正式開放，新增影像輸入 | 2026-11-17（來源日期） | 2026-12-01 | 首次收錄 | https://commandline.microsoft.com/microsoft-decision-model-ga/ | d1a68f24637a |
 | Amazon / AWS | 公布 Quick Docs、Sheets 與 Slides 的預覽時程 | AWS 公布 Quick Docs、Sheets 與 Slides 的預覽時程 | 2026-11-30（來源日期） | 2026-12-01 | 首次收錄 | https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work | 6be5442f97a1 |
@@ -46,4 +51,3 @@ tags: [daily-news, tech-products, deduplication, recent]
 | Google | 三星與 Google 的 Gemini 智慧眼鏡開放預購 | 三星與 Google 的 Gemini 智慧眼鏡開放預購，公布十二月上市計畫 | 2026-11-12（官方發布日期） | 2026-11-20 | 首次收錄 | https://samsungmobilepress.com/articles/samsung-intelligent-eyewear-december-release-smarter-way-see-world | f172be3dc78c |
 | OpenAI | 核准機構申請使用兒少性剝削影像分類器 | OpenAI 開放核准機構申請使用兒少性剝削影像分類器 | 2026-11-16（官方發布日期） | 2026-11-20 | 首次收錄 | https://help.openai.com/en/articles/9624314-model-release-notes | a3f905333fe2 |
 | Google | Gemini 4 Neon | Google 發布 Gemini 4 Neon，分批開放付費 API 和 Gemini 應用 | 2026-11-18（官方發布日期） | 2026-11-20 | 首次收錄 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/ | 28a55ac246c5 |
-| Google | 開始推出 Gemini 記憶摘要 | Google 開始推出 Gemini 記憶摘要，讓使用者檢視及修改個人化資訊 | 2026-11-12 00:55:05（Asia/Taipei） | 2026-11-19 | 首次收錄 | https://support.google.com/gemini/answer/18617127?hl=en-MA<br>https://www.engadget.com/2315475/google-gemini-memory-summary-see-what-remembers-about-you/<br>https://www.tomsguide.com/ai/google-geminis-new-memory-summary-shows-what-it-remembers-about-you-and-lets-you-change-it-heres-how-you-can-use-it | 719dafb73a9d |
