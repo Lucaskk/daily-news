@@ -1,7 +1,7 @@
 ---
 title: "科技產品新聞最近 14 天比對表"
 type: product-news-ledger-recent
-updated: 2026-12-03
+updated: 2026-12-04
 status: generated
 tags: [daily-news, tech-products, deduplication, recent]
 ---
@@ -11,11 +11,16 @@ tags: [daily-news, tech-products, deduplication, recent]
 本檔只整理產製日前 14 天的日報，可完整讀取做去重確認；不搜尋更早日報、完整歷史表或來源筆記。實際發布窗仍以當日研究截點與來源筆記判定。
 
 - 掃描日報：14 份。
-- 最近 14 天項目：35 則。
-- 日報日期範圍：2026-11-20 至 2026-12-03。
+- 最近 14 天項目：37 則。
+- 日報日期範圍：2026-11-21 至 2026-12-04。
 
 | 公司 | 產品 | 更新內容 | 發佈時間 | 收錄日期 | 狀態 | 來源網址 | 比對鍵 |
 |---|---|---|---|---|---|---|---|
+| Microsoft | Xbox | Xbox 開放合資格開發者將零售主機用作開發機 | 2026-12-02（來源日期） | 2026-12-04 | 首次收錄 | https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/<br>https://www.cool3c.com/article/254556 | 30b9ec1e9597 |
+| SEMI 統計第三季全球半導體設備帳單額增加 45% | SEMI 統計第三季全球半導體設備帳單額增加 45% | SEMI 統計第三季全球半導體設備帳單額增加 45% | 2026-12-04 07:01:00（Asia/Taipei） | 2026-12-04 | 首次收錄 | https://www.prnewswire.com/news-releases/global-semiconductor-equipment-billings-increased-45-year-over-year-in-q3-2026-semi-reports-302957191.html | 091cf07345ed |
+| GitHub | Issues | GitHub Issues 開放試用新版時間軸，另設完整活動面板 | 2026-12-04 04:26:56（Asia/Taipei） | 2026-12-04 | 首次收錄 | https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/ | 815acdffab04 |
+| GitHub | Copilot 程式碼審查加入套件漏洞與授權檢查 | GitHub Copilot 程式碼審查加入套件漏洞與授權檢查 | 2026-12-04 07:47:58（Asia/Taipei） | 2026-12-04 | 首次收錄 | https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/ | 62ab1b5e2158 |
+| Baseten | 籌得 30 億美元 | Baseten 宣布籌得 30 億美元，最新一批融資估值達 300 億美元 | 2026-12-04 00:00:00（Asia/Taipei） | 2026-12-04 | 首次收錄 | https://www.globenewswire.com/fr/news-release/2026/12/03/3415029/0/en/baseten-raises-3-billion-to-help-companies-build-durable-intelligence.html<br>https://news.bloomberglaw.com/capital-markets/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai | 830f107c9157 |
 | 富士 | 富士發表 X-T6 無反相機 | 富士發表 X-T6 無反相機，換用第六代感光元件與處理器 | 2026-12-02（來源日期） | 2026-12-03 | 首次收錄 | https://www.fujifilm.com/jp/en/news/hq/14248<br>https://newsroom-us.fujifilm.com/press-releases/press-release-details/2026/Where-Tradition-Moves-Forward-Fujifilm-Introduces-FUJIFILM-X-T6-Mirrorless-Digital-Camera/default.aspx | 0fdb825bdaed |
 | NVIDIA | 公布 Aerial Sense 開源無線感知工具組 | NVIDIA 公布 Aerial Sense 開源無線感知工具組 | 2026-12-01（來源日期） | 2026-12-03 | 首次收錄 | https://blogs.nvidia.com/blog/wireless-networks-physical-ai/ | 20fe3402561a |
 | NVIDIA | RTX Spark | NVIDIA RTX Spark 開放試用 Ubuntu 與 Omarchy | 2026-12-01（來源日期） | 2026-12-03 | 首次收錄 | https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/#linux-experimental-distributions-now-available-on-nvidia-rtx-spark-systems | 64146f748b72 |
@@ -48,6 +53,3 @@ tags: [daily-news, tech-products, deduplication, recent]
 | Rockstar 正式 | Rockstar 正式推出《Grand Theft Auto VI》家用主機版 | Rockstar 正式推出《Grand Theft Auto VI》家用主機版 | 2026-11-19（來源發布日期） | 2026-11-21 | 首次收錄 | https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available | dd13dda330f5 |
 | Motorola signature 27 在美國 | Motorola signature 27 在美國開放預購 | Motorola signature 27 在美國開放預購 | 2026-11-19（來源發布日期） | 2026-11-21 | 首次收錄 | https://www.motorola.com/us/en/p/phones/signature/motorola-signature/pmipmka46mo?pn=PBEC0001US<br>https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/ | b7389b2de25d |
 | Google | 十一月 Pixel Drop 開始部署 Gemini Intelligence | Google 十一月 Pixel Drop 開始部署 Gemini Intelligence，並公布 Pixel Tag 供應 | 2026-11-10（來源發布日期） | 2026-11-21 | 首次收錄 | https://blog.google/products-and-platforms/devices/pixel/november-2026-pixel-drop/ | 9aff7eb63393 |
-| Google | 三星與 Google 的 Gemini 智慧眼鏡開放預購 | 三星與 Google 的 Gemini 智慧眼鏡開放預購，公布十二月上市計畫 | 2026-11-12（官方發布日期） | 2026-11-20 | 首次收錄 | https://samsungmobilepress.com/articles/samsung-intelligent-eyewear-december-release-smarter-way-see-world | f172be3dc78c |
-| OpenAI | 核准機構申請使用兒少性剝削影像分類器 | OpenAI 開放核准機構申請使用兒少性剝削影像分類器 | 2026-11-16（官方發布日期） | 2026-11-20 | 首次收錄 | https://help.openai.com/en/articles/9624314-model-release-notes | a3f905333fe2 |
-| Google | Gemini 4 Neon | Google 發布 Gemini 4 Neon，分批開放付費 API 和 Gemini 應用 | 2026-11-18（官方發布日期） | 2026-11-20 | 首次收錄 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/ | 28a55ac246c5 |
