@@ -1,7 +1,7 @@
 ---
 title: "科技產品新聞最近 14 天比對表"
 type: product-news-ledger-recent
-updated: 2026-12-04
+updated: 2026-12-05
 status: generated
 tags: [daily-news, tech-products, deduplication, recent]
 ---
@@ -12,10 +12,15 @@ tags: [daily-news, tech-products, deduplication, recent]
 
 - 掃描日報：14 份。
 - 最近 14 天項目：37 則。
-- 日報日期範圍：2026-11-21 至 2026-12-04。
+- 日報日期範圍：2026-11-22 至 2026-12-05。
 
 | 公司 | 產品 | 更新內容 | 發佈時間 | 收錄日期 | 狀態 | 來源網址 | 比對鍵 |
 |---|---|---|---|---|---|---|---|
+| 台積電亞利桑那州園區第五階段動土，白宮出席典禮 | 台積電亞利桑那州園區第五階段動土 | 台積電亞利桑那州園區第五階段動土，白宮出席典禮 | 2026-12-05 06:57:28（Asia/Taipei） | 2026-12-05 | 首次收錄 | https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm<br>https://www.youtube.com/watch?v=mygLtBKgP-w<br>https://apnews.com/article/trump-tsmc-arizona-jensen-huang-nvidia-66ca03be56e2b6c5606e1bb82b4d3b06 | ccfc6c035eda |
+| Apple | Sonos 推送 27.5 版 | Sonos 推送 27.5 版，iPhone 主畫面可直接啟動播放 | 2026-12-02 23:28（Asia/Taipei） | 2026-12-05 | 首次收錄 | https://en.community.sonos.com/product-updates/2nd-dec-2026-new-sonos-app-player-updates-now-available-6935358<br>https://support.sonos.com/en/article/release-notes-sonos-app-updates | 16deefaba03b |
+| OpenAI | 與加州合作 | OpenAI 與加州合作，向合資格公部門提供 ChatGPT Enterprise 採購方案 | 2026-12-04（來源日期） | 2026-12-05 | 首次收錄 | https://openai.com/index/expanding-ai-access-california-government/ | 0943ceb3a774 |
+| GitHub | 新註冊的 GitHub Apps 與 OAuth 應用將改用到期權杖 | GitHub 宣布新註冊的 GitHub Apps 與 OAuth 應用將改用到期權杖 | 2026-12-05 06:59:55（Asia/Taipei） | 2026-12-05 | 首次收錄 | https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/ | ae48fb06fb59 |
+| Commodore 開通行動服務，Callback 8020 掀蓋手機開始出貨 | Commodore 開通行動服務 | Commodore 開通行動服務，Callback 8020 掀蓋手機開始出貨 | 2026-12-04（來源日期） | 2026-12-05 | 首次收錄 | https://www.prnewswire.com/news-releases/commodore-launches-commodore-mobile-cellular-service-as-its-callback-8020-flip-phone-starts-to-ship-in-select-territories-302957957.html<br>https://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/ | 2d804b7f69e4 |
 | Microsoft | Xbox | Xbox 開放合資格開發者將零售主機用作開發機 | 2026-12-02（來源日期） | 2026-12-04 | 首次收錄 | https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/<br>https://www.cool3c.com/article/254556 | 30b9ec1e9597 |
 | SEMI 統計第三季全球半導體設備帳單額增加 45% | SEMI 統計第三季全球半導體設備帳單額增加 45% | SEMI 統計第三季全球半導體設備帳單額增加 45% | 2026-12-04 07:01:00（Asia/Taipei） | 2026-12-04 | 首次收錄 | https://www.prnewswire.com/news-releases/global-semiconductor-equipment-billings-increased-45-year-over-year-in-q3-2026-semi-reports-302957191.html | 091cf07345ed |
 | GitHub | Issues | GitHub Issues 開放試用新版時間軸，另設完整活動面板 | 2026-12-04 04:26:56（Asia/Taipei） | 2026-12-04 | 首次收錄 | https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/ | 815acdffab04 |
@@ -48,8 +53,3 @@ tags: [daily-news, tech-products, deduplication, recent]
 | OpenAI | ChatGPT 推出即時聽寫 | ChatGPT 推出即時聽寫，取消原有十分鐘錄音上限 | 2026-11-18（來源發布日期） | 2026-11-22 | 首次收錄 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | fc704efdb4cf |
 | OpenAI | ChatGPT Space 開始向年滿十八歲的 Plus 用戶推出 | ChatGPT Space 開始向年滿十八歲的 Plus 用戶推出 | 2026-11-20（來源發布日期） | 2026-11-22 | 首次收錄 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes<br>https://www.engadget.com/2323016/openai-brings-its-collaborative-space-hubs-to-plus-users/ | 38e0ab8d9e9c |
 | Canva | 兩項 AI 控制 | Canva 開放兩項 AI 控制，可關閉生成式工具並減少素材庫的 AI 內容 | 2026-11-19（來源發布日期） | 2026-11-22 | 首次收錄 | https://www.canva.com/newsroom/news/ai-controls-canva/<br>https://www.canva.com/newsroom/news/?category=product | 7f3804b39904 |
-| GitHub | 微軟在 GitHub Copilot 與 Foundry 推出 MAI Code 2 系列 | 微軟在 GitHub Copilot 與 Foundry 推出 MAI Code 2 系列 | 2026-11-17（來源發布日期） | 2026-11-21 | 首次收錄 | https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/ | 2987f11c7370 |
-| Sony | 公布三款高階 Walkman 的台灣售價及上市日 | Sony 公布三款高階 Walkman 的台灣售價及上市日 | 2026-11-18（來源發布日期） | 2026-11-21 | 首次收錄 | https://www.sony.com.tw/corporate/home/NewsCenter/Detail/2026Walkman | 4d4cde1eef94 |
-| Rockstar 正式 | Rockstar 正式推出《Grand Theft Auto VI》家用主機版 | Rockstar 正式推出《Grand Theft Auto VI》家用主機版 | 2026-11-19（來源發布日期） | 2026-11-21 | 首次收錄 | https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available | dd13dda330f5 |
-| Motorola signature 27 在美國 | Motorola signature 27 在美國開放預購 | Motorola signature 27 在美國開放預購 | 2026-11-19（來源發布日期） | 2026-11-21 | 首次收錄 | https://www.motorola.com/us/en/p/phones/signature/motorola-signature/pmipmka46mo?pn=PBEC0001US<br>https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/ | b7389b2de25d |
-| Google | 十一月 Pixel Drop 開始部署 Gemini Intelligence | Google 十一月 Pixel Drop 開始部署 Gemini Intelligence，並公布 Pixel Tag 供應 | 2026-11-10（來源發布日期） | 2026-11-21 | 首次收錄 | https://blog.google/products-and-platforms/devices/pixel/november-2026-pixel-drop/ | 9aff7eb63393 |
