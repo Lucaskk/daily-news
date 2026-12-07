@@ -1,7 +1,7 @@
 ---
 title: "科技產品新聞最近 14 天比對表"
 type: product-news-ledger-recent
-updated: 2026-12-05
+updated: 2026-12-06
 status: generated
 tags: [daily-news, tech-products, deduplication, recent]
 ---
@@ -11,11 +11,16 @@ tags: [daily-news, tech-products, deduplication, recent]
 本檔只整理產製日前 14 天的日報，可完整讀取做去重確認；不搜尋更早日報、完整歷史表或來源筆記。實際發布窗仍以當日研究截點與來源筆記判定。
 
 - 掃描日報：14 份。
-- 最近 14 天項目：37 則。
-- 日報日期範圍：2026-11-22 至 2026-12-05。
+- 最近 14 天項目：39 則。
+- 日報日期範圍：2026-11-23 至 2026-12-06。
 
 | 公司 | 產品 | 更新內容 | 發佈時間 | 收錄日期 | 狀態 | 來源網址 | 比對鍵 |
 |---|---|---|---|---|---|---|---|
+| 英國政府選定 Quantinuum 推進容錯量子運算開發平台 | 英國政府選定 Quantinuum 推進容錯量子運算開發平台 | 英國政府選定 Quantinuum 推進容錯量子運算開發平台 | 2026-12-06 04:24（Asia/Taipei） | 2026-12-06 | 首次收錄 | https://www.quantinuum.com/press-releases/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing<br>https://www.prnewswire.com/news-releases/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing-302958532.html | 7728f2f80ac9 |
+| Google | YouTube 排除純 AI 曲目參與訂閱分潤 | YouTube 排除純 AI 曲目參與訂閱分潤，另加強藝人聲音保護 | 2026-12-04（來源日期） | 2026-12-06 | 首次收錄 | https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/<br>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/ | 7f37c758f7e7 |
+| Google | Googlebook 12 月更新：側欄可釘選資料夾 | Googlebook 12 月更新：側欄可釘選資料夾，虛擬桌面與遊戲控制同步改善 | 2026-12-03（來源日期） | 2026-12-06 | 首次收錄 | https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/<br>https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/ | 2b873ebb0f64 |
+| GitHub | Code Quality | GitHub Code Quality 開放儲存庫程式碼涵蓋率檢視公開預覽 | 2026-12-05 02:06:45（Asia/Taipei） | 2026-12-06 | 首次收錄 | https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/ | f8eddd620a25 |
+| Epic | Fortnite Infinite | Epic 推出 Fortnite Infinite，勝隊可帶著現有裝備加入下一局 | 2026-12-05（來源日期） | 2026-12-06 | 首次收錄 | https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning<br>https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person | efef4a848992 |
 | 台積電亞利桑那州園區第五階段動土，白宮出席典禮 | 台積電亞利桑那州園區第五階段動土 | 台積電亞利桑那州園區第五階段動土，白宮出席典禮 | 2026-12-05 06:57:28（Asia/Taipei） | 2026-12-05 | 首次收錄 | https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm<br>https://www.youtube.com/watch?v=mygLtBKgP-w<br>https://apnews.com/article/trump-tsmc-arizona-jensen-huang-nvidia-66ca03be56e2b6c5606e1bb82b4d3b06 | ccfc6c035eda |
 | Apple | Sonos 推送 27.5 版 | Sonos 推送 27.5 版，iPhone 主畫面可直接啟動播放 | 2026-12-02 23:28（Asia/Taipei） | 2026-12-05 | 首次收錄 | https://en.community.sonos.com/product-updates/2nd-dec-2026-new-sonos-app-player-updates-now-available-6935358<br>https://support.sonos.com/en/article/release-notes-sonos-app-updates | 16deefaba03b |
 | OpenAI | 與加州合作 | OpenAI 與加州合作，向合資格公部門提供 ChatGPT Enterprise 採購方案 | 2026-12-04（來源日期） | 2026-12-05 | 首次收錄 | https://openai.com/index/expanding-ai-access-california-government/ | 0943ceb3a774 |
@@ -50,6 +55,3 @@ tags: [daily-news, tech-products, deduplication, recent]
 | 三星 P7 可攜 SSD | 在澳洲上市 | 三星 P7 可攜 SSD 在澳洲上市，提供 1TB 和 2TB | 2026-11-18（來源發布日期） | 2026-11-23 | 首次收錄 | https://news.samsung.com/au/samsung-portable-ssd-lineup-evolves-to-p-series-bringing-p7-featuring-usb4-to-australia | d48a0c617438 |
 | Apple | Signal 推出行動裝置畫面擷取限制 | Signal 推出行動裝置畫面擷取限制，iPhone 新增阻擋 Siri AI 的設定 | 2026-11-20（來源發布日期） | 2026-11-23 | 首次收錄 | https://signal.org/blog/protecting-your-privacy/<br>https://support.signal.org/hc/en-us/articles/11338514641306-Screen-security-blocking-Siri-AI | 7e3cec33fe68 |
 | OpenAI | ChatGPT Health 分批擴及 Android 與桌面 | ChatGPT Health 分批擴及 Android 與桌面，Android 加入 Health Connect | 2026-11-19（來源發布日期） | 2026-11-23 | 首次收錄 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes<br>https://help.openai.com/en/articles/20001036-health-in-chatgpt | bfbeaf3373d4 |
-| OpenAI | ChatGPT 推出即時聽寫 | ChatGPT 推出即時聽寫，取消原有十分鐘錄音上限 | 2026-11-18（來源發布日期） | 2026-11-22 | 首次收錄 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | fc704efdb4cf |
-| OpenAI | ChatGPT Space 開始向年滿十八歲的 Plus 用戶推出 | ChatGPT Space 開始向年滿十八歲的 Plus 用戶推出 | 2026-11-20（來源發布日期） | 2026-11-22 | 首次收錄 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes<br>https://www.engadget.com/2323016/openai-brings-its-collaborative-space-hubs-to-plus-users/ | 38e0ab8d9e9c |
-| Canva | 兩項 AI 控制 | Canva 開放兩項 AI 控制，可關閉生成式工具並減少素材庫的 AI 內容 | 2026-11-19（來源發布日期） | 2026-11-22 | 首次收錄 | https://www.canva.com/newsroom/news/ai-controls-canva/<br>https://www.canva.com/newsroom/news/?category=product | 7f3804b39904 |
