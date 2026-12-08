@@ -1,7 +1,7 @@
 ---
 title: "科技產品新聞最近 14 天比對表"
 type: product-news-ledger-recent
-updated: 2026-12-06
+updated: 2026-12-07
 status: generated
 tags: [daily-news, tech-products, deduplication, recent]
 ---
@@ -11,11 +11,21 @@ tags: [daily-news, tech-products, deduplication, recent]
 本檔只整理產製日前 14 天的日報，可完整讀取做去重確認；不搜尋更早日報、完整歷史表或來源筆記。實際發布窗仍以當日研究截點與來源筆記判定。
 
 - 掃描日報：14 份。
-- 最近 14 天項目：39 則。
-- 日報日期範圍：2026-11-23 至 2026-12-06。
+- 最近 14 天項目：45 則。
+- 日報日期範圍：2026-11-24 至 2026-12-07。
 
 | 公司 | 產品 | 更新內容 | 發佈時間 | 收錄日期 | 狀態 | 來源網址 | 比對鍵 |
 |---|---|---|---|---|---|---|---|
+| Qualcomm | 台灣投審會核准高通約 25.74 億元收購見臻科技 | 台灣投審會核准高通約 25.74 億元收購見臻科技 | 2026-12-04 17:29:00（Asia/Taipei） | 2026-12-07 | 首次收錄 | https://www.cna.com.tw/news/afe/202612040224.aspx<br>https://www.inside.com.tw/article/43107-qualcomm-acquires-ganzin-technology-nt2574-billion-eye-tracking-xr-ai-glasses | 1ee3c5d8a26c |
+| Tidal | 12 月 9 日起移除全由 AI 生成的曲目 | Tidal 預告 12 月 9 日起移除全由 AI 生成的曲目 | 2026-11-25（來源日期） | 2026-12-07 | 首次收錄 | https://tidal.com/magazine/article/ai-music-is-banned/1-99745<br>https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/ | 60d5b0f8d954 |
+| Spotify | Wrapped 2026 | Spotify Wrapped 2026 加入 Audio Twin，匿名配對聆聽品味相近的使用者 | 2026-12-02 21:00:00（Asia/Taipei） | 2026-12-07 | 首次收錄 | https://newsroom.spotify.com/2026-12-02/wrapped-explained-listening-receipts/<br>https://www.engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/ | 4e35ad41584d |
+| Multiverse Computing | Ash 機器人模型權重 | Multiverse Computing 發布 Ash 機器人模型權重，主打邊緣裝置 | 2026-12-04（來源日期） | 2026-12-07 | 首次收錄 | https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model | 4dea85b785f1 |
+| Apple | Messenger | Messenger 加入 Apple CarPlay，車載介面支援語音訊息與通話 | 2026-12-02 22:13:02（Asia/Taipei） | 2026-12-07 | 首次收錄 | https://www.engadget.com/2333368/facebook-adds-messenger-support-to-carplay/ | bd691ff5878a |
+| Google | Labs 推出 Pillowfort 實驗工具 | Google Labs 推出 Pillowfort 實驗工具，可製作並匯出 2D 與 3D 遊戲 | 2026-12-03（來源日期） | 2026-12-07 | 首次收錄 | https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/ | 2fc3b6bb1594 |
+| GitHub | 公開預覽 SHA‑256 儲存庫 | GitHub 公開預覽 SHA‑256 儲存庫，新專案可自行選擇雜湊格式 | 2026-12-04 01:11:20（Asia/Taipei） | 2026-12-07 | 首次收錄 | https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/ | 5704697322a8 |
+| ECARX 公布 Flyme AIOS | ECARX 公布 Flyme AIOS | ECARX 公布 Flyme AIOS 更新，規劃在中國加入三家外部 AI 助理 | 2026-12-03（來源日期） | 2026-12-07 | 首次收錄 | https://ecarxgroup.gcs-web.com/static-files/13286164-9a1e-45e8-977c-7789a9f0fdbc#page=5<br>https://www.fidelity.com/news/article/technology/202612032200PR_NEWS_USPR_____CN11684 | e15e3e314418 |
+| Apple | Music 重做年度 Replay | Apple Music 重做年度 Replay，合資格訂戶可回顧完整聆聽歷史 | 2026-11-30（來源日期） | 2026-12-07 | 首次收錄 | https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/ | 930d718bac96 |
+| Anything | 停用 AI 應用建構器 | Anything 宣布停用 AI 應用建構器，編輯與託管分階段結束 | 2026-12-06 17:48:17（Asia/Taipei） | 2026-12-07 | 首次收錄 | https://www.create.xyz/docs/closure<br>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/<br>https://runtimewire.com/article/anything-will-shut-its-ai-app-builder-with-hosting-ending-january-4th | cfb0864e8fa7 |
 | 英國政府選定 Quantinuum 推進容錯量子運算開發平台 | 英國政府選定 Quantinuum 推進容錯量子運算開發平台 | 英國政府選定 Quantinuum 推進容錯量子運算開發平台 | 2026-12-06 04:24（Asia/Taipei） | 2026-12-06 | 首次收錄 | https://www.quantinuum.com/press-releases/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing<br>https://www.prnewswire.com/news-releases/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing-302958532.html | 7728f2f80ac9 |
 | Google | YouTube 排除純 AI 曲目參與訂閱分潤 | YouTube 排除純 AI 曲目參與訂閱分潤，另加強藝人聲音保護 | 2026-12-04（來源日期） | 2026-12-06 | 首次收錄 | https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/<br>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/ | 7f37c758f7e7 |
 | Google | Googlebook 12 月更新：側欄可釘選資料夾 | Googlebook 12 月更新：側欄可釘選資料夾，虛擬桌面與遊戲控制同步改善 | 2026-12-03（來源日期） | 2026-12-06 | 首次收錄 | https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/<br>https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/ | 2b873ebb0f64 |
@@ -51,7 +61,3 @@ tags: [daily-news, tech-products, deduplication, recent]
 | 三星公布 Odyssey G6 G60H | 英國供應計畫 | 三星公布 Odyssey G6 G60H 英國供應計畫，雙模式分別支援高更新率與 QHD | 2026-11-23（來源發布日期） | 2026-11-24 | 首次收錄 | https://news.samsung.com/uk/samsung-launches-odyssey-g6-the-worlds-first-1100hz-gaming-monitor<br>https://www.engadget.com/2325384/samsung-odyssey-g6-g60h-is-the-worlds-first-1100hz-gaming-monitor/ | 5454bc59958c |
 | Anthropic | Claude Ship 測試 | Anthropic 開放 Claude Ship 測試，將 GitHub 程式碼審查與核准流程整合 | 2026-11-23（來源發布日期） | 2026-11-24 | 首次收錄 | https://claude.com/resources/articles/introducing-claude-ship<br>https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/ | b2372675df53 |
 | Anthropic | 公告 Claude Opus 4.5 API 預定於 2027 年 1 月退役 | Anthropic 公告 Claude Opus 4.5 API 預定於 2027 年 1 月退役 | 2026-11-23（來源發布日期） | 2026-11-24 | 首次收錄 | https://platform.claude.com/docs/en/about-claude/model-deprecations | 7657ffae03e4 |
-| 小米 18 Pro 系列在新加坡 | 小米 18 Pro 系列在新加坡開放預購 | 小米 18 Pro 系列在新加坡開放預購，首賣另訂 11 月 24 日 | 2026-11-18 00:00:00（Asia/Taipei） | 2026-11-23 | 首次收錄 | https://www.mi.com/sg/support/terms/xiaomi-18-pro-series-first-sale/<br>https://www.mi.com/tw/launch/xiaomi-launch-november-2026 | e8ab6f52faa7 |
-| 三星 P7 可攜 SSD | 在澳洲上市 | 三星 P7 可攜 SSD 在澳洲上市，提供 1TB 和 2TB | 2026-11-18（來源發布日期） | 2026-11-23 | 首次收錄 | https://news.samsung.com/au/samsung-portable-ssd-lineup-evolves-to-p-series-bringing-p7-featuring-usb4-to-australia | d48a0c617438 |
-| Apple | Signal 推出行動裝置畫面擷取限制 | Signal 推出行動裝置畫面擷取限制，iPhone 新增阻擋 Siri AI 的設定 | 2026-11-20（來源發布日期） | 2026-11-23 | 首次收錄 | https://signal.org/blog/protecting-your-privacy/<br>https://support.signal.org/hc/en-us/articles/11338514641306-Screen-security-blocking-Siri-AI | 7e3cec33fe68 |
-| OpenAI | ChatGPT Health 分批擴及 Android 與桌面 | ChatGPT Health 分批擴及 Android 與桌面，Android 加入 Health Connect | 2026-11-19（來源發布日期） | 2026-11-23 | 首次收錄 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes<br>https://help.openai.com/en/articles/20001036-health-in-chatgpt | bfbeaf3373d4 |
