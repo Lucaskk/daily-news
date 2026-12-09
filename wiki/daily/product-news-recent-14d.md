@@ -1,7 +1,7 @@
 ---
 title: "科技產品新聞最近 14 天比對表"
 type: product-news-ledger-recent
-updated: 2026-12-07
+updated: 2026-12-08
 status: generated
 tags: [daily-news, tech-products, deduplication, recent]
 ---
@@ -11,11 +11,21 @@ tags: [daily-news, tech-products, deduplication, recent]
 本檔只整理產製日前 14 天的日報，可完整讀取做去重確認；不搜尋更早日報、完整歷史表或來源筆記。實際發布窗仍以當日研究截點與來源筆記判定。
 
 - 掃描日報：14 份。
-- 最近 14 天項目：45 則。
-- 日報日期範圍：2026-11-24 至 2026-12-07。
+- 最近 14 天項目：52 則。
+- 日報日期範圍：2026-11-25 至 2026-12-08。
 
 | 公司 | 產品 | 更新內容 | 發佈時間 | 收錄日期 | 狀態 | 來源網址 | 比對鍵 |
 |---|---|---|---|---|---|---|---|
+| VeriSilicon | AIVP9000 影像處理 IP | VeriSilicon 發表 AIVP9000 影像處理 IP，主打 AI 降噪與 HDR 強化 | 2026-12-08 08:00:00（Asia/Taipei） | 2026-12-08 | 首次收錄 | https://www.prnewswire.com/news-releases/verisilicon-advances-ai-video-processing-with-aivp9000-redefining-the-limits-of-image-quality-by-intelligent-enhancement-302958999.html | 75d72cbca234 |
+| Reddit | 青少年帳戶防護 | Reddit 擴大青少年帳戶防護，限制成熟內容與陌生聊天邀請 | 2026-12-08 01:00:00（Asia/Taipei） | 2026-12-08 | 首次收錄 | https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit<br>https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/ | cdc8050d0ebf |
+| Park Systems | VectorScan | Park Systems 推出 VectorScan，可在相容原子力顯微鏡上量測晶圓側壁 | 2026-12-08 08:00:00（Asia/Taipei） | 2026-12-08 | 首次收錄 | https://www.prnewswire.com/news-releases/park-systems-launches-vectorscan-extending-conventional-afm-to-vertical-sidewall-metrology-for-wafer-scale-sample-302959077.html | 338c3664a283 |
+| Meta | 將個人 AI 助理 Muse | Meta 將個人 AI 助理 Muse 開放至歐盟，可在 App 或 WhatsApp 使用 | 2026-12-07 22:00:55（Asia/Taipei） | 2026-12-08 | 首次收錄 | https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/ | f83812a2d73f |
+| Light Phone III 透過 | LightOS v610 | Light Phone III 透過 LightOS v610 開放第三方工具庫 | 2026-12-07（來源日期） | 2026-12-08 | 首次收錄 | https://support.thelightphone.com/hc/en-us/articles/360031105751-Software-Versions-Change-Log<br>https://www.engadget.com/2338199/the-light-phone-iii-now-has-a-third-party-library-of-apps-and-tools/ | 5ba3aa5a5053 |
+| Google | Fitbit Edge | Google 更新 Fitbit Edge，加入自動就寢模式與更細緻的運動控制 | 2026-12-07（來源日期） | 2026-12-08 | 首次收錄 | https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-december-2026-update/<br>https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update | a89b462a8dcb |
+| Google | Labs 為 Pomelli | Google Labs 為 Pomelli 加入短片功能，可用照片與既有影片製作宣傳素材 | 2026-12-07（來源日期） | 2026-12-08 | 首次收錄 | https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/ | 30d182bfdbbb |
+| Erebor Bank | 向 AI 推論晶片業者 Positron | Erebor Bank 宣布向 AI 推論晶片業者 Positron 提供 1.25 億美元授信 | 2026-12-08 06:30:00（Asia/Taipei） | 2026-12-08 | 首次收錄 | https://www.prnewswire.com/news-releases/erebor-bank-to-provide-125-million-credit-facility-to-positron-ai-302959601.html | c1deb6266329 |
+| Blue Origin | 首輪外部融資逾 100 億美元 | Blue Origin 宣布首輪外部融資逾 100 億美元，Coatue 等參與 | 2026-12-07（來源日期） | 2026-12-08 | 首次收錄 | https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a<br>https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/<br>https://www.blueorigin.com/fr-FR/news/blue-origin-raises-more-than-10-billion-in-series-a<br>https://www.investing.com/news/stock-market-news/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation-5070315 | b2cb3c8bbd28 |
+| Amazon / AWS | 在美國測試 Kindle Author Notes | Amazon 在美國測試 Kindle Author Notes，可在段落內閱讀作者幕後註解 | 2026-12-07 23:59:58（Asia/Taipei） | 2026-12-08 | 首次收錄 | https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes<br>https://www.engadget.com/2338693/amazon-is-beta-testing-author-notes-in-the-kindle-app/ | 86adfca31c94 |
 | Qualcomm | 台灣投審會核准高通約 25.74 億元收購見臻科技 | 台灣投審會核准高通約 25.74 億元收購見臻科技 | 2026-12-04 17:29:00（Asia/Taipei） | 2026-12-07 | 首次收錄 | https://www.cna.com.tw/news/afe/202612040224.aspx<br>https://www.inside.com.tw/article/43107-qualcomm-acquires-ganzin-technology-nt2574-billion-eye-tracking-xr-ai-glasses | 1ee3c5d8a26c |
 | Tidal | 12 月 9 日起移除全由 AI 生成的曲目 | Tidal 預告 12 月 9 日起移除全由 AI 生成的曲目 | 2026-11-25（來源日期） | 2026-12-07 | 首次收錄 | https://tidal.com/magazine/article/ai-music-is-banned/1-99745<br>https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/ | 60d5b0f8d954 |
 | Spotify | Wrapped 2026 | Spotify Wrapped 2026 加入 Audio Twin，匿名配對聆聽品味相近的使用者 | 2026-12-02 21:00:00（Asia/Taipei） | 2026-12-07 | 首次收錄 | https://newsroom.spotify.com/2026-12-02/wrapped-explained-listening-receipts/<br>https://www.engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/ | 4e35ad41584d |
@@ -58,6 +68,3 @@ tags: [daily-news, tech-products, deduplication, recent]
 | OpenAI | 開始向付費 ChatGPT 使用者推出 Chat 分頁專用 GPT-6.2 | OpenAI 開始向付費 ChatGPT 使用者推出 Chat 分頁專用 GPT-6.2 | 2026-11-23（來源發布日期） | 2026-11-25 | 首次收錄 | https://help-lb.openai.com/en/articles/6825453-chatgpt-release-notes | 52bba0f99db3 |
 | OceanBase | OceanLake 資料平台與開源 OceanSeek 資料庫 | OceanBase 發表 OceanLake 資料平台與開源 OceanSeek 資料庫 | 2026-11-24（來源發布日期） | 2026-11-25 | 首次收錄 | https://www.prnewswire.com/apac/news-releases/oceanbase-international-revenue-doubles-as-global-expansion-accelerates-launches-integrated-lakebase-ai-data-platform-302949155.html | e21aa3873e3f |
 | Bambu Lab | P3C 3D 印表機 | Bambu Lab 發表 P3C 3D 印表機，標配五個可自動更換的列印工具 | 2026-11-24（來源發布日期） | 2026-11-25 | 首次收錄 | https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/ | f5b182b0f212 |
-| 三星公布 Odyssey G6 G60H | 英國供應計畫 | 三星公布 Odyssey G6 G60H 英國供應計畫，雙模式分別支援高更新率與 QHD | 2026-11-23（來源發布日期） | 2026-11-24 | 首次收錄 | https://news.samsung.com/uk/samsung-launches-odyssey-g6-the-worlds-first-1100hz-gaming-monitor<br>https://www.engadget.com/2325384/samsung-odyssey-g6-g60h-is-the-worlds-first-1100hz-gaming-monitor/ | 5454bc59958c |
-| Anthropic | Claude Ship 測試 | Anthropic 開放 Claude Ship 測試，將 GitHub 程式碼審查與核准流程整合 | 2026-11-23（來源發布日期） | 2026-11-24 | 首次收錄 | https://claude.com/resources/articles/introducing-claude-ship<br>https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/ | b2372675df53 |
-| Anthropic | 公告 Claude Opus 4.5 API 預定於 2027 年 1 月退役 | Anthropic 公告 Claude Opus 4.5 API 預定於 2027 年 1 月退役 | 2026-11-23（來源發布日期） | 2026-11-24 | 首次收錄 | https://platform.claude.com/docs/en/about-claude/model-deprecations | 7657ffae03e4 |
