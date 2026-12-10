@@ -1,7 +1,7 @@
 ---
 title: "科技產品新聞最近 14 天比對表"
 type: product-news-ledger-recent
-updated: 2026-12-08
+updated: 2026-12-09
 status: generated
 tags: [daily-news, tech-products, deduplication, recent]
 ---
@@ -11,11 +11,21 @@ tags: [daily-news, tech-products, deduplication, recent]
 本檔只整理產製日前 14 天的日報，可完整讀取做去重確認；不搜尋更早日報、完整歷史表或來源筆記。實際發布窗仍以當日研究截點與來源筆記判定。
 
 - 掃描日報：14 份。
-- 最近 14 天項目：52 則。
-- 日報日期範圍：2026-11-25 至 2026-12-08。
+- 最近 14 天項目：59 則。
+- 日報日期範圍：2026-11-26 至 2026-12-09。
 
 | 公司 | 產品 | 更新內容 | 發佈時間 | 收錄日期 | 狀態 | 來源網址 | 比對鍵 |
 |---|---|---|---|---|---|---|---|
+| 機器人訓練資料公司 Mecka 募資 1.26 | 億美元 | 機器人訓練資料公司 Mecka 募資 1.26 億美元，媒體報導估值 14 億美元 | 2026-12-09 05:09:43（Asia/Taipei） | 2026-12-09 | 首次收錄 | https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/<br>https://www.mecka.ai/news<br>https://econotimes.com/Mecka-Secures-126-Million-Series-C-at-1-4-Billion-Valuation-1784664 | a8acb2993cee |
+| 微軟撤回 2027 年自動遷移方案，現有傳統 Outlook | 由管理員自行安排 | 微軟撤回 2027 年自動遷移方案，現有傳統 Outlook 由管理員自行安排 | 2026-12-09 07:09:00（Asia/Taipei） | 2026-12-09 | 首次收錄 | https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/<br>https://learn.microsoft.com/en-us/microsoft-365-apps/outlook/get-started/migration-planning | a92333b35c4e |
+| 三星同意每股 267.35 美元現金 | 三星同意每股 267.35 美元現金收購 Modexus | 三星同意每股 267.35 美元現金收購 Modexus，擴大資料中心冷卻業務 | 2026-12-09 06:56:00（Asia/Taipei） | 2026-12-09 | 首次收錄 | https://www.prnewswire.com/news-releases/modexus-solutions-and-samsung-announce-definitive-agreement-for-samsung-to-acquire-modexus-for-267-35-per-share-in-cash-302961163.html | 56f912b74992 |
+| Apple | mophie 推出 Juice Pack Extreme | mophie 推出 Juice Pack Extreme，為 iPhone 18 Pro 系列整合電池、支架與磁吸 | 2026-12-09 03:22:44（Asia/Taipei） | 2026-12-09 | 首次收錄 | https://rss.globenewswire.com/news-release/2026/12/08/3417717/24609/en/mophie-introduces-juice-pack-extreme-a-rugged-battery-case-for-iphone-18-pro-and-iphone-18-pro-max.html<br>https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case | 3960a9459978 |
+| Google | YouTube | YouTube 將臉部相似性偵測帶到手機 App，沒有頻道的登入使用者也可登記 | 2026-12-08 05:20:18（Asia/Taipei） | 2026-12-09 | 首次收錄 | https://www.youtube.com/watch?v=YQLiELVJISQ<br>https://ppc.land/youtube-opens-its-deepfake-face-scan-to-anyone-signed-in-channel-or-not/<br>https://www.engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/ | 29fbba563dc1 |
+| RØDE | NTH‑50 Wireless | RØDE 推出 NTH‑50 Wireless，首款無線耳機主打錄音與日常聆聽 | 2026-12-09 03:54:59（Asia/Taipei） | 2026-12-09 | 首次收錄 | https://rode.com/en-us/products/nth-50-wireless?variant_sku=NTH50WI<br>https://www.engadget.com/2339936/rode-just-launched-its-first-ever-wireless-headphones/ | 292f39b1add7 |
+| Google | Nano Banana 3 | Google 發表 Nano Banana 3，可生成透明背景並用圖層調整影像 | 2026-12-08（來源日期） | 2026-12-09 | 首次收錄 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/<br>https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/ | 5e2415ada3bc |
+| Google | Gemini Notebook 新增漫畫工具 | Gemini Notebook 新增漫畫工具，可將筆記內容轉成圖文敘事 | 2026-12-08（來源日期） | 2026-12-09 | 首次收錄 | https://blog.google/innovation-and-ai/products/gemini-notebook/comic/ | a76b9d0db8c1 |
+| Every | 1,750 萬美元 A 輪募資 | Every 完成 1,750 萬美元 A 輪募資，投後估值 1.1 億美元 | 2026-11-25（來源日期） | 2026-12-09 | 首次收錄 | https://every.to/on-every/we-raised-17-5-million-to-make-you-and-your-team-ai-native<br>https://technews.tw/2026/12/09/ai-startup-every-secures-series-a-funding/ | 14591fca547a |
+| Canva | Cora | Canva 發布 Cora，可跨簡報、文件、網站與影片製作可編輯內容 | 2026-12-08（來源日期） | 2026-12-09 | 首次收錄 | https://www.canva.com/newsroom/news/cora-ai-creative-partner/<br>https://via.tt.se/pressmeddelande/4680806/canva-unveils-cora-a-breakthrough-in-creative-ai?lang=en&publisherId=259167<br>https://www.watch.impress.co.jp/docs/news/2162853.html<br>https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/ | 6bf414525a1a |
 | VeriSilicon | AIVP9000 影像處理 IP | VeriSilicon 發表 AIVP9000 影像處理 IP，主打 AI 降噪與 HDR 強化 | 2026-12-08 08:00:00（Asia/Taipei） | 2026-12-08 | 首次收錄 | https://www.prnewswire.com/news-releases/verisilicon-advances-ai-video-processing-with-aivp9000-redefining-the-limits-of-image-quality-by-intelligent-enhancement-302958999.html | 75d72cbca234 |
 | Reddit | 青少年帳戶防護 | Reddit 擴大青少年帳戶防護，限制成熟內容與陌生聊天邀請 | 2026-12-08 01:00:00（Asia/Taipei） | 2026-12-08 | 首次收錄 | https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit<br>https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/ | cdc8050d0ebf |
 | Park Systems | VectorScan | Park Systems 推出 VectorScan，可在相容原子力顯微鏡上量測晶圓側壁 | 2026-12-08 08:00:00（Asia/Taipei） | 2026-12-08 | 首次收錄 | https://www.prnewswire.com/news-releases/park-systems-launches-vectorscan-extending-conventional-afm-to-vertical-sidewall-metrology-for-wafer-scale-sample-302959077.html | 338c3664a283 |
@@ -65,6 +75,3 @@ tags: [daily-news, tech-products, deduplication, recent]
 | Tesla | 開始推送需駕駛監督的 FSD v15 | Tesla 開始推送需駕駛監督的 FSD v15，加入 Reality View | 2026-11-21（來源日期） | 2026-11-27 | 首次收錄 | https://www.youtube.com/watch?v=eNBqkc7V1nU<br>https://www.notateslaapp.com/software-updates/version/2026.38.6.11/release-notes | 702e36e1c3f2 |
 | Lomography | Lomo 72 半格底片相機 | Lomography 發表 Lomo 72 半格底片相機，搭載玻璃鏡頭 | 2026-11-16（來源日期） | 2026-11-26 | 首次收錄 | https://www.lomography.com/?variant=a<br>https://note.com/lomography_jp/n/nf7b4e38340da | aeb6695f9454 |
 | KDDI | 預購 INFOBAR ZERO | KDDI 開放預購 INFOBAR ZERO，復刻手機只保留通話與簡訊 | 2026-11-18（來源日期） | 2026-11-26 | 首次收錄 | https://adp.au.com/infobar-zero/ | 1ef7520aed4e |
-| OpenAI | 開始向付費 ChatGPT 使用者推出 Chat 分頁專用 GPT-6.2 | OpenAI 開始向付費 ChatGPT 使用者推出 Chat 分頁專用 GPT-6.2 | 2026-11-23（來源發布日期） | 2026-11-25 | 首次收錄 | https://help-lb.openai.com/en/articles/6825453-chatgpt-release-notes | 52bba0f99db3 |
-| OceanBase | OceanLake 資料平台與開源 OceanSeek 資料庫 | OceanBase 發表 OceanLake 資料平台與開源 OceanSeek 資料庫 | 2026-11-24（來源發布日期） | 2026-11-25 | 首次收錄 | https://www.prnewswire.com/apac/news-releases/oceanbase-international-revenue-doubles-as-global-expansion-accelerates-launches-integrated-lakebase-ai-data-platform-302949155.html | e21aa3873e3f |
-| Bambu Lab | P3C 3D 印表機 | Bambu Lab 發表 P3C 3D 印表機，標配五個可自動更換的列印工具 | 2026-11-24（來源發布日期） | 2026-11-25 | 首次收錄 | https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/ | f5b182b0f212 |
