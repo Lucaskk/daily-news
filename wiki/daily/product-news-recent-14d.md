@@ -1,7 +1,7 @@
 ---
 title: "科技產品新聞最近 14 天比對表"
 type: product-news-ledger-recent
-updated: 2026-12-09
+updated: 2026-12-10
 status: generated
 tags: [daily-news, tech-products, deduplication, recent]
 ---
@@ -10,12 +10,22 @@ tags: [daily-news, tech-products, deduplication, recent]
 
 本檔只整理產製日前 14 天的日報，可完整讀取做去重確認；不搜尋更早日報、完整歷史表或來源筆記。實際發布窗仍以當日研究截點與來源筆記判定。
 
-- 掃描日報：14 份。
-- 最近 14 天項目：59 則。
-- 日報日期範圍：2026-11-26 至 2026-12-09。
+- 掃描日報：11 份。
+- 最近 14 天項目：64 則。
+- 日報日期範圍：2026-11-30 至 2026-12-10。
 
 | 公司 | 產品 | 更新內容 | 發佈時間 | 收錄日期 | 狀態 | 來源網址 | 比對鍵 |
 |---|---|---|---|---|---|---|---|
+| Meta | 英國 CMA 就 WhatsApp 第三方 AI 代理接取限制對 Meta 展開調查 | 英國 CMA 就 WhatsApp 第三方 AI 代理接取限制對 Meta 展開調查 | 2026-12-09（來源日期） | 2026-12-10 | 首次收錄 | https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk<br>https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/ | 6d9b68b0657a |
+| Google | YouTube 開始推出動態縮圖 | YouTube 開始推出動態縮圖，同一支影片可向不同觀眾展示不同版本 | 2026-12-10 03:47:51（Asia/Taipei） | 2026-12-10 | 首次收錄 | https://support.google.com/youtube/answer/18997321?hl=en-55<br>https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails | bb211bee8d80 |
+| Microsoft | Windows 11 十二月例行更新納入原生搜尋 | Windows 11 十二月例行更新納入原生搜尋，從選用預覽擴至正式發行 | 2026-12-08（來源日期） | 2026-12-10 | 首次收錄 | https://support.microsoft.com/en-gb/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update<br>https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/ | e7f2431c9593 |
+| Rivian 確認 Point to | Point 輔助駕駛下週起分批開放早期試用 | Rivian 確認 Point to Point 輔助駕駛下週起分批開放早期試用 | 2026-12-10 02:16:04（Asia/Taipei） | 2026-12-10 | 首次收錄 | https://rivian.com/stories/rivian-autonomy-and-ai-day-2026<br>https://www.engadget.com/2341192/rivian-owners-can-start-using-the-point-to-point-assisted-driving-system-as-soon-as-next-week/ | 46cc0ceb59af |
+| Nothing | Ear (note) | Nothing 發表 Ear (note)，用耳機與充電盒記錄會議 | 2026-12-09 19:55:00（Asia/Taipei） | 2026-12-10 | 首次收錄 | https://us.nothing.tech/products/ear-note/<br>https://www.cool3c.com/article/254720<br>https://www.techradar.com/ai-platforms-assistants/nothing-unveils-nothing-ear-note | 8d13d891a69c |
+| Google | MIT 與 Google 達成多年協議 | MIT 與 Google 達成多年協議，將在校內部署 Google 首套商用地端量子電腦 | 2026-12-09（來源日期） | 2026-12-10 | 首次收錄 | https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/<br>https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209<br>https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/ | 9a4c6f7387b8 |
+| Google | AI Ultra | Google AI Ultra 開放第三方程式代理試用 Gemini 4，額度獨立計算 | 2026-12-09（來源日期） | 2026-12-10 | 首次收錄 | https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/ | 41febb92b403 |
+| GitHub | Copilot 程式碼審查可依嚴重程度篩選留言 | GitHub Copilot 程式碼審查可依嚴重程度篩選留言，儲存庫管理員可設定 | 2026-12-10 06:36:10（Asia/Taipei） | 2026-12-10 | 首次收錄 | https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/ | 1e8b45097f31 |
+| Google | Gemini Notebook 擴大 Gemini 4 推理模型供應 | Gemini Notebook 擴大 Gemini 4 推理模型供應，加入只搜尋上傳資料的選項 | 2026-12-09（來源日期） | 2026-12-10 | 首次收錄 | https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/ | 61a5f38bec14 |
+| Anthropic | Claude Explore | Claude Explore 進入測試，團隊可找同事分享的 Artifacts 並延伸使用 | 2026-12-10 03:00:00（Asia/Taipei） | 2026-12-10 | 首次收錄 | https://claude.com/changelog/explore-is-now-in-beta<br>https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/ | 7b5ca8cca48a |
 | 機器人訓練資料公司 Mecka 募資 1.26 | 億美元 | 機器人訓練資料公司 Mecka 募資 1.26 億美元，媒體報導估值 14 億美元 | 2026-12-09 05:09:43（Asia/Taipei） | 2026-12-09 | 首次收錄 | https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/<br>https://www.mecka.ai/news<br>https://econotimes.com/Mecka-Secures-126-Million-Series-C-at-1-4-Billion-Valuation-1784664 | a8acb2993cee |
 | 微軟撤回 2027 年自動遷移方案，現有傳統 Outlook | 由管理員自行安排 | 微軟撤回 2027 年自動遷移方案，現有傳統 Outlook 由管理員自行安排 | 2026-12-09 07:09:00（Asia/Taipei） | 2026-12-09 | 首次收錄 | https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/<br>https://learn.microsoft.com/en-us/microsoft-365-apps/outlook/get-started/migration-planning | a92333b35c4e |
 | 三星同意每股 267.35 美元現金 | 三星同意每股 267.35 美元現金收購 Modexus | 三星同意每股 267.35 美元現金收購 Modexus，擴大資料中心冷卻業務 | 2026-12-09 06:56:00（Asia/Taipei） | 2026-12-09 | 首次收錄 | https://www.prnewswire.com/news-releases/modexus-solutions-and-samsung-announce-definitive-agreement-for-samsung-to-acquire-modexus-for-267-35-per-share-in-cash-302961163.html | 56f912b74992 |
@@ -70,8 +80,3 @@ tags: [daily-news, tech-products, deduplication, recent]
 | Microsoft | Decision-1.1 正式開放 | Microsoft-Decision-1.1 正式開放，新增影像輸入 | 2026-11-17（來源日期） | 2026-12-01 | 首次收錄 | https://commandline.microsoft.com/microsoft-decision-model-ga/ | d1a68f24637a |
 | Amazon / AWS | 公布 Quick Docs、Sheets 與 Slides 的預覽時程 | AWS 公布 Quick Docs、Sheets 與 Slides 的預覽時程 | 2026-11-30（來源日期） | 2026-12-01 | 首次收錄 | https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work | 6be5442f97a1 |
 | RIVAL 上架女子運動社群 App，整合賽程與免費賽果預測 | RIVAL 上架女子運動社群 App | RIVAL 上架女子運動社群 App，整合賽程與免費賽果預測 | 2026-11-21（來源日期） | 2026-11-30 | 首次收錄 | https://www.prnewswire.com/news-releases/rival-launches-womens-sports-platform-to-redefine-how-fans-participate-connect-and-belong-302948235.html<br>https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/ | 63b33dde6dcd |
-| X | 青少年帳號家長監護 | X 推出青少年帳號家長監護，可限制使用時間與內容推薦 | 2026-11-26（來源日期） | 2026-11-29 | 首次收錄 | https://help.x.com/en/safety-and-security/parental-controls<br>https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/ | dda9c38ee3c9 |
-| 富士軟片 instax mini Evo | 2 在日本上市 | 富士軟片 instax mini Evo 2 在日本上市，先數位拍攝再選擇列印 | 2026-11-27（來源日期） | 2026-11-28 | 首次收錄 | https://www.fujifilm.com/jp/ja/news/list/14132 | 190da6d8a482 |
-| Tesla | 開始推送需駕駛監督的 FSD v15 | Tesla 開始推送需駕駛監督的 FSD v15，加入 Reality View | 2026-11-21（來源日期） | 2026-11-27 | 首次收錄 | https://www.youtube.com/watch?v=eNBqkc7V1nU<br>https://www.notateslaapp.com/software-updates/version/2026.38.6.11/release-notes | 702e36e1c3f2 |
-| Lomography | Lomo 72 半格底片相機 | Lomography 發表 Lomo 72 半格底片相機，搭載玻璃鏡頭 | 2026-11-16（來源日期） | 2026-11-26 | 首次收錄 | https://www.lomography.com/?variant=a<br>https://note.com/lomography_jp/n/nf7b4e38340da | aeb6695f9454 |
-| KDDI | 預購 INFOBAR ZERO | KDDI 開放預購 INFOBAR ZERO，復刻手機只保留通話與簡訊 | 2026-11-18（來源日期） | 2026-11-26 | 首次收錄 | https://adp.au.com/infobar-zero/ | 1ef7520aed4e |

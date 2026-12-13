@@ -1,0 +1,1802 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <meta name="referrer" content="no-referrer">
+  <meta name="reader-version" content="20261214-013846-reader">
+  <title>每日全球與科技 AI 新聞 2026-12-14</title>
+  <!-- Product/press images retain their owners' rights; each figure links to its source.
+       Other photographs are identified as thematic, not event evidence.
+       Icons: Lucide 0.468.0, ISC license, https://lucide.dev/license
+       Official iOS association checked 2026-09-08:
+       https://chatgpt.com/.well-known/apple-app-site-association
+       / with a nonempty prompt or q is an associated app link. Safari/iOS controls
+       the final handoff. No custom URL scheme, API key or automatic transmission. -->
+  <style>* { box-sizing: border-box; }
+:root { color-scheme: dark; --paper: #171717; --surface: #222222; --ink: #efeeeb; --muted: #aaa9a5; --line: #383838; --accent: #91cec5; --warm: #e6bd8a; }
+:root[data-theme="light"] { color-scheme: light; --paper: #fafafa; --surface: #eeeeec; --ink: #202221; --muted: #606660; --line: #d5d8d4; --accent: #216d64; --warm: #85571f; }
+html { height: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; font-size: 18px; line-height: 1.8; letter-spacing: 0; -webkit-text-size-adjust: 100%; height: 100vh; height: 100dvh; display: flex; flex-direction: column; overflow: hidden; }
+body.modal-open { overflow: hidden; }
+button, textarea, a { -webkit-tap-highlight-color: transparent; }
+button, textarea { font: inherit; color: inherit; }
+button, summary, a { touch-action: manipulation; }
+a { color: var(--accent); text-underline-offset: 4px; }
+a, p, h1, h2, h3, li, time { overflow-wrap: anywhere; }
+button, summary { cursor: pointer; }
+button { border: 1px solid var(--line); background: transparent; border-radius: 8px; }
+button:disabled { opacity: .3; cursor: default; }
+button:hover:not(:disabled), summary:hover { background: var(--surface); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+[tabindex="-1"]:focus { outline: none; }
+svg { width: 21px; height: 21px; flex: 0 0 21px; stroke-width: 1.7; }
+.icon-button { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; flex: 0 0 44px; }
+.masthead { position: relative; flex: 0 0 auto; z-index: 5; background: var(--paper); border-bottom: 1px solid var(--line); padding-top: env(safe-area-inset-top); }
+.masthead-inner { max-width: 1056px; margin: auto; min-height: 74px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 28px; }
+.brand { display: flex; align-items: baseline; gap: 14px; }
+h1 { font-size: 22px; line-height: 1.25; margin: 0; }
+.brand > span { font-size: 14px; color: var(--muted); }
+.header-tools { display: flex; gap: 8px; align-items: center; }
+.header-tools > time { font-size: 14px; color: var(--muted); margin-right: 10px; font-variant-numeric: tabular-nums; }
+.header-tools button { border: 0; }
+.sections { max-width: 760px; display: flex; gap: 32px; margin: auto; min-height: 44px; font-size: 15px; }
+.sections a { display: inline-flex; gap: 7px; align-items: center; padding: 6px 0 10px; color: var(--muted); text-decoration: none; border-bottom: 2px solid transparent; }
+.sections a[aria-current="true"] { color: var(--ink); border-color: var(--accent); }
+.sections a[aria-disabled="true"] { display: none; }
+.sections span { font-size: 13px; color: var(--accent); }
+main { width: 100%; flex: 1; min-height: 0; padding: 0 max(28px, calc((100% - 760px) / 2)) 42px; margin: 0 auto; overflow-y: auto; scroll-padding-top: 12px; scrollbar-width: thin; }
+.story { padding: 30px 0 52px; border-bottom: 1px solid var(--line); scroll-margin-top: 6px; }
+.story + .story { padding-top: 46px; }
+.eyebrow { color: var(--accent); font-size: 14px; font-weight: 600; margin: 0 0 16px; display: flex; align-items: center; gap: 12px; }
+.eyebrow span { color: var(--muted); font-weight: 400; }
+.story-media { margin: 0 0 24px; }
+.story-media img { display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover; background: #eee; border-radius: 8px; }
+.story-media.contain img { object-fit: contain; }
+.story-media figcaption { color: var(--muted); font-size: 12px; line-height: 1.5; margin-top: 8px; }
+.story-media figcaption a { color: inherit; }
+.story-media.image-failed img { display: none; }
+.story-media svg { display: block; width: 100%; height: auto; border-radius: 8px; }
+.story-media .cover-fallback { display: none; }
+.story-media.image-failed .cover-fallback { display: block; }
+h2 { font-size: 32px; line-height: 1.45; font-weight: 650; margin: 0 0 18px; }
+.metadata { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); font-size: 14px; line-height: 1.6; }
+.metadata time { font-variant-numeric: tabular-nums; }
+.byline { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; font-size: 14px; line-height: 1.6; margin-top: 7px; }
+.byline > span { color: var(--muted); }
+.source-label { color: var(--accent); text-decoration: none; }
+.source-label:hover { text-decoration: underline; }
+.product { color: var(--warm); font-size: 14px; margin: 18px 0 -10px; }
+.lead { font-size: 20px; line-height: 1.85; margin: 24px 0 20px; }
+.key-facts { padding-left: 24px; margin: 0 0 30px; }
+.key-facts li { padding-left: 6px; margin-bottom: 14px; }
+.key-facts li::marker { color: var(--muted); }
+.article-actions { position: relative; }
+.ask-action, .share-action, .full-report > summary { display: flex; align-items: center; justify-content: center; gap: 9px; min-height: 50px; padding: 10px 14px; font-size: 16px; line-height: 1.4; border: 1px solid var(--line); border-radius: 8px; }
+.ask-action { position: absolute; top: 0; left: 0; width: calc(33.333% - 8px); }
+.share-action { position: absolute; top: 0; right: 0; width: calc(33.333% - 8px); }
+summary { list-style: none; }
+summary::-webkit-details-marker { display: none; }
+.full-report > summary { width: calc(33.333% - 8px); margin: 0 auto; }
+.full-report > summary svg:last-child { width: 16px; height: 16px; flex-basis: 16px; }
+.full-report[open] > summary svg:last-child { transform: rotate(180deg); }
+.when-open, .full-report[open] .when-closed { display: none; }
+.full-report[open] .when-open { display: inline; }
+.report-body { margin-top: 28px; padding-top: 4px; border-top: 1px solid var(--line); font-size: 17px; }
+.report-body h3 { font-size: 17px; font-weight: 650; margin: 24px 0 8px; color: var(--warm); }
+.report-body p { margin: 0; }
+.sources { padding-top: 20px; margin-top: 28px; border-top: 1px solid var(--line); font-size: 14px; }
+.sources h4 { margin: 0 0 12px; font-size: 14px; font-weight: 600; color: var(--muted); }
+.sources a { display: block; margin-top: 14px; text-decoration: none; overflow-wrap: anywhere; }
+.sources a:hover span { text-decoration: underline; }
+.sources strong { display: block; font-weight: 600; }
+.sources span { display: block; color: var(--muted); line-height: 1.7; margin-top: 3px; }
+.research-notes { padding-top: 44px; }
+.research-notes h2 { font-size: 26px; }
+.note { border-bottom: 1px solid var(--line); }
+.note > summary { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 18px 0; font-size: 17px; }
+.note[open] > summary svg { transform: rotate(180deg); }
+.note-body { padding-bottom: 24px; font-size: 16px; }
+.reader-nav { position: relative; flex: 0 0 auto; align-self: center; display: flex; align-items: center; gap: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 4px; margin: 8px auto max(8px, env(safe-area-inset-bottom)); }
+.reader-nav button { border: 0; }
+#position { min-width: 112px; font-size: 14px; text-align: center; font-variant-numeric: tabular-nums; }
+dialog { border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); width: min(560px, calc(100% - 32px)); max-height: calc(100dvh - 48px); padding: 24px; overflow-y: auto; overscroll-behavior: contain; }
+dialog::backdrop { background: #0009; }
+.dialog-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
+.dialog-head h2 { font-size: 23px; margin: 0; }
+.dialog-head button { border: 0; }
+.ask-story-title { font-size: 17px; line-height: 1.7; margin: 0 0 20px; }
+label { display: block; font-size: 15px; margin: 10px 0 8px; }
+label > span { color: var(--muted); font-size: 13px; margin-left: 6px; }
+textarea { display: block; width: 100%; resize: vertical; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); padding: 12px; font-size: 16px; line-height: 1.7; }
+textarea::placeholder { color: var(--muted); }
+.context-details { margin-top: 16px; font-size: 14px; color: var(--muted); }
+.context-details > summary { padding: 8px 0; text-decoration: underline; text-underline-offset: 4px; }
+.context-details textarea { font-size: 14px; color: var(--ink); }
+.handoff-note { font-size: 13px; color: var(--muted); margin: 14px 0; line-height: 1.7; }
+.handoff-actions { display: flex; gap: 12px; align-items: center; }
+.primary-action { display: flex; align-items: center; justify-content: center; gap: 12px; flex: 1; min-height: 48px; padding: 10px 12px; border-radius: 8px; text-decoration: none; font-size: 16px; background: var(--accent); color: var(--paper); font-weight: 600; }
+.primary-action[aria-disabled="true"] { opacity: .45; cursor: not-allowed; }
+.status { color: var(--accent); min-height: 24px; margin: 12px 0 0; font-size: 14px; }
+.toc a { display: flex; gap: 14px; border-bottom: 1px solid var(--line); padding: 14px 0; text-decoration: none; font-size: 15px; line-height: 1.7; color: var(--ink); }
+.toc a span { color: var(--accent); flex: 0 0 26px; }
+.theme-toggle svg:last-child, [data-theme="light"] .theme-toggle svg:first-child { display: none; }
+[data-theme="light"] .theme-toggle svg:last-child { display: block; }
+.skip-link { position: fixed; left: 8px; top: -80px; z-index: 10; padding: 8px; background: var(--paper); }
+.skip-link:focus { top: 8px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.noscript { padding: 16px 24px 100px; font-size: 14px; }
+@media (max-width: 850px) { .sections { padding: 0 28px; } }
+@media (max-width: 600px) {
+  body { font-size: 17px; }
+  .masthead-inner { padding: 10px 18px; min-height: 66px; gap: 6px; }
+  .brand { display: block; }
+  .brand h1 { font-size: 20px; }
+  .brand > span { font-size: 12px; line-height: 1.3; display: block; margin-top: 3px; }
+  .header-tools { gap: 2px; }
+  .header-tools > time { font-size: 12px; margin-right: 4px; }
+  .header-tools .icon-button { width: 38px; height: 44px; flex-basis: 38px; }
+  .sections { padding: 0 18px; gap: 26px; font-size: 14px; }
+  main { padding: 0 18px 36px; }
+  .story { padding-top: 22px; }
+  .story + .story { padding-top: 36px; }
+  .eyebrow { margin-bottom: 12px; }
+  .story-media { margin-bottom: 20px; }
+  h2 { font-size: 26px; line-height: 1.5; margin-bottom: 14px; }
+  .lead { font-size: 18px; line-height: 1.9; margin-top: 22px; }
+  .key-facts { padding-left: 21px; }
+  .key-facts li { padding-left: 4px; margin-bottom: 16px; }
+  .ask-action, .share-action, .full-report > summary { padding: 10px 5px; font-size: 14px; gap: 5px; min-height: 50px; }
+  .full-report > summary svg:last-child { display: none; }
+  .report-body { font-size: 16px; }
+  dialog { padding: 20px; }
+}
+@media (max-width: 350px) {
+  .header-tools > time { display: none; }
+  .sections { gap: 20px; }
+  h2 { font-size: 24px; }
+  .ask-action, .share-action, .full-report > summary { font-size: 13px; gap: 4px; }
+  .ask-action svg, .share-action svg, .full-report > summary svg { width: 17px; height: 17px; flex-basis: 17px; }
+}
+@media print {
+  body { display: block; height: auto; overflow: visible; }
+  .masthead { position: static; }
+  .header-tools button, .reader-nav, .ask-action, .share-action, dialog { display: none; }
+  main { max-width: none; padding-bottom: 0; overflow: visible; }
+  body { color: #111; background: white; }
+  .story { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+  <a class="skip-link" href="#content">跳至新聞</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand"><h1>每日新聞</h1><span>全球與科技 AI</span></div>
+      <div class="header-tools"><time datetime="2026-12-14">2026-12-14</time>
+        <button class="icon-button theme-toggle" id="theme-toggle" title="切換淺色" aria-label="切換淺色"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-sun"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-moon"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></button>
+        <button class="icon-button" id="open-index" title="新聞目錄" aria-label="新聞目錄" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-list"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg></button>
+      </div>
+    </div>
+    <nav class="sections" aria-label="新聞分類">
+      <a href="#t1" data-section="tech" >科技／AI <span>10</span></a>
+      <a href="#1" data-section="world">全球焦點 <span>10</span></a>
+      <a href="#notes" data-section="notes">研究備註</a>
+    </nav>
+  </header>
+  <main id="content">
+    <article id="t1" class="story" data-category="tech" data-rank="T1" aria-labelledby="title-t1">
+      <p class="eyebrow">科技／AI <span>T1</span></p>
+      <!-- Image original: https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg --><figure class="story-media cover"><img src="assets/t1.jpg" alt="GPT‑6.3 Astra 官方模型發布主圖" width="1200" height="720" loading="eager" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="科技／AI示意卡：OpenAI 發表 GPT‑6.3 Astra，加入直接理解影片與聲音的能力" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#0f3b46"/><circle cx="1050" cy="120" r="300" fill="#5fd3c6" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#5fd3c6" opacity=".08"/><text x="72" y="118" fill="#5fd3c6" font-size="34" font-weight="700" letter-spacing="4">科技／AI · T1</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">OpenAI 發表 GPT‑6.3 Astra</tspan><tspan x="72" dy="84">，加入直接理解影片與聲音的能力</tspan></text><text x="72" y="640" fill="#5fd3c6" font-size="30">OpenAI／GPT‑6.3 Astra／ChatGP…</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-12</text></svg></div><figcaption>GPT‑6.3 Astra 官方模型發布主圖 <a href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank" rel="noopener noreferrer">OpenAI</a></figcaption></figure>
+      <h2 id="title-t1" tabindex="-1">OpenAI 發表 GPT‑6.3 Astra，加入直接理解影片與聲音的能力</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-11T19:00:00Z">2026-12-12 03:00:00（Asia/Taipei）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank" rel="noopener noreferrer">OpenAI 模型公告</a><a class="source-label" href="https://www.inside.com.tw/article/43154-openai-gpt-6-3-astra-native-video-audio" target="_blank" rel="noopener noreferrer">INSIDE</a><a class="source-label" href="https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/" target="_blank" rel="noopener noreferrer">GitHub Changelog</a></div>
+      <p class="product">OpenAI／GPT‑6.3 Astra／ChatGPT／API</p><p class="lead">OpenAI 推出新旗艦模型，將程式與專業工作能力的改進，和直接理解動態畫面與聲音的能力，放進同一代產品。</p>
+      <ul class="key-facts"><li>OpenAI 宣布提高 ChatGPT Plus、Pro、Business 的 Astra 用量，相對 GPT‑6.2 Astra 為三倍。</li><li>模型在 ChatGPT、Codex、API 的可用入口與功能不一定相同；GitHub Copilot 同一模型供應不另占一則。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="t1" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="t1" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-t1">
+          <summary aria-controls="full-t1"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-t1"><h3>事件背景與影響</h3><p>影音輸入讓使用者可交代只有聲音、動作或兩者相互配合才看得懂的工作，不必完全仰賴轉錄或擷取畫格。</p><h3>事件與發佈依據</h3><p>12/11 19:00 UTC 官方 RSS 記錄，並回查模型公告。</p><h3>收錄紀錄</h3><p>在近 14 個日期可取得的 11 份日報未發現同一事件。</p><h3>尚待確認</h3><p>效能及相對成本數據是 OpenAI 公布的測試，不能視為任何工作上的同等改善。</p><h3>相關實體與概念</h3><p>OpenAI／GPT‑6.3 Astra／ChatGPT／API</p><div class="sources"><h4>原始來源</h4><a href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank" rel="noopener noreferrer"><strong>OpenAI 模型公告</strong><span>https://openai.com/index/introducing-gpt-6-3-astra</span></a><a href="https://www.inside.com.tw/article/43154-openai-gpt-6-3-astra-native-video-audio" target="_blank" rel="noopener noreferrer"><strong>INSIDE</strong><span>https://www.inside.com.tw/article/43154-openai-gpt-6-3-astra-native-video-audio</span></a><a href="https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/" target="_blank" rel="noopener noreferrer"><strong>GitHub Changelog</strong><span>https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="t2" class="story" data-category="tech" data-rank="T2" aria-labelledby="title-t2">
+      <p class="eyebrow">科技／AI <span>T2</span></p>
+      <!-- Image original: https://cdn.arstechnica.net/wp-content/uploads/2026/12/Discord_Welcome_to_Phoenix.png --><figure class="story-media cover"><img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Discord_Welcome_to_Phoenix.png" alt="Ars Technica 報導所附 Phoenix 介面" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="科技／AI示意卡：Discord 以 Rust 重寫客戶端，Phoenix 開始向 Nitro 訂戶開放早期試用" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#0f3b46"/><circle cx="1050" cy="120" r="300" fill="#5fd3c6" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#5fd3c6" opacity=".08"/><text x="72" y="118" fill="#5fd3c6" font-size="34" font-weight="700" letter-spacing="4">科技／AI · T2</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">Discord 以 Rust 重寫客戶端</tspan><tspan x="72" dy="84">，Phoenix 開始向 Nitro 訂戶</tspan><tspan x="72" dy="84">開放早期試用</tspan></text><text x="72" y="640" fill="#5fd3c6" font-size="30">Discord／Phoenix／Nitro／Rust</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-11</text></svg></div><figcaption>Ars Technica 報導所附 Phoenix 介面 <a href="https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/" target="_blank" rel="noopener noreferrer">Discord／Ars Technica</a></figcaption></figure>
+      <h2 id="title-t2" tabindex="-1">Discord 以 Rust 重寫客戶端，Phoenix 開始向 Nitro 訂戶開放早期試用</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-11T15:50:23Z">2026-12-11 23:50:23（Asia/Taipei）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://support.discord.com/hc/en-us/articles/45653406599575-How-to-Try-Discord-Phoenix-with-Nitro-Early-Access/" target="_blank" rel="noopener noreferrer">Discord 支援文件</a><a class="source-label" href="https://discord.com/servers/169256939211980800" target="_blank" rel="noopener noreferrer">Discord Town Hall</a><a class="source-label" href="https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/" target="_blank" rel="noopener noreferrer">Ars Technica</a><a class="source-label" href="https://www.tomshardware.com/software/applications/discord-rebuilt-using-rust-to-reduce-impact-on-pc-resources-and-gaming-performance-early-access-program-up-to-10x-less-resource-intensive-using-less-ram-and-cpu" target="_blank" rel="noopener noreferrer">Tom’s Hardware</a></div>
+      <p class="product">Discord／Phoenix／Nitro／Rust</p><p class="lead">Discord 推出 Phoenix 早期試用，優先讓 Nitro 訂戶切換到重新實作的客戶端，平台及聊天內容保持原有架構。</p>
+      <ul class="key-facts"><li>目前是分批試用，桌面與手機有各自入口；瀏覽器不在 Nitro 早期試用範圍。</li><li>Discord 表示伺服器、訊息和設定會保留，並可從設定切回舊版。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="t2" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="t2" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-t2">
+          <summary aria-controls="full-t2"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-t2"><h3>事件背景與影響</h3><p>這是影響啟動時間與記憶體使用的底層改版，試用者可先在個別裝置測試而不必一起切換所有裝置。</p><h3>事件與發佈依據</h3><p>Discord 12/10 公開早期試用說明、Town Hall 12/11 宣布推出；Tom’s Hardware 12/11 15:50:23 UTC 是較早查證到的媒體報導。</p><h3>收錄紀錄</h3><p>在近 14 個日期可取得的 11 份日報未發現同一事件。</p><h3>尚待確認</h3><p>開發商宣稱速度改善，實際效能依裝置而異；全面免費更新尚無確定日期。</p><h3>相關實體與概念</h3><p>Discord／Phoenix／Nitro／Rust</p><div class="sources"><h4>原始來源</h4><a href="https://support.discord.com/hc/en-us/articles/45653406599575-How-to-Try-Discord-Phoenix-with-Nitro-Early-Access/" target="_blank" rel="noopener noreferrer"><strong>Discord 支援文件</strong><span>https://support.discord.com/hc/en-us/articles/45653406599575-How-to-Try-Discord-Phoenix-with-Nitro-Early-Access/</span></a><a href="https://discord.com/servers/169256939211980800" target="_blank" rel="noopener noreferrer"><strong>Discord Town Hall</strong><span>https://discord.com/servers/169256939211980800</span></a><a href="https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/" target="_blank" rel="noopener noreferrer"><strong>Ars Technica</strong><span>https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/</span></a><a href="https://www.tomshardware.com/software/applications/discord-rebuilt-using-rust-to-reduce-impact-on-pc-resources-and-gaming-performance-early-access-program-up-to-10x-less-resource-intensive-using-less-ram-and-cpu" target="_blank" rel="noopener noreferrer"><strong>Tom’s Hardware</strong><span>https://www.tomshardware.com/software/applications/discord-rebuilt-using-rust-to-reduce-impact-on-pc-resources-and-gaming-performance-early-access-program-up-to-10x-less-resource-intensive-using-less-ram-and-cpu</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="t3" class="story" data-category="tech" data-rank="T3" aria-labelledby="title-t3">
+      <p class="eyebrow">科技／AI <span>T3</span></p>
+      <!-- Image original: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.max-1440x810.jpg --><figure class="story-media cover"><img src="assets/t3.jpg" alt="Fitbit Air 更新的 Google 官方產品圖" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="科技／AI示意卡：Fitbit Air 新增游泳心率追蹤與 12 種運動，並調整同步與步數估算" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#0f3b46"/><circle cx="1050" cy="120" r="300" fill="#5fd3c6" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#5fd3c6" opacity=".08"/><text x="72" y="118" fill="#5fd3c6" font-size="34" font-weight="700" letter-spacing="4">科技／AI · T3</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">Fitbit Air 新增游泳心率追蹤</tspan><tspan x="72" dy="84">與 12 種運動，並調整同步與步</tspan><tspan x="72" dy="84">數估算</tspan></text><text x="72" y="640" fill="#5fd3c6" font-size="30">Google／Fitbit Air／Google He…</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-10</text></svg></div><figcaption>Fitbit Air 更新的 Google 官方產品圖 <a href="https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/" target="_blank" rel="noopener noreferrer">Google</a></figcaption></figure>
+      <h2 id="title-t3" tabindex="-1">Fitbit Air 新增游泳心率追蹤與 12 種運動，並調整同步與步數估算</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-10">2026-12-10（官方發布日期）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/" target="_blank" rel="noopener noreferrer">Google Fitbit 更新</a></div>
+      <p class="product">Google／Fitbit Air／Google Health</p><p class="lead">Google 讓 Fitbit Air 可在游泳訓練中追蹤心率，並擴充可記錄的運動種類。</p>
+      <ul class="key-facts"><li>新增的 12 種運動包括籃球、拳擊、登山車、匹克球與足球。</li><li>Google 表示更新也調整熱量估算、步數一致性及 Google Health App 同步。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="t3" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="t3" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-t3">
+          <summary aria-controls="full-t3"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-t3"><h3>事件背景與影響</h3><p>不用更換穿戴裝置，就能追蹤原先無法分開記錄的運動；游泳者也多了心率資料可回顧。</p><h3>事件與發佈依據</h3><p>Google 12/10 公告列出當期軟體更新，原頁只標日期。</p><h3>收錄紀錄</h3><p>在近 14 個日期可取得的 11 份日報未發現同一事件。</p><h3>尚待確認</h3><p>廠商未在公告中給出每款手機、每個市場的推送完成時間或精準度保證。</p><h3>相關實體與概念</h3><p>Google／Fitbit Air／Google Health</p><div class="sources"><h4>原始來源</h4><a href="https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/" target="_blank" rel="noopener noreferrer"><strong>Google Fitbit 更新</strong><span>https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="t4" class="story" data-category="tech" data-rank="T4" aria-labelledby="title-t4">
+      <p class="eyebrow">科技／AI <span>T4</span></p>
+      <figure class="story-media cover-card"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="科技／AI示意卡：GitHub Copilot 公開測試 Decision models，讓工作流程取得結構化分類結果" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#0f3b46"/><circle cx="1050" cy="120" r="300" fill="#5fd3c6" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#5fd3c6" opacity=".08"/><text x="72" y="118" fill="#5fd3c6" font-size="34" font-weight="700" letter-spacing="4">科技／AI · T4</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">GitHub Copilot 公開測試 De</tspan><tspan x="72" dy="84">cision models，讓工作流程取</tspan><tspan x="72" dy="84">得結構化分類結果</tspan></text><text x="72" y="640" fill="#5fd3c6" font-size="30">GitHub／Copilot SDK／Decision…</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-13</text></svg><figcaption>示意卡，非新聞照片：原文只有標誌或不相關圖片。</figcaption></figure>
+      <h2 id="title-t4" tabindex="-1">GitHub Copilot 公開測試 Decision models，讓工作流程取得結構化分類結果</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-12T20:14:56Z">2026-12-13 04:14:56（Asia/Taipei）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/" target="_blank" rel="noopener noreferrer">GitHub Changelog</a></div>
+      <p class="product">GitHub／Copilot SDK／Decision models</p><p class="lead">GitHub 向各 Copilot 方案開放程式化的決策模型測試，可讓工作流程以固定選項產生分類、路由或評分。</p>
+      <ul class="key-facts"><li>更新支援是非題、選擇題和評分等形式，並可回傳各選項的機率。</li><li>SDK 可在共享上下文的一次請求提交最多 32 個結構化問題；不出現在互動式模型選單。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="t4" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="t4" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-t4">
+          <summary aria-controls="full-t4"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-t4"><h3>事件背景與影響</h3><p>當系統只需在既定選項間判斷時，結構化輸出比讓一般聊天模型寫一段文字更便於後續處理。</p><h3>事件與發佈依據</h3><p>GitHub Changelog 12/12 20:14:56 UTC，標明 public preview。</p><h3>收錄紀錄</h3><p>在近 14 個日期可取得的 11 份日報未發現同一事件。</p><h3>尚待確認</h3><p>目前為公開測試，機率和分數不是校準或正確率保證；重要分派仍需要適當覆核。</p><h3>相關實體與概念</h3><p>GitHub／Copilot SDK／Decision models</p><div class="sources"><h4>原始來源</h4><a href="https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/" target="_blank" rel="noopener noreferrer"><strong>GitHub Changelog</strong><span>https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="t5" class="story" data-category="tech" data-rank="T5" aria-labelledby="title-t5">
+      <p class="eyebrow">科技／AI <span>T5</span></p>
+      <!-- Image original: https://imgproxy.divecdn.com/FjtODLyM1Sh3iUqn-liF0PQl5WeTDvvJDWs3az8q2u0/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aHJlYWRzX2ZyaWVuZHMyLnBuZw==.webp --><figure class="story-media cover"><img src="https://imgproxy.divecdn.com/FjtODLyM1Sh3iUqn-liF0PQl5WeTDvvJDWs3az8q2u0/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aHJlYWRzX2ZyaWVuZHMyLnBuZw==.webp" alt="Threads Friends 美國推出報導的介面預覽" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="科技／AI示意卡：Threads 將 Friends 名單擴至美國，最多可向 50 人分享限定貼文" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#0f3b46"/><circle cx="1050" cy="120" r="300" fill="#5fd3c6" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#5fd3c6" opacity=".08"/><text x="72" y="118" fill="#5fd3c6" font-size="34" font-weight="700" letter-spacing="4">科技／AI · T5</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">Threads 將 Friends 名單擴</tspan><tspan x="72" dy="84">至美國，最多可向 50 人分享限</tspan><tspan x="72" dy="84">定貼文</tspan></text><text x="72" y="640" fill="#5fd3c6" font-size="30">Meta／Threads Friends／限定分享</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-10</text></svg></div><figcaption>Threads Friends 美國推出報導的介面預覽 <a href="https://www.socialmediatoday.com/news/threads-expands-close-friends-feature-to-us-users/877031/" target="_blank" rel="noopener noreferrer">Social Media Today／Threads</a></figcaption></figure>
+      <h2 id="title-t5" tabindex="-1">Threads 將 Friends 名單擴至美國，最多可向 50 人分享限定貼文</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-10">2026-12-10（官方發布日期）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://www.threads.com/share/G1M0DSC3L" target="_blank" rel="noopener noreferrer">Threads 負責人公告</a><a class="source-label" href="https://www.socialmediatoday.com/news/threads-expands-close-friends-feature-to-us-users/877031/" target="_blank" rel="noopener noreferrer">Social Media Today</a><a class="source-label" href="https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/" target="_blank" rel="noopener noreferrer">TechCrunch</a></div>
+      <p class="product">Meta／Threads Friends／限定分享</p><p class="lead">Threads 把原本在少數市場測試的 Friends 名單帶到美國，讓貼文作者可選擇只讓指定追蹤者看到。</p>
+      <ul class="key-facts"><li>每份名單最多 50 人，限定貼文會以標記區分。</li><li>新增朋友後可能也能看到先前的 Friends 貼文，不宜將名單視為只影響未來貼文。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="t5" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="t5" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-t5">
+          <summary aria-controls="full-t5"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-t5"><h3>事件背景與影響</h3><p>擴大供應讓部分貼文不必公開；但名單是有歷史資料可見性的受眾設定，並不是加密私訊。</p><h3>事件與發佈依據</h3><p>Threads 負責人公告由行業媒體 12/10 查證擴至美國；TechCrunch 12/11 報導補充隱私與名單細節，未把它當成首次發布。</p><h3>收錄紀錄</h3><p>在近 14 個日期可取得的 11 份日報未發現同一事件。</p><h3>尚待確認</h3><p>尚無全球完成時間；Meta 部分帳戶可能較晚才看到選項。</p><h3>相關實體與概念</h3><p>Meta／Threads Friends／限定分享</p><div class="sources"><h4>原始來源</h4><a href="https://www.threads.com/share/G1M0DSC3L" target="_blank" rel="noopener noreferrer"><strong>Threads 負責人公告</strong><span>https://www.threads.com/share/G1M0DSC3L</span></a><a href="https://www.socialmediatoday.com/news/threads-expands-close-friends-feature-to-us-users/877031/" target="_blank" rel="noopener noreferrer"><strong>Social Media Today</strong><span>https://www.socialmediatoday.com/news/threads-expands-close-friends-feature-to-us-users/877031/</span></a><a href="https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/" target="_blank" rel="noopener noreferrer"><strong>TechCrunch</strong><span>https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="t6" class="story" data-category="tech" data-rank="T6" aria-labelledby="title-t6">
+      <p class="eyebrow">科技／AI <span>T6</span></p>
+      <!-- Image original: https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png --><figure class="story-media cover"><img src="assets/t6.png" alt="GitHub Desktop 4.0 更新主圖" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="科技／AI示意卡：GitHub Desktop 4.0 可依帳戶配置提交身分，並用 Copilot 拆分提交" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#0f3b46"/><circle cx="1050" cy="120" r="300" fill="#5fd3c6" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#5fd3c6" opacity=".08"/><text x="72" y="118" fill="#5fd3c6" font-size="34" font-weight="700" letter-spacing="4">科技／AI · T6</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">GitHub Desktop 4.0 可依帳</tspan><tspan x="72" dy="84">戶配置提交身分，並用 Copilot</tspan><tspan x="72" dy="84"> 拆分提交</tspan></text><text x="72" y="640" fill="#5fd3c6" font-size="30">GitHub Desktop 4.0／Git 提交／…</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-11</text></svg></div><figcaption>GitHub Desktop 4.0 更新主圖 <a href="https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/" target="_blank" rel="noopener noreferrer">GitHub</a></figcaption></figure>
+      <h2 id="title-t6" tabindex="-1">GitHub Desktop 4.0 可依帳戶配置提交身分，並用 Copilot 拆分提交</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-10T17:56:49Z">2026-12-11 01:56:49（Asia/Taipei）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/" target="_blank" rel="noopener noreferrer">GitHub Changelog</a></div>
+      <p class="product">GitHub Desktop 4.0／Git 提交／Copilot</p><p class="lead">桌面程式現在可使用指定帳戶的提交姓名和信箱，不必讓所有儲存庫沿用同一組設定；Copilot 也可協助按內容分組提交。</p>
+      <ul class="key-facts"><li>提交身分按儲存庫所指派的帳戶設定；與外部 Git 工具共享身分要另行啟用。</li><li>Copilot 輔助提交適用各 Copilot 方案，與 GitHub Desktop 可免費下載是兩件事。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="t6" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="t6" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-t6">
+          <summary aria-controls="full-t6"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-t6"><h3>事件背景與影響</h3><p>公私專案並用時，有助避免把個人信箱用在工作儲存庫；拆分提交仍需檢查變更是否正確分組。</p><h3>事件與發佈依據</h3><p>GitHub Changelog 12/10 17:56:49 UTC，「GitHub Desktop 4.0」正式更新。</p><h3>收錄紀錄</h3><p>在近 14 個日期可取得的 11 份日報未發現同一事件。</p><h3>尚待確認</h3><p>由 Copilot 產生的提交分組及訊息可能不符合團隊慣例，應在發布前人工核對。</p><h3>相關實體與概念</h3><p>GitHub Desktop 4.0／Git 提交／Copilot</p><div class="sources"><h4>原始來源</h4><a href="https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/" target="_blank" rel="noopener noreferrer"><strong>GitHub Changelog</strong><span>https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="t7" class="story" data-category="tech" data-rank="T7" aria-labelledby="title-t7">
+      <p class="eyebrow">科技／AI <span>T7</span></p>
+      <!-- Image original: https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Credentials.max-1440x810.png --><figure class="story-media cover"><img src="assets/t7.png" alt="Google 官方 SynthID 與 C2PA 主圖" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="科技／AI示意卡：Google SynthID Detector 加查 C2PA 內容憑證，圖像 Verify AI API 正式開放" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#0f3b46"/><circle cx="1050" cy="120" r="300" fill="#5fd3c6" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#5fd3c6" opacity=".08"/><text x="72" y="118" fill="#5fd3c6" font-size="34" font-weight="700" letter-spacing="4">科技／AI · T7</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">Google SynthID Detector </tspan><tspan x="72" dy="84">加查 C2PA 內容憑證，圖像 Ver</tspan><tspan x="72" dy="84">ify AI API 正式開放</tspan></text><text x="72" y="640" fill="#5fd3c6" font-size="30">Google／SynthID Detector／C2P…</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-10</text></svg></div><figcaption>Google 官方 SynthID 與 C2PA 主圖 <a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/" target="_blank" rel="noopener noreferrer">Google</a></figcaption></figure>
+      <h2 id="title-t7" tabindex="-1">Google SynthID Detector 加查 C2PA 內容憑證，圖像 Verify AI API 正式開放</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-10">2026-12-10（官方發布日期）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/" target="_blank" rel="noopener noreferrer">Google 官方公告</a></div>
+      <p class="product">Google／SynthID Detector／C2PA／Verify AI API</p><p class="lead">SynthID Detector 可在同一入口檢查 Google 與合作方的浮水印，以及檔案有沒有 C2PA 內容憑證。</p>
+      <ul class="key-facts"><li>線上檢測器涵蓋上傳的圖片、影片及音訊；新正式開放的 Verify AI API 僅指圖片。</li><li>Google 將多家合作方列為支援項目，但資料是否保留相關訊號視來源而定。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="t7" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="t7" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-t7">
+          <summary aria-controls="full-t7"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-t7"><h3>事件背景與影響</h3><p>兩種訊號用途不同：內容憑證提供出處線索，浮水印可提供特定系統的生成訊號；整合後較易比對。</p><h3>事件與發佈依據</h3><p>Google 12/10 公告，含檢測器新能力與 Google Cloud API 正式開放段落。</p><h3>收錄紀錄</h3><p>在近 14 個日期可取得的 11 份日報未發現同一事件。</p><h3>尚待確認</h3><p>沒有偵測到不等於由真人創作，也不能靠單一檢測結果證明內容真偽。</p><h3>相關實體與概念</h3><p>Google／SynthID Detector／C2PA／Verify AI API</p><div class="sources"><h4>原始來源</h4><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/" target="_blank" rel="noopener noreferrer"><strong>Google 官方公告</strong><span>https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="t8" class="story" data-category="tech" data-rank="T8" aria-labelledby="title-t8">
+      <p class="eyebrow">科技／AI <span>T8</span></p>
+      <!-- Image original: https://about.fb.com/wp-content/uploads/2026/12/WA-Scam-Alert__Header.jpg --><figure class="story-media cover"><img src="assets/t8.jpg" alt="WhatsApp Scam Alert 官方介面示範" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="科技／AI示意卡：WhatsApp 開始推出 Scam Alert，讓陌生訊息的疑似詐騙提醒在手機上運算" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#0f3b46"/><circle cx="1050" cy="120" r="300" fill="#5fd3c6" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#5fd3c6" opacity=".08"/><text x="72" y="118" fill="#5fd3c6" font-size="34" font-weight="700" letter-spacing="4">科技／AI · T8</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">WhatsApp 開始推出 Scam Ale</tspan><tspan x="72" dy="84">rt，讓陌生訊息的疑似詐騙提醒</tspan><tspan x="72" dy="84">在手機上運算</tspan></text><text x="72" y="640" fill="#5fd3c6" font-size="30">Meta／WhatsApp／Scam Alert</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-07</text></svg></div><figcaption>WhatsApp Scam Alert 官方介面示範 <a href="https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/" target="_blank" rel="noopener noreferrer">Meta</a></figcaption></figure>
+      <h2 id="title-t8" tabindex="-1">WhatsApp 開始推出 Scam Alert，讓陌生訊息的疑似詐騙提醒在手機上運算</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-07">2026-12-07（官方發布日期）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/" target="_blank" rel="noopener noreferrer">Meta Newsroom</a><a class="source-label" href="https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/" target="_blank" rel="noopener noreferrer">WIRED</a></div>
+      <p class="product">Meta／WhatsApp／Scam Alert</p><p class="lead">WhatsApp 增加選用的防詐提醒。訊息被判為可能有風險時，會在聊天室內提醒收件者，由本人決定如何處理。</p>
+      <ul class="key-facts"><li>Meta 表示首批為廣泛使用英語的市場，且用戶需自行啟用。</li><li>用戶可依提醒決定封鎖、通報或信任對話；功能不是自動判定發件者違法。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="t8" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="t8" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-t8">
+          <summary aria-controls="full-t8"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-t8"><h3>事件背景與影響</h3><p>把提醒放在可能遭詐的互動之前，可多一次查核機會；在手機端執行，不須為此把私人訊息送往伺服器。</p><h3>事件與發佈依據</h3><p>Meta 頁面顯示 12/07 開始推出，HTML 發布欄為 12/08 05:00:30 UTC，兩者日期不同；保留官方頁面所示日期，WIRED 12/12 為後續報導。</p><h3>收錄紀錄</h3><p>在近 14 個日期可取得的 11 份日報未發現同一事件。</p><h3>尚待確認</h3><p>偵測可能誤判或漏報，尚無全面推出至各語言與市場的日期。</p><h3>相關實體與概念</h3><p>Meta／WhatsApp／Scam Alert</p><div class="sources"><h4>原始來源</h4><a href="https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/" target="_blank" rel="noopener noreferrer"><strong>Meta Newsroom</strong><span>https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/</span></a><a href="https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/" target="_blank" rel="noopener noreferrer"><strong>WIRED</strong><span>https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="t9" class="story" data-category="tech" data-rank="T9" aria-labelledby="title-t9">
+      <p class="eyebrow">科技／AI <span>T9</span></p>
+      <figure class="story-media cover-card"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="科技／AI示意卡：Karman 宣布募資 3.2 億美元，擴充 AI 資料中心冷卻業務" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#0f3b46"/><circle cx="1050" cy="120" r="300" fill="#5fd3c6" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#5fd3c6" opacity=".08"/><text x="72" y="118" fill="#5fd3c6" font-size="34" font-weight="700" letter-spacing="4">科技／AI · T9</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">Karman 宣布募資 3.2 億美元</tspan><tspan x="72" dy="84">，擴充 AI 資料中心冷卻業務</tspan></text><text x="72" y="640" fill="#5fd3c6" font-size="30">Karman Industries／B 輪融資／…</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-11</text></svg><figcaption>示意卡，非新聞照片：原文只有標誌或不相關圖片。</figcaption></figure>
+      <h2 id="title-t9" tabindex="-1">Karman 宣布募資 3.2 億美元，擴充 AI 資料中心冷卻業務</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-11T14:00:00Z">2026-12-11 22:00:00（Asia/Taipei）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://www.globenewswire.com/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-orders.html" target="_blank" rel="noopener noreferrer">Karman 原始新聞稿</a><a class="source-label" href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/" target="_blank" rel="noopener noreferrer">TechCrunch</a></div>
+      <p class="product">Karman Industries／B 輪融資／資料中心冷卻</p><p class="lead">Karman Industries 公布 B 輪募資 3.2 億美元，投後估值 16 億美元，將資本用於擴充資料中心的散熱及電力設備。</p>
+      <ul class="key-facts"><li>融資金額與估值來自公司公告，不能當成產品營收。</li><li>公司主張其熱泵設備能以較少占地及用電搬移等量熱能。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="t9" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="t9" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-t9">
+          <summary aria-controls="full-t9"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-t9"><h3>事件背景與影響</h3><p>AI 基礎設施的瓶頸不只在晶片，大規模散熱系統能否快速安裝、維修及擴充也是支出的一部分。</p><h3>事件與發佈依據</h3><p>公司原始新聞稿 12/11 09:00 EST（14:00 UTC），TechCrunch 同日核對。</p><h3>收錄紀錄</h3><p>在近 14 個日期可取得的 11 份日報未發現同一事件。</p><h3>尚待確認</h3><p>節能及安裝效率數字是公司工程估算；訂單與需求不等於已完工容量。</p><h3>相關實體與概念</h3><p>Karman Industries／B 輪融資／資料中心冷卻</p><div class="sources"><h4>原始來源</h4><a href="https://www.globenewswire.com/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-orders.html" target="_blank" rel="noopener noreferrer"><strong>Karman 原始新聞稿</strong><span>https://www.globenewswire.com/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-orders.html</span></a><a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/" target="_blank" rel="noopener noreferrer"><strong>TechCrunch</strong><span>https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="t10" class="story" data-category="tech" data-rank="T10" aria-labelledby="title-t10">
+      <p class="eyebrow">科技／AI <span>T10</span></p>
+      <figure class="story-media cover-card"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="科技／AI示意卡：Nexstrom 在工研院安裝晶圓級沉積設備，啟動二維半導體多年合作" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#0f3b46"/><circle cx="1050" cy="120" r="300" fill="#5fd3c6" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#5fd3c6" opacity=".08"/><text x="72" y="118" fill="#5fd3c6" font-size="34" font-weight="700" letter-spacing="4">科技／AI · T10</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">Nexstrom 在工研院安裝晶圓級</tspan><tspan x="72" dy="84">沉積設備，啟動二維半導體多年合</tspan><tspan x="72" dy="84">作</tspan></text><text x="72" y="640" fill="#5fd3c6" font-size="30">Nexstrom／工研院／二維半導體／CW…</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-11</text></svg><figcaption>示意卡，非新聞照片：原文只有標誌或不相關圖片。</figcaption></figure>
+      <h2 id="title-t10" tabindex="-1">Nexstrom 在工研院安裝晶圓級沉積設備，啟動二維半導體多年合作</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-11">2026-12-11（官方發布日期）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://www.taiwannews.com.tw/news/6487430" target="_blank" rel="noopener noreferrer">Nexstrom 公司稿／Taiwan News</a><a class="source-label" href="https://technews.tw/2026/12/13/nexstrom/" target="_blank" rel="noopener noreferrer">科技新報</a><a class="source-label" href="https://www.southeastasiaconnect.com/nexstrom-itri-taiwan-first-overseas-deposition-tool-20261211/" target="_blank" rel="noopener noreferrer">Southeast Asia Connect</a></div>
+      <p class="product">Nexstrom／工研院／二維半導體／CWCVD</p><p class="lead">新加坡半導體設備商 Nexstrom 在台灣工研院設置晶圓級冷壁式化學氣相沉積系統，將驗證二維材料如何整合進晶圓製程。</p>
+      <ul class="key-facts"><li>合作計畫為多年期，重點在測試薄膜均勻性、重複性和晶圓製程銜接。</li><li>這是 Nexstrom 宣布的首個海外安裝點，設備落地不等於已有代工客戶量產。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="t10" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="t10" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-t10">
+          <summary aria-controls="full-t10"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-t10"><h3>事件背景與影響</h3><p>它把材料實驗推進到設備與製程整合階段，但是否成熟到可用於晶圓代工量產仍須實證。</p><h3>事件與發佈依據</h3><p>Nexstrom 12/11 公司稿確立已安裝；12/13 科技新報是後續報導。</p><h3>收錄紀錄</h3><p>在近 14 個日期可取得的 11 份日報未發現同一事件。</p><h3>尚待確認</h3><p>公告沒有給出量產良率、客戶資格或量產日期。</p><h3>相關實體與概念</h3><p>Nexstrom／工研院／二維半導體／CWCVD</p><div class="sources"><h4>原始來源</h4><a href="https://www.taiwannews.com.tw/news/6487430" target="_blank" rel="noopener noreferrer"><strong>Nexstrom 公司稿／Taiwan News</strong><span>https://www.taiwannews.com.tw/news/6487430</span></a><a href="https://technews.tw/2026/12/13/nexstrom/" target="_blank" rel="noopener noreferrer"><strong>科技新報</strong><span>https://technews.tw/2026/12/13/nexstrom/</span></a><a href="https://www.southeastasiaconnect.com/nexstrom-itri-taiwan-first-overseas-deposition-tool-20261211/" target="_blank" rel="noopener noreferrer"><strong>Southeast Asia Connect</strong><span>https://www.southeastasiaconnect.com/nexstrom-itri-taiwan-first-overseas-deposition-tool-20261211/</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="1" class="story" data-category="world" data-rank="1" aria-labelledby="title-1">
+      <p class="eyebrow">全球焦點 <span>1</span></p>
+      <!-- Image original: https://images.euronews.com/articles/stories/10/03/22/58/1536x864_cmsv2_b8f6e07d-5055-5c10-abe4-68da83ad11ba-10032258.jpg --><figure class="story-media cover"><img src="https://images.euronews.com/articles/stories/10/03/22/58/1536x864_cmsv2_b8f6e07d-5055-5c10-abe4-68da83ad11ba-10032258.jpg" alt="巴里奇廠區爆炸後殘骸的報導預覽" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="全球焦點示意卡：塞爾維亞更新巴里奇工廠爆炸傷亡，宣布提高國防設施警戒" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#3a2a12"/><circle cx="1050" cy="120" r="300" fill="#f0b45c" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#f0b45c" opacity=".08"/><text x="72" y="118" fill="#f0b45c" font-size="34" font-weight="700" letter-spacing="4">全球焦點 · 1</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">塞爾維亞更新巴里奇工廠爆炸傷亡</tspan><tspan x="72" dy="84">，宣布提高國防設施警戒</tspan></text><text x="72" y="640" fill="#f0b45c" font-size="30">塞爾維亞政府</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-13</text></svg></div><figcaption>巴里奇廠區爆炸後殘骸的報導預覽 <a href="https://www.euronews.com/2026/12/13/serbia-begins-national-mourning-after-deadly-factory-blast" target="_blank" rel="noopener noreferrer">美聯社／Euronews</a></figcaption></figure>
+      <h2 id="title-1" tabindex="-1">塞爾維亞更新巴里奇工廠爆炸傷亡，宣布提高國防設施警戒</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-13T09:48:30Z">2026-12-13 17:48:30（Asia/Taipei）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://www.srbija.gov.rs/vest/en/291834/bodies-of-two-more-baric-explosion-victims-found.php" target="_blank" rel="noopener noreferrer">塞爾維亞政府</a><a class="source-label" href="https://apnews.com/article/39ab602ec724daa5d71201a8e8742f84" target="_blank" rel="noopener noreferrer">美聯社</a></div>
+      <p class="lead">塞爾維亞稱巴里奇工廠爆炸已造成 13 人死亡、逾 1,700 人受傷，並提高軍事及國防工業設施的安全措施。</p>
+      <ul class="key-facts"><li>塞爾維亞政府另證實救難人員找到兩名罹難者，讓先前所報死亡人數增加。</li><li>爆炸波及居民區，有住戶需撤離；搜救、安置及調查同步進行。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="1" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="1" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-1">
+          <summary aria-controls="full-1"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-1"><h3>事件背景與影響</h3><p>新資訊是傷亡上修及政府採取警戒；警方仍在調查，不能由區域安全緊張推斷事故原因。</p><h3>事件與發佈依據</h3><p>12/13 國安會後公布警戒與傷亡；美聯社當日 09:48:30 UTC 報導。</p><h3>收錄紀錄</h3><p>在近 14 個日期可取得的 11 份日報未發現同一事件。</p><h3>尚待確認</h3><p>早期報導與影片仍列 11 人死亡；後續政府和美聯社文字更新至 13 人。肇因未定。</p><h3>相關實體與概念</h3><p>塞爾維亞／巴里奇／代理總統 Aleksandar Čupić／工業事故</p><div class="sources"><h4>原始來源</h4><a href="https://www.srbija.gov.rs/vest/en/291834/bodies-of-two-more-baric-explosion-victims-found.php" target="_blank" rel="noopener noreferrer"><strong>塞爾維亞政府</strong><span>https://www.srbija.gov.rs/vest/en/291834/bodies-of-two-more-baric-explosion-victims-found.php</span></a><a href="https://apnews.com/article/39ab602ec724daa5d71201a8e8742f84" target="_blank" rel="noopener noreferrer"><strong>美聯社</strong><span>https://apnews.com/article/39ab602ec724daa5d71201a8e8742f84</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="2" class="story" data-category="world" data-rank="2" aria-labelledby="title-2">
+      <p class="eyebrow">全球焦點 <span>2</span></p>
+      <!-- Image original: https://dims.apnews.com/dims4/default/0d52183/2147483647/strip/true/crop/6144x4096%2B0%2B0/resize/599x399!/quality/90/?url=https://assets.apnews.com/71/f2/5df43e86428de4bcc976fbcca2f0/950d2958878b4a07931a96aa58021de5 --><figure class="story-media cover"><img src="https://dims.apnews.com/dims4/default/0d52183/2147483647/strip/true/crop/6144x4096%2B0%2B0/resize/599x399!/quality/90/?url=https://assets.apnews.com/71/f2/5df43e86428de4bcc976fbcca2f0/950d2958878b4a07931a96aa58021de5" alt="澤倫斯基 12/08 在芬蘭的資料照，非本次聲明畫面" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="全球焦點示意卡：續報｜普丁將遠端參與 G20，澤倫斯基在新一輪能源設施受損後籲勿讓俄羅斯重返國際舞台" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#3a2a12"/><circle cx="1050" cy="120" r="300" fill="#f0b45c" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#f0b45c" opacity=".08"/><text x="72" y="118" fill="#f0b45c" font-size="34" font-weight="700" letter-spacing="4">全球焦點 · 2</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">續報｜普丁將遠端參與 G20，澤</tspan><tspan x="72" dy="84">倫斯基在新一輪能源設施受損後籲</tspan><tspan x="72" dy="84">勿讓俄羅斯重返國際舞台</tspan></text><text x="72" y="640" fill="#f0b45c" font-size="30">美聯社</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-13</text></svg></div><figcaption>澤倫斯基 12/08 在芬蘭的資料照，非本次聲明畫面 <a href="https://apnews.com/article/545cf38e4968ca9689ce69ba973835df" target="_blank" rel="noopener noreferrer">Roni Rekomaa／Lehtikuva／美聯社</a></figcaption></figure>
+      <h2 id="title-2" tabindex="-1">續報｜普丁將遠端參與 G20，澤倫斯基在新一輪能源設施受損後籲勿讓俄羅斯重返國際舞台</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-13T11:40:33Z">2026-12-13 19:40:33（Asia/Taipei）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://apnews.com/article/545cf38e4968ca9689ce69ba973835df" target="_blank" rel="noopener noreferrer">美聯社</a></div>
+      <p class="lead">俄方發言人稱普丁將遠端出席 G20，外長拉夫羅夫率團與會。澤倫斯基呼籲各國不要在俄方持續攻擊烏克蘭的情況下恢復正常往來。</p>
+      <ul class="key-facts"><li>烏方稱夜間攻擊損及多個地區的關鍵基礎設施，影響規模仍在評估。</li><li>截至截點，G20 尚未開始，美方斡旋沒有帶來已生效的停火。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="2" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="2" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-2">
+          <summary aria-controls="full-2"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-2"><h3>事件背景與影響</h3><p>同一天出現俄方參與峰會方式的正式說明和烏方新的基礎設施損害通報，反映外交與民生危機同時發展。</p><h3>事件與發佈依據</h3><p>美聯社 12/13 11:40:33 UTC 報導克里姆林宮最新確認及烏方通報。</p><h3>收錄紀錄</h3><p>2026-12-10 已報美方回應烏方與談判評估；本次新增克里姆林宮確認普丁遠端與會，以及烏方通報夜間設施受損。</p><h3>尚待確認</h3><p>基礎設施損害來自烏方通報；各方對談判進度的說法仍不同。</p><h3>相關實體與概念</h3><p>烏克蘭／澤倫斯基／俄羅斯／G20／關鍵基礎設施</p><div class="sources"><h4>原始來源</h4><a href="https://apnews.com/article/545cf38e4968ca9689ce69ba973835df" target="_blank" rel="noopener noreferrer"><strong>美聯社</strong><span>https://apnews.com/article/545cf38e4968ca9689ce69ba973835df</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="3" class="story" data-category="world" data-rank="3" aria-labelledby="title-3">
+      <p class="eyebrow">全球焦點 <span>3</span></p>
+      <!-- Image original: https://dims.apnews.com/dims4/default/c977b2d/2147483647/strip/true/crop/6240x4160%2B0%2B0/resize/599x399!/quality/90/?url=https://assets.apnews.com/bc/19/808128022925a7d10dc49d206023/48addb53c7404ae19031045cb444904a --><figure class="story-media cover"><img src="https://dims.apnews.com/dims4/default/c977b2d/2147483647/strip/true/crop/6240x4160%2B0%2B0/resize/599x399!/quality/90/?url=https://assets.apnews.com/bc/19/808128022925a7d10dc49d206023/48addb53c7404ae19031045cb444904a" alt="特拉維夫抗議新政府的報導主題圖，非內閣或法院現場" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="全球焦點示意卡：續報｜以色列總理通知最高法院院長，內閣將審議 10 月 7 日安全失誤的國家調查" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#3a2a12"/><circle cx="1050" cy="120" r="300" fill="#f0b45c" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#f0b45c" opacity=".08"/><text x="72" y="118" fill="#f0b45c" font-size="34" font-weight="700" letter-spacing="4">全球焦點 · 3</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">續報｜以色列總理通知最高法院院</tspan><tspan x="72" dy="84">長，內閣將審議 10 月 7 日安</tspan><tspan x="72" dy="84">全失誤的國家調查</tspan></text><text x="72" y="640" fill="#f0b45c" font-size="30">以色列總理辦公室</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-13</text></svg></div><figcaption>特拉維夫抗議新政府的報導主題圖，非內閣或法院現場 <a href="https://apnews.com/article/6fdedcb3fc6103b5af10481cda63fd8b" target="_blank" rel="noopener noreferrer">Maya Levin／美聯社</a></figcaption></figure>
+      <h2 id="title-3" tabindex="-1">續報｜以色列總理通知最高法院院長，內閣將審議 10 月 7 日安全失誤的國家調查</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-13T10:33:55Z">2026-12-13 18:33:55（Asia/Taipei）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://www.gov.il/he/pages/spoke-court131226" target="_blank" rel="noopener noreferrer">以色列總理辦公室</a><a class="source-label" href="https://apnews.com/article/6fdedcb3fc6103b5af10481cda63fd8b" target="_blank" rel="noopener noreferrer">美聯社</a><a class="source-label" href="https://main.knesset.gov.il/en/news/pressreleases/pages/press101226q.aspx" target="_blank" rel="noopener noreferrer">以色列國會 12/10 背景</a></div>
+      <p class="lead">艾森科特告知最高法院院長，內閣預計週一審議成立國家調查委員會，釐清 2023 年 10 月 7 日襲擊前的安全失誤。</p>
+      <ul class="key-facts"><li>以色列國會 12/10 已舉行新政府就職會議；12/13 是新的程序說明。</li><li>此案預期由國家調查機制處理；具體調查範圍及成員尚未公布。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="3" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="3" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-3">
+          <summary aria-controls="full-3"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-3"><h3>事件背景與影響</h3><p>調查從新政府的一般承諾，推進到通知相關機關和擬定內閣決議日。</p><h3>事件與發佈依據</h3><p>總理辦公室 12/13 發布通話消息；美聯社 10:33:55 UTC 報導時程。</p><h3>收錄紀錄</h3><p>2026-12-08 已報新政府信任案將交國會；本次新增艾森科特就職後與司法首長確認國家調查的內閣程序。</p><h3>尚待確認</h3><p>截點前內閣尚未完成審議，不能當成委員會已成立或已有責任結論。</p><h3>相關實體與概念</h3><p>以色列／總理艾森科特／最高法院院長艾密特／國家調查委員會</p><div class="sources"><h4>原始來源</h4><a href="https://www.gov.il/he/pages/spoke-court131226" target="_blank" rel="noopener noreferrer"><strong>以色列總理辦公室</strong><span>https://www.gov.il/he/pages/spoke-court131226</span></a><a href="https://apnews.com/article/6fdedcb3fc6103b5af10481cda63fd8b" target="_blank" rel="noopener noreferrer"><strong>美聯社</strong><span>https://apnews.com/article/6fdedcb3fc6103b5af10481cda63fd8b</span></a><a href="https://main.knesset.gov.il/en/news/pressreleases/pages/press101226q.aspx" target="_blank" rel="noopener noreferrer"><strong>以色列國會 12/10 背景</strong><span>https://main.knesset.gov.il/en/news/pressreleases/pages/press101226q.aspx</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="4" class="story" data-category="world" data-rank="4" aria-labelledby="title-4">
+      <p class="eyebrow">全球焦點 <span>4</span></p>
+      <!-- Image original: https://static.time.com/v3/assets/bltea6093859af6183b/blt359a5edceff4e35b/6b1db92944f4dea0fc219792/GettyImages-2308980040.jpg?branch=production&amp;width=1024&amp;quality=75&amp;auto=webp&amp;crop=16:9 --><figure class="story-media cover"><img src="https://static.time.com/v3/assets/bltea6093859af6183b/blt359a5edceff4e35b/6b1db92944f4dea0fc219792/GettyImages-2308980040.jpg?branch=production&amp;width=1024&amp;quality=75&amp;auto=webp&amp;crop=16:9" alt="撥款法報導主題預覽圖，非簽字畫面" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="全球焦點示意卡：續報｜川普簽署短期撥款法，多數聯邦機關資金延至 2027 年 3 月 19 日" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#3a2a12"/><circle cx="1050" cy="120" r="300" fill="#f0b45c" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#f0b45c" opacity=".08"/><text x="72" y="118" fill="#f0b45c" font-size="34" font-weight="700" letter-spacing="4">全球焦點 · 4</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">續報｜川普簽署短期撥款法，多數</tspan><tspan x="72" dy="84">聯邦機關資金延至 2027 年 3 </tspan><tspan x="72" dy="84">月 19 日</tspan></text><text x="72" y="640" fill="#f0b45c" font-size="30">白宮簽署公告</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-13</text></svg></div><figcaption>撥款法報導主題預覽圖，非簽字畫面 <a href="https://time.com/article/2026/12/12/trump-signs-stopgap-funding-bill-to-fund-government-through-march/" target="_blank" rel="noopener noreferrer">Getty Images／TIME</a></figcaption></figure>
+      <h2 id="title-4" tabindex="-1">續報｜川普簽署短期撥款法，多數聯邦機關資金延至 2027 年 3 月 19 日</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-12T17:59:34Z">2026-12-13 01:59:34（Asia/Taipei）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/" target="_blank" rel="noopener noreferrer">白宮簽署公告</a><a class="source-label" href="https://apnews.com/article/f13c82f6a5b1f25e14dc8a0cf4792a03" target="_blank" rel="noopener noreferrer">美聯社</a></div>
+      <p class="lead">川普將國會通過的 H.R. 1520 簽署成法，使多數聯邦機關的經費延續至明年 3 月 19 日。</p>
+      <ul class="key-facts"><li>退伍軍人事務、軍事建設與立法部門得到整個會計年度的撥款。</li><li>新法亦延續部分即將到期的計畫與授權。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="4" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="4" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-4">
+          <summary aria-controls="full-4"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-4"><h3>事件背景與影響</h3><p>與眾院單獨通過不同，總統簽字讓撥款有法律效力，避免這輪停擺。</p><h3>事件與發佈依據</h3><p>白宮確認 12/12 簽署；美聯社 17:59:34 UTC 報導簽署，落在窗內。</p><h3>收錄紀錄</h3><p>2026-12-10 已報眾院表決；本次新增總統簽署及確定法律效力。</p><h3>尚待確認</h3><p>多數機關沒有取得全年預算，明年 3 月仍須再就撥款作決定。</p><h3>相關實體與概念</h3><p>白宮／美國國會／H.R. 1520／短期撥款</p><div class="sources"><h4>原始來源</h4><a href="https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/" target="_blank" rel="noopener noreferrer"><strong>白宮簽署公告</strong><span>https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/</span></a><a href="https://apnews.com/article/f13c82f6a5b1f25e14dc8a0cf4792a03" target="_blank" rel="noopener noreferrer"><strong>美聯社</strong><span>https://apnews.com/article/f13c82f6a5b1f25e14dc8a0cf4792a03</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="5" class="story" data-category="world" data-rank="5" aria-labelledby="title-5">
+      <p class="eyebrow">全球焦點 <span>5</span></p>
+      <!-- Image original: https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/4e824ebd6ee2a62e7d143386594b3028cdd201b1d5cef518a3e4a656aa49b6b2-1024x682.jpg --><figure class="story-media cover"><img src="https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/4e824ebd6ee2a62e7d143386594b3028cdd201b1d5cef518a3e4a656aa49b6b2-1024x682.jpg" alt="莫迪 12/11 抵達加拿大，非談判宣布現場" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="全球焦點示意卡：續報｜加拿大與印度宣布完成經濟夥伴協定談判，尚未簽署生效" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#3a2a12"/><circle cx="1050" cy="120" r="300" fill="#f0b45c" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#f0b45c" opacity=".08"/><text x="72" y="118" fill="#f0b45c" font-size="34" font-weight="700" letter-spacing="4">全球焦點 · 5</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">續報｜加拿大與印度宣布完成經濟</tspan><tspan x="72" dy="84">夥伴協定談判，尚未簽署生效</tspan></text><text x="72" y="640" fill="#f0b45c" font-size="30">加拿大總理辦公室</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-12</text></svg></div><figcaption>莫迪 12/11 抵達加拿大，非談判宣布現場 <a href="https://toronto.citynews.ca/2026/12/12/indian-prime-minister-narendra-modi-set-to-visit-parliament-hill-rideau-hall-today/" target="_blank" rel="noopener noreferrer">Nick Kozak／加拿大通訊社／CityNews</a></figcaption></figure>
+      <h2 id="title-5" tabindex="-1">續報｜加拿大與印度宣布完成經濟夥伴協定談判，尚未簽署生效</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-12">2026-12-12（官方發布日期）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security" target="_blank" rel="noopener noreferrer">加拿大總理辦公室</a><a class="source-label" href="https://www.pm.gc.ca/en/news/statements/2026/12/12/joint-statement-prime-minister-carney-and-prime-minister-modi" target="_blank" rel="noopener noreferrer">加印聯合聲明</a><a class="source-label" href="https://toronto.citynews.ca/2026/12/12/indian-prime-minister-narendra-modi-set-to-visit-parliament-hill-rideau-hall-today/" target="_blank" rel="noopener noreferrer">加拿大通訊社／CityNews</a></div>
+      <p class="lead">加拿大與印度總理宣布完成全面經濟夥伴協定談判，將把雙邊合作延伸至市場准入、投資和供應鏈。</p>
+      <ul class="key-facts"><li>加方稱協定若全面實施，將降低或移除涉及逾 95% 貿易的關稅與非關稅障礙。</li><li>兩國提出到 2030 年將雙邊貿易加倍至 700 億加元的目標。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="5" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="5" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-5">
+          <summary aria-controls="full-5"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-5"><h3>事件背景與影響</h3><p>這是加拿大發表貿易多元化戰略後的具體進展，與只宣布互訪或展開談判不同。</p><h3>事件與發佈依據</h3><p>12/12 渥太華當地下午宣布；官方行程將共同發言列在 16:30 EST，公告只標日期，且政府於訪問結束後確認談判完成。</p><h3>收錄紀錄</h3><p>2026-12-10 已報加拿大北極星外交戰略及貿易多元化方向；本次新增加印宣布完成談判。</p><h3>尚待確認</h3><p>談判完成不等於已簽署或生效；相關比例及規模為政府描述與目標。</p><h3>相關實體與概念</h3><p>加拿大／印度／卡尼／莫迪／CEPA</p><div class="sources"><h4>原始來源</h4><a href="https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security" target="_blank" rel="noopener noreferrer"><strong>加拿大總理辦公室</strong><span>https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security</span></a><a href="https://www.pm.gc.ca/en/news/statements/2026/12/12/joint-statement-prime-minister-carney-and-prime-minister-modi" target="_blank" rel="noopener noreferrer"><strong>加印聯合聲明</strong><span>https://www.pm.gc.ca/en/news/statements/2026/12/12/joint-statement-prime-minister-carney-and-prime-minister-modi</span></a><a href="https://toronto.citynews.ca/2026/12/12/indian-prime-minister-narendra-modi-set-to-visit-parliament-hill-rideau-hall-today/" target="_blank" rel="noopener noreferrer"><strong>加拿大通訊社／CityNews</strong><span>https://toronto.citynews.ca/2026/12/12/indian-prime-minister-narendra-modi-set-to-visit-parliament-hill-rideau-hall-today/</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="6" class="story" data-category="world" data-rank="6" aria-labelledby="title-6">
+      <p class="eyebrow">全球焦點 <span>6</span></p>
+      <!-- Image original: https://content.rollcall.com/app/uploads/2026/12/08LOUISIANA-1.jpg --><figure class="story-media cover"><img src="https://content.rollcall.com/app/uploads/2026/12/08LOUISIANA-1.jpg" alt="路易斯安那州兩名勝出候選人的報導合圖" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="全球焦點示意卡：共和黨勝出路易斯安那州兩場決選，美國眾議院期中選舉最後兩席底定" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#3a2a12"/><circle cx="1050" cy="120" r="300" fill="#f0b45c" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#f0b45c" opacity=".08"/><text x="72" y="118" fill="#f0b45c" font-size="34" font-weight="700" letter-spacing="4">全球焦點 · 6</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">共和黨勝出路易斯安那州兩場決選</tspan><tspan x="72" dy="84">，美國眾議院期中選舉最後兩席底</tspan><tspan x="72" dy="84">定</tspan></text><text x="72" y="640" fill="#f0b45c" font-size="30">ABC News</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-13</text></svg></div><figcaption>路易斯安那州兩名勝出候選人的報導合圖 <a href="https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment" target="_blank" rel="noopener noreferrer">Andrew Harnik／Getty Images；Bill Clark／CQ Roll Call</a></figcaption></figure>
+      <h2 id="title-6" tabindex="-1">共和黨勝出路易斯安那州兩場決選，美國眾議院期中選舉最後兩席底定</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-13T03:25:00Z">2026-12-13 11:25:00（Asia/Taipei）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://abcnews.com/amp/Politics/republicans-win-2-runoffs-louisiana-final-2026-house/story?id=138880603" target="_blank" rel="noopener noreferrer">ABC News</a><a class="source-label" href="https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment" target="_blank" rel="noopener noreferrer">Roll Call</a><a class="source-label" href="https://ladf.us/elections/2026-12-12/" target="_blank" rel="noopener noreferrer">Louisiana Data &amp; Development Foundation</a></div>
+      <p class="lead">共和黨在路易斯安那州第五及第六選區決選勝出，結束本次期中選舉最後兩場聯邦眾議院競逐。</p>
+      <ul class="key-facts"><li>第五選區由 Gabe Firment 勝出，第六選區由 Blake Miguez 勝出。</li><li>媒體按已公布結果估算民主黨 260 席、共和黨 175 席。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="6" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="6" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-6">
+          <summary aria-controls="full-6"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-6"><h3>事件背景與影響</h3><p>結果讓新一屆眾院席次更清楚：民主黨仍握多數，共和黨在州內淨增一席。</p><h3>事件與發佈依據</h3><p>ABC 12/12 22:25 EST 公布選情；投票為當地 12/12，Roll Call 和州選情資料交叉確認。</p><h3>收錄紀錄</h3><p>在近 14 個日期可取得的 11 份日報未發現同一事件。</p><h3>尚待確認</h3><p>媒體宣布勝負不等同州政府完成正式認證。</p><h3>相關實體與概念</h3><p>路易斯安那州／美國眾議院／Gabe Firment／Blake Miguez</p><div class="sources"><h4>原始來源</h4><a href="https://abcnews.com/amp/Politics/republicans-win-2-runoffs-louisiana-final-2026-house/story?id=138880603" target="_blank" rel="noopener noreferrer"><strong>ABC News</strong><span>https://abcnews.com/amp/Politics/republicans-win-2-runoffs-louisiana-final-2026-house/story?id=138880603</span></a><a href="https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment" target="_blank" rel="noopener noreferrer"><strong>Roll Call</strong><span>https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment</span></a><a href="https://ladf.us/elections/2026-12-12/" target="_blank" rel="noopener noreferrer"><strong>Louisiana Data &amp; Development Foundation</strong><span>https://ladf.us/elections/2026-12-12/</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="7" class="story" data-category="world" data-rank="7" aria-labelledby="title-7">
+      <p class="eyebrow">全球焦點 <span>7</span></p>
+      <!-- Image original: https://s.yimg.com/lo/mysterio/api/9a792c222813a8acb06723a94132a18ed9c62141bfd5c907bf6732505eaec9be/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Freuters.com%2Fac97503eead908ab4c5fb2c6568bfeeb.jpg_up.jpg --><figure class="story-media cover"><img src="https://s.yimg.com/lo/mysterio/api/9a792c222813a8acb06723a94132a18ed9c62141bfd5c907bf6732505eaec9be/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Freuters.com%2Fac97503eead908ab4c5fb2c6568bfeeb.jpg_up.jpg" alt="秘魯利馬小規模採礦業者抗議的報導預覽" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="全球焦點示意卡：秘魯參院表決通過終止非正式採礦登記計畫，法案送交總統" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#3a2a12"/><circle cx="1050" cy="120" r="300" fill="#f0b45c" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#f0b45c" opacity=".08"/><text x="72" y="118" fill="#f0b45c" font-size="34" font-weight="700" letter-spacing="4">全球焦點 · 7</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">秘魯參院表決通過終止非正式採礦</tspan><tspan x="72" dy="84">登記計畫，法案送交總統</tspan></text><text x="72" y="640" fill="#f0b45c" font-size="30">路透社／MarketScreener</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-13</text></svg></div><figcaption>秘魯利馬小規模採礦業者抗議的報導預覽 <a href="https://es-us.finanzas.yahoo.com/noticias/senado-per%C3%BA-aprueba-ley-r%C3%A9gimen-211613859.html" target="_blank" rel="noopener noreferrer">Reuters／Yahoo Finanzas</a></figcaption></figure>
+      <h2 id="title-7" tabindex="-1">秘魯參院表決通過終止非正式採礦登記計畫，法案送交總統</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-12T21:03:00Z">2026-12-13 05:03:00（Asia/Taipei）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://www.marketscreener.com/news/peruvian-senate-votes-to-end-informal-mining-scheme-despite-protests-ce7850d9da88f123" target="_blank" rel="noopener noreferrer">路透社／MarketScreener</a><a class="source-label" href="https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3OTI4/pdf" target="_blank" rel="noopener noreferrer">秘魯國會文本</a></div>
+      <p class="lead">秘魯參議院通過法案，擬於年底終止延續多年的 REINFO 登記方案，合資格礦工可再依條件轉入新制度。</p>
+      <ul class="key-facts"><li>表決為 40 票贊成、13 票反對、2 票棄權。</li><li>路透指出合條件者有額外的過渡期限；採礦業者此前示威要求延期。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="7" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="7" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-7">
+          <summary aria-controls="full-7"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-7"><h3>事件背景與影響</h3><p>監管寬限長期牽涉生計、環境治理與非法採礦管理；表決讓制度轉軌往前一步。</p><h3>事件與發佈依據</h3><p>路透原稿由 MarketScreener 於 12/12 16:03 EST（21:03 UTC）刊出，與議會文本核對。</p><h3>收錄紀錄</h3><p>在近 14 個日期可取得的 11 份日報未發現同一事件。</p><h3>尚待確認</h3><p>截點前待總統簽署；不將國會通過寫成規則已執行。</p><h3>相關實體與概念</h3><p>秘魯／參議院／REINFO／小規模採礦</p><div class="sources"><h4>原始來源</h4><a href="https://www.marketscreener.com/news/peruvian-senate-votes-to-end-informal-mining-scheme-despite-protests-ce7850d9da88f123" target="_blank" rel="noopener noreferrer"><strong>路透社／MarketScreener</strong><span>https://www.marketscreener.com/news/peruvian-senate-votes-to-end-informal-mining-scheme-despite-protests-ce7850d9da88f123</span></a><a href="https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3OTI4/pdf" target="_blank" rel="noopener noreferrer"><strong>秘魯國會文本</strong><span>https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3OTI4/pdf</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="8" class="story" data-category="world" data-rank="8" aria-labelledby="title-8">
+      <p class="eyebrow">全球焦點 <span>8</span></p>
+      <!-- Image original: https://www.sundaytimes.lk/261213/uploads/3s1-300x109.jpg --><figure class="story-media cover"><img src="https://www.sundaytimes.lk/261213/uploads/3s1-300x109.jpg" alt="阿努拉德普勒災情報導圖，非全國影響範圍" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="全球焦點示意卡：斯里蘭卡更新洪水與惡劣天氣災情，官方統計逾九萬人受影響" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#3a2a12"/><circle cx="1050" cy="120" r="300" fill="#f0b45c" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#f0b45c" opacity=".08"/><text x="72" y="118" fill="#f0b45c" font-size="34" font-weight="700" letter-spacing="4">全球焦點 · 8</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">斯里蘭卡更新洪水與惡劣天氣災情</tspan><tspan x="72" dy="84">，官方統計逾九萬人受影響</tspan></text><text x="72" y="640" fill="#f0b45c" font-size="30">斯里蘭卡災害管理中心</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-13</text></svg></div><figcaption>阿努拉德普勒災情報導圖，非全國影響範圍 <a href="https://www.sundaytimes.lk/261213/news/78000-affected-by-adverse-weather-landslide-alerts-continue-666733.html" target="_blank" rel="noopener noreferrer">The Sunday Times Sri Lanka</a></figcaption></figure>
+      <h2 id="title-8" tabindex="-1">斯里蘭卡更新洪水與惡劣天氣災情，官方統計逾九萬人受影響</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-13T04:30:00Z">2026-12-13 12:30:00（Asia/Taipei）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://www.dmc.gov.lk/images/dmcreports/Situation_Report_on_2026__1797143823.pdf" target="_blank" rel="noopener noreferrer">斯里蘭卡災害管理中心</a><a class="source-label" href="https://www.sundaytimes.lk/261213/news/78000-affected-by-adverse-weather-landslide-alerts-continue-666733.html" target="_blank" rel="noopener noreferrer">斯里蘭卡《星期日泰晤士報》</a></div>
+      <p class="lead">斯里蘭卡災害管理中心彙整新一輪全國受災資料，列出 90,410 人受影響，1 人死亡、10 人受傷。</p>
+      <ul class="key-facts"><li>官方合計有 27,882 戶受影響，9,223 人在安全收容地點。</li><li>《星期日泰晤士報》較早資料為 78,362 人受影響；兩組統計截點不同。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="8" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="8" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-8">
+          <summary aria-controls="full-8"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-8"><h3>事件背景與影響</h3><p>全國更新顯示救助需求大於此前媒體報導的規模；官方也列出臨時安置情形。</p><h3>事件與發佈依據</h3><p>災害管理中心 12/13 10:00（斯里蘭卡時間，04:30 UTC）情勢報告。</p><h3>收錄紀錄</h3><p>在近 14 個日期可取得的 11 份日報未發現同一事件。</p><h3>尚待確認</h3><p>這份表涵蓋多種惡劣天氣影響，不能把所有傷亡都歸於同一洪水事件。</p><h3>相關實體與概念</h3><p>斯里蘭卡／災害管理中心／洪水／撤離</p><div class="sources"><h4>原始來源</h4><a href="https://www.dmc.gov.lk/images/dmcreports/Situation_Report_on_2026__1797143823.pdf" target="_blank" rel="noopener noreferrer"><strong>斯里蘭卡災害管理中心</strong><span>https://www.dmc.gov.lk/images/dmcreports/Situation_Report_on_2026__1797143823.pdf</span></a><a href="https://www.sundaytimes.lk/261213/news/78000-affected-by-adverse-weather-landslide-alerts-continue-666733.html" target="_blank" rel="noopener noreferrer"><strong>斯里蘭卡《星期日泰晤士報》</strong><span>https://www.sundaytimes.lk/261213/news/78000-affected-by-adverse-weather-landslide-alerts-continue-666733.html</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="9" class="story" data-category="world" data-rank="9" aria-labelledby="title-9">
+      <p class="eyebrow">全球焦點 <span>9</span></p>
+      <!-- Image original: https://i.iranintl.com/images/rdk9umy0/production/51e275a72af876e39008940993967824b3d88d8f-1280x851.jpg?rect=0,90,1280,672&amp;w=1200&amp;h=630&amp;q=66&amp;fit=max&amp;auto=format --><figure class="story-media cover"><img src="https://i.iranintl.com/images/rdk9umy0/production/51e275a72af876e39008940993967824b3d88d8f-1280x851.jpg?rect=0,90,1280,672&amp;w=1200&amp;h=630&amp;q=66&amp;fit=max&amp;auto=format" alt="阿拉格齊先抵達的黎波里，並非週日會談畫面" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="全球焦點示意卡：伊朗外長在的黎波里與利比亞代理外長會談，恢復多年未見的高層訪問" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#3a2a12"/><circle cx="1050" cy="120" r="300" fill="#f0b45c" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#f0b45c" opacity=".08"/><text x="72" y="118" fill="#f0b45c" font-size="34" font-weight="700" letter-spacing="4">全球焦點 · 9</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">伊朗外長在的黎波里與利比亞代理</tspan><tspan x="72" dy="84">外長會談，恢復多年未見的高層訪</tspan><tspan x="72" dy="84">問</tspan></text><text x="72" y="640" fill="#f0b45c" font-size="30">利比亞外交部</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-13</text></svg></div><figcaption>阿拉格齊先抵達的黎波里，並非週日會談畫面 <a href="https://www.iranintl.com/en/202612137110" target="_blank" rel="noopener noreferrer">Iran International</a></figcaption></figure>
+      <h2 id="title-9" tabindex="-1">伊朗外長在的黎波里與利比亞代理外長會談，恢復多年未見的高層訪問</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-13">2026-12-13（官方發布日期）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://foreign.gov.ly/MOFA/4821" target="_blank" rel="noopener noreferrer">利比亞外交部</a><a class="source-label" href="https://apnews.com/article/6fdedcb3fc6103b5af10481cda63fd8b" target="_blank" rel="noopener noreferrer">美聯社</a><a class="source-label" href="https://www.iranintl.com/en/202612137110" target="_blank" rel="noopener noreferrer">Iran International</a></div>
+      <p class="lead">利比亞代理外長巴烏爾在首都的黎波里接見伊朗外長阿拉格齊一行，雙方討論雙邊關係與區域議題。</p>
+      <ul class="key-facts"><li>抵達與正式會談不是同一時間；部分媒體稱代表團前一晚抵達，利比亞官方確認週日上午接見。</li><li>利方強調推動政治諮商；聲明未宣布具約束力的商業或安全協議。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="9" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="9" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-9">
+          <summary aria-controls="full-9"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-9"><h3>事件背景與影響</h3><p>這是十多年來罕見的伊朗外長赴利比亞訪問，讓雙方政治聯繫有具體進展。</p><h3>事件與發佈依據</h3><p>利比亞外交部確認當地 12/13 上午接見；同日美聯社報導。</p><h3>收錄紀錄</h3><p>在近 14 個日期可取得的 11 份日報未發現同一事件。</p><h3>尚待確認</h3><p>各媒體對上一次同級訪問的表述不同，因此不把確切間隔寫成共同定論。</p><h3>相關實體與概念</h3><p>利比亞／伊朗／阿拉格齊／塔赫爾・巴烏爾</p><div class="sources"><h4>原始來源</h4><a href="https://foreign.gov.ly/MOFA/4821" target="_blank" rel="noopener noreferrer"><strong>利比亞外交部</strong><span>https://foreign.gov.ly/MOFA/4821</span></a><a href="https://apnews.com/article/6fdedcb3fc6103b5af10481cda63fd8b" target="_blank" rel="noopener noreferrer"><strong>美聯社</strong><span>https://apnews.com/article/6fdedcb3fc6103b5af10481cda63fd8b</span></a><a href="https://www.iranintl.com/en/202612137110" target="_blank" rel="noopener noreferrer"><strong>Iran International</strong><span>https://www.iranintl.com/en/202612137110</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="10" class="story" data-category="world" data-rank="10" aria-labelledby="title-10">
+      <p class="eyebrow">全球焦點 <span>10</span></p>
+      <!-- Image original: https://dims.apnews.com/dims4/default/8329376/2147483647/strip/true/crop/2700x1800%2B0%2B0/resize/599x399!/quality/90/?url=https://assets.apnews.com/d5/cb/4fffe4b645fe0f72b2bf0c110c1a/922f4566975742729f5319d1a5c85beb --><figure class="story-media cover"><img src="https://dims.apnews.com/dims4/default/8329376/2147483647/strip/true/crop/2700x1800%2B0%2B0/resize/599x399!/quality/90/?url=https://assets.apnews.com/d5/cb/4fffe4b645fe0f72b2bf0c110c1a/922f4566975742729f5319d1a5c85beb" alt="11/18 深圳 APEC 的川習資料照，非邁阿密出發或會晤現場" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="全球焦點示意卡：中國官方確認習近平已自北京赴邁阿密，將出席 G20 峰會" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#3a2a12"/><circle cx="1050" cy="120" r="300" fill="#f0b45c" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#f0b45c" opacity=".08"/><text x="72" y="118" fill="#f0b45c" font-size="34" font-weight="700" letter-spacing="4">全球焦點 · 10</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">中國官方確認習近平已自北京赴邁</tspan><tspan x="72" dy="84">阿密，將出席 G20 峰會</tspan></text><text x="72" y="640" fill="#f0b45c" font-size="30">中國外交部</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-13</text></svg></div><figcaption>11/18 深圳 APEC 的川習資料照，非邁阿密出發或會晤現場 <a href="https://apnews.com/article/1b294e807f6d707c04d60dd84d83a0ab" target="_blank" rel="noopener noreferrer">Iori Sagisawa／美聯社聯採</a></figcaption></figure>
+      <h2 id="title-10" tabindex="-1">中國官方確認習近平已自北京赴邁阿密，將出席 G20 峰會</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-13T02:39:16Z">2026-12-13 10:39:16（Asia/Taipei）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://www.mfa.gov.cn/eng/gjhdq_665435/3376_665447/3432_664920/3435_664926/202612/t20261213_12078901.html" target="_blank" rel="noopener noreferrer">中國外交部</a><a class="source-label" href="https://english.news.cn/20261213/5c5da6975ea8420dbe0e9f16c1cf1a3c/c.html" target="_blank" rel="noopener noreferrer">新華社英文網</a><a class="source-label" href="https://apnews.com/article/1b294e807f6d707c04d60dd84d83a0ab" target="_blank" rel="noopener noreferrer">美聯社</a></div>
+      <p class="lead">習近平搭機離開北京，準備出席邁阿密的 G20 領袖會議。此次消息是實際啟程，而非只宣布出訪計畫。</p>
+      <ul class="key-facts"><li>美聯社報導川普與習近平預計在峰會後舉行會晤。</li><li>峰會安排在 12/14–15；研究截點時尚無會晤結果。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="10" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="10" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-10">
+          <summary aria-controls="full-10"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-10"><h3>事件背景與影響</h3><p>美中雙方將在峰會期間接觸；全球市場關注既有貿易休戰是否延續，也留意出口管制等摩擦。</p><h3>事件與發佈依據</h3><p>中國外交部 12/13 上午確認出發；英文新華社同日 10:39:16（北京時間）。</p><h3>收錄紀錄</h3><p>在近 14 個日期可取得的 11 份日報未發現同一事件。</p><h3>尚待確認</h3><p>未有新協議文本，不能將預定會晤視為已延長貿易休戰。</p><h3>相關實體與概念</h3><p>習近平／中國外交部／美國／G20／貿易休戰</p><div class="sources"><h4>原始來源</h4><a href="https://www.mfa.gov.cn/eng/gjhdq_665435/3376_665447/3432_664920/3435_664926/202612/t20261213_12078901.html" target="_blank" rel="noopener noreferrer"><strong>中國外交部</strong><span>https://www.mfa.gov.cn/eng/gjhdq_665435/3376_665447/3432_664920/3435_664926/202612/t20261213_12078901.html</span></a><a href="https://english.news.cn/20261213/5c5da6975ea8420dbe0e9f16c1cf1a3c/c.html" target="_blank" rel="noopener noreferrer"><strong>新華社英文網</strong><span>https://english.news.cn/20261213/5c5da6975ea8420dbe0e9f16c1cf1a3c/c.html</span></a><a href="https://apnews.com/article/1b294e807f6d707c04d60dd84d83a0ab" target="_blank" rel="noopener noreferrer"><strong>美聯社</strong><span>https://apnews.com/article/1b294e807f6d707c04d60dd84d83a0ab</span></a></div></div>
+        </details>
+      </div>
+    </article>
+    <section id="notes" class="research-notes" aria-labelledby="notes-title">
+      <p class="eyebrow">研究備註</p><h2 id="notes-title">時間、來源與後續追蹤</h2>
+      <p class="metadata">研究截點 2026-12-14 01:28:11（Asia/Taipei）</p><details class="note"><summary>研究時間與範圍<svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary><div class="note-body"><p>研究截點：2026-12-14 01:28:11（Asia/Taipei）。全球新聞：2026-12-13 01:28:11 至 2026-12-14 01:28:11（Asia/Taipei）。科技產品：2026-11-30 01:28:11 至 2026-12-14 01:28:11（Asia/Taipei）。</p><div class="sources"><h4>原始來源</h4><a href="https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/daily-news-2026-12-14.md" target="_blank" rel="noopener noreferrer"><strong>每日報告</strong><span>https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/daily-news-2026-12-14.md</span></a><a href="https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/source-notes-2026-12-14.md" target="_blank" rel="noopener noreferrer"><strong>來源與時間筆記</strong><span>https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/source-notes-2026-12-14.md</span></a></div></div></details>
+    </section>
+  </main>
+  <nav class="reader-nav" aria-label="逐篇導覽">
+    <button class="icon-button" id="prev" title="上一篇" aria-label="上一篇"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-left"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m15 18-6-6 6-6" />
+</svg></button>
+    <span id="position" aria-live="polite"></span>
+    <button class="icon-button" id="next" title="下一篇" aria-label="下一篇"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-right"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m9 18 6-6-6-6" />
+</svg></button>
+  </nav>
+  <dialog id="index-dialog" aria-labelledby="index-title">
+    <div class="dialog-head"><h2 id="index-title">今日目錄</h2><button class="icon-button" data-close title="關閉目錄" aria-label="關閉目錄"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-x"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg></button></div>
+    <nav class="toc" aria-label="所有新聞"><a href="#t1" data-story-link="t1"><span>T1</span>OpenAI 發表 GPT‑6.3 Astra，加入直接理解影片與聲音的能力</a><a href="#t2" data-story-link="t2"><span>T2</span>Discord 以 Rust 重寫客戶端，Phoenix 開始向 Nitro 訂戶開放早期試用</a><a href="#t3" data-story-link="t3"><span>T3</span>Fitbit Air 新增游泳心率追蹤與 12 種運動，並調整同步與步數估算</a><a href="#t4" data-story-link="t4"><span>T4</span>GitHub Copilot 公開測試 Decision models，讓工作流程取得結構化分類結果</a><a href="#t5" data-story-link="t5"><span>T5</span>Threads 將 Friends 名單擴至美國，最多可向 50 人分享限定貼文</a><a href="#t6" data-story-link="t6"><span>T6</span>GitHub Desktop 4.0 可依帳戶配置提交身分，並用 Copilot 拆分提交</a><a href="#t7" data-story-link="t7"><span>T7</span>Google SynthID Detector 加查 C2PA 內容憑證，圖像 Verify AI API 正式開放</a><a href="#t8" data-story-link="t8"><span>T8</span>WhatsApp 開始推出 Scam Alert，讓陌生訊息的疑似詐騙提醒在手機上運算</a><a href="#t9" data-story-link="t9"><span>T9</span>Karman 宣布募資 3.2 億美元，擴充 AI 資料中心冷卻業務</a><a href="#t10" data-story-link="t10"><span>T10</span>Nexstrom 在工研院安裝晶圓級沉積設備，啟動二維半導體多年合作</a><a href="#1" data-story-link="1"><span>1</span>塞爾維亞更新巴里奇工廠爆炸傷亡，宣布提高國防設施警戒</a><a href="#2" data-story-link="2"><span>2</span>續報｜普丁將遠端參與 G20，澤倫斯基在新一輪能源設施受損後籲勿讓俄羅斯重返國際舞台</a><a href="#3" data-story-link="3"><span>3</span>續報｜以色列總理通知最高法院院長，內閣將審議 10 月 7 日安全失誤的國家調查</a><a href="#4" data-story-link="4"><span>4</span>續報｜川普簽署短期撥款法，多數聯邦機關資金延至 2027 年 3 月 19 日</a><a href="#5" data-story-link="5"><span>5</span>續報｜加拿大與印度宣布完成經濟夥伴協定談判，尚未簽署生效</a><a href="#6" data-story-link="6"><span>6</span>共和黨勝出路易斯安那州兩場決選，美國眾議院期中選舉最後兩席底定</a><a href="#7" data-story-link="7"><span>7</span>秘魯參院表決通過終止非正式採礦登記計畫，法案送交總統</a><a href="#8" data-story-link="8"><span>8</span>斯里蘭卡更新洪水與惡劣天氣災情，官方統計逾九萬人受影響</a><a href="#9" data-story-link="9"><span>9</span>伊朗外長在的黎波里與利比亞代理外長會談，恢復多年未見的高層訪問</a><a href="#10" data-story-link="10"><span>10</span>中國官方確認習近平已自北京赴邁阿密，將出席 G20 峰會</a><a href="#notes">研究備註</a></nav>
+  </dialog>
+  <dialog id="ask-dialog" aria-labelledby="ask-title" aria-describedby="ask-story-title">
+    <div class="dialog-head"><h2 id="ask-title">詢問 ChatGPT</h2><button class="icon-button" data-close title="關閉" aria-label="關閉"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-x"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg></button></div>
+    <p id="ask-story-title" class="ask-story-title"></p>
+    <label for="question">你的問題 <span>選填</span></label>
+    <textarea id="question" rows="3" maxlength="2000" placeholder="例如：這項消息對我有什麼影響？"></textarea>
+    <details class="context-details"><summary>隨附文章內容</summary><label class="sr-only" for="context-text">帶入 ChatGPT 的完整文字</label><textarea id="context-text" rows="8" readonly spellcheck="false"></textarea></details>
+    <p id="handoff-note" class="handoff-note">Safari 將依裝置設定開啟 ChatGPT App 或網頁。</p>
+    <div class="handoff-actions"><a id="chatgpt-link" class="primary-action" href="https://chatgpt.com/#native" rel="noreferrer">在 ChatGPT 詢問 <svg aria-hidden="true" focusable="false"
+  class="lucide lucide-arrow-up-right"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg></a><button id="copy-context" class="icon-button" title="複製完整內容" aria-label="複製完整內容"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-copy"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg></button></div>
+    <p id="copy-status" class="status" role="status" aria-live="polite"></p>
+  </dialog>
+  <noscript><p class="noscript">完整報告可直接展開；ChatGPT 提問與逐篇導覽需要 JavaScript。</p></noscript>
+  <script type="application/json" id="report-data">{"date": "2026-12-14", "stories": [{"id": "t1", "rank": "T1", "title": "OpenAI 發表 GPT‑6.3 Astra，加入直接理解影片與聲音的能力", "facts": ["OpenAI 宣布提高 ChatGPT Plus、Pro、Business 的 Astra 用量，相對 GPT‑6.2 Astra 為三倍。", "模型在 ChatGPT、Codex、API 的可用入口與功能不一定相同；GitHub Copilot 同一模型供應不另占一則。"], "category": "tech", "published": "2026-12-12 03:00:00（Asia/Taipei）", "product": "OpenAI／GPT‑6.3 Astra／ChatGPT／API", "time_basis": "12/11 19:00 UTC 官方 RSS 記錄，並回查模型公告。", "history": "在近 14 個日期可取得的 11 份日報未發現同一事件。", "summary": "OpenAI 推出新旗艦模型，將程式與專業工作能力的改進，和直接理解動態畫面與聲音的能力，放進同一代產品。", "why": "影音輸入讓使用者可交代只有聲音、動作或兩者相互配合才看得懂的工作，不必完全仰賴轉錄或擷取畫格。", "entities": "OpenAI／GPT‑6.3 Astra／ChatGPT／API", "uncertainty": "效能及相對成本數據是 OpenAI 公布的測試，不能視為任何工作上的同等改善。", "sources": [{"label": "OpenAI 模型公告", "url": "https://openai.com/index/introducing-gpt-6-3-astra"}, {"label": "INSIDE", "url": "https://www.inside.com.tw/article/43154-openai-gpt-6-3-astra-native-video-audio"}, {"label": "GitHub Changelog", "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"}], "datetime": "2026-12-11T19:00:00Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/slides-2026-12-14.html?story=t1#t1"}, {"id": "t2", "rank": "T2", "title": "Discord 以 Rust 重寫客戶端，Phoenix 開始向 Nitro 訂戶開放早期試用", "facts": ["目前是分批試用，桌面與手機有各自入口；瀏覽器不在 Nitro 早期試用範圍。", "Discord 表示伺服器、訊息和設定會保留，並可從設定切回舊版。"], "category": "tech", "published": "2026-12-11 23:50:23（Asia/Taipei）", "product": "Discord／Phoenix／Nitro／Rust", "time_basis": "Discord 12/10 公開早期試用說明、Town Hall 12/11 宣布推出；Tom’s Hardware 12/11 15:50:23 UTC 是較早查證到的媒體報導。", "history": "在近 14 個日期可取得的 11 份日報未發現同一事件。", "summary": "Discord 推出 Phoenix 早期試用，優先讓 Nitro 訂戶切換到重新實作的客戶端，平台及聊天內容保持原有架構。", "why": "這是影響啟動時間與記憶體使用的底層改版，試用者可先在個別裝置測試而不必一起切換所有裝置。", "entities": "Discord／Phoenix／Nitro／Rust", "uncertainty": "開發商宣稱速度改善，實際效能依裝置而異；全面免費更新尚無確定日期。", "sources": [{"label": "Discord 支援文件", "url": "https://support.discord.com/hc/en-us/articles/45653406599575-How-to-Try-Discord-Phoenix-with-Nitro-Early-Access/"}, {"label": "Discord Town Hall", "url": "https://discord.com/servers/169256939211980800"}, {"label": "Ars Technica", "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"}, {"label": "Tom’s Hardware", "url": "https://www.tomshardware.com/software/applications/discord-rebuilt-using-rust-to-reduce-impact-on-pc-resources-and-gaming-performance-early-access-program-up-to-10x-less-resource-intensive-using-less-ram-and-cpu"}], "datetime": "2026-12-11T15:50:23Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/slides-2026-12-14.html?story=t2#t2"}, {"id": "t3", "rank": "T3", "title": "Fitbit Air 新增游泳心率追蹤與 12 種運動，並調整同步與步數估算", "facts": ["新增的 12 種運動包括籃球、拳擊、登山車、匹克球與足球。", "Google 表示更新也調整熱量估算、步數一致性及 Google Health App 同步。"], "category": "tech", "published": "2026-12-10（官方發布日期）", "product": "Google／Fitbit Air／Google Health", "time_basis": "Google 12/10 公告列出當期軟體更新，原頁只標日期。", "history": "在近 14 個日期可取得的 11 份日報未發現同一事件。", "summary": "Google 讓 Fitbit Air 可在游泳訓練中追蹤心率，並擴充可記錄的運動種類。", "why": "不用更換穿戴裝置，就能追蹤原先無法分開記錄的運動；游泳者也多了心率資料可回顧。", "entities": "Google／Fitbit Air／Google Health", "uncertainty": "廠商未在公告中給出每款手機、每個市場的推送完成時間或精準度保證。", "sources": [{"label": "Google Fitbit 更新", "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/"}], "datetime": "2026-12-10", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/slides-2026-12-14.html?story=t3#t3"}, {"id": "t4", "rank": "T4", "title": "GitHub Copilot 公開測試 Decision models，讓工作流程取得結構化分類結果", "facts": ["更新支援是非題、選擇題和評分等形式，並可回傳各選項的機率。", "SDK 可在共享上下文的一次請求提交最多 32 個結構化問題；不出現在互動式模型選單。"], "category": "tech", "published": "2026-12-13 04:14:56（Asia/Taipei）", "product": "GitHub／Copilot SDK／Decision models", "time_basis": "GitHub Changelog 12/12 20:14:56 UTC，標明 public preview。", "history": "在近 14 個日期可取得的 11 份日報未發現同一事件。", "summary": "GitHub 向各 Copilot 方案開放程式化的決策模型測試，可讓工作流程以固定選項產生分類、路由或評分。", "why": "當系統只需在既定選項間判斷時，結構化輸出比讓一般聊天模型寫一段文字更便於後續處理。", "entities": "GitHub／Copilot SDK／Decision models", "uncertainty": "目前為公開測試，機率和分數不是校準或正確率保證；重要分派仍需要適當覆核。", "sources": [{"label": "GitHub Changelog", "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"}], "datetime": "2026-12-12T20:14:56Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/slides-2026-12-14.html?story=t4#t4"}, {"id": "t5", "rank": "T5", "title": "Threads 將 Friends 名單擴至美國，最多可向 50 人分享限定貼文", "facts": ["每份名單最多 50 人，限定貼文會以標記區分。", "新增朋友後可能也能看到先前的 Friends 貼文，不宜將名單視為只影響未來貼文。"], "category": "tech", "published": "2026-12-10（官方發布日期）", "product": "Meta／Threads Friends／限定分享", "time_basis": "Threads 負責人公告由行業媒體 12/10 查證擴至美國；TechCrunch 12/11 報導補充隱私與名單細節，未把它當成首次發布。", "history": "在近 14 個日期可取得的 11 份日報未發現同一事件。", "summary": "Threads 把原本在少數市場測試的 Friends 名單帶到美國，讓貼文作者可選擇只讓指定追蹤者看到。", "why": "擴大供應讓部分貼文不必公開；但名單是有歷史資料可見性的受眾設定，並不是加密私訊。", "entities": "Meta／Threads Friends／限定分享", "uncertainty": "尚無全球完成時間；Meta 部分帳戶可能較晚才看到選項。", "sources": [{"label": "Threads 負責人公告", "url": "https://www.threads.com/share/G1M0DSC3L"}, {"label": "Social Media Today", "url": "https://www.socialmediatoday.com/news/threads-expands-close-friends-feature-to-us-users/877031/"}, {"label": "TechCrunch", "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/"}], "datetime": "2026-12-10", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/slides-2026-12-14.html?story=t5#t5"}, {"id": "t6", "rank": "T6", "title": "GitHub Desktop 4.0 可依帳戶配置提交身分，並用 Copilot 拆分提交", "facts": ["提交身分按儲存庫所指派的帳戶設定；與外部 Git 工具共享身分要另行啟用。", "Copilot 輔助提交適用各 Copilot 方案，與 GitHub Desktop 可免費下載是兩件事。"], "category": "tech", "published": "2026-12-11 01:56:49（Asia/Taipei）", "product": "GitHub Desktop 4.0／Git 提交／Copilot", "time_basis": "GitHub Changelog 12/10 17:56:49 UTC，「GitHub Desktop 4.0」正式更新。", "history": "在近 14 個日期可取得的 11 份日報未發現同一事件。", "summary": "桌面程式現在可使用指定帳戶的提交姓名和信箱，不必讓所有儲存庫沿用同一組設定；Copilot 也可協助按內容分組提交。", "why": "公私專案並用時，有助避免把個人信箱用在工作儲存庫；拆分提交仍需檢查變更是否正確分組。", "entities": "GitHub Desktop 4.0／Git 提交／Copilot", "uncertainty": "由 Copilot 產生的提交分組及訊息可能不符合團隊慣例，應在發布前人工核對。", "sources": [{"label": "GitHub Changelog", "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/"}], "datetime": "2026-12-10T17:56:49Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/slides-2026-12-14.html?story=t6#t6"}, {"id": "t7", "rank": "T7", "title": "Google SynthID Detector 加查 C2PA 內容憑證，圖像 Verify AI API 正式開放", "facts": ["線上檢測器涵蓋上傳的圖片、影片及音訊；新正式開放的 Verify AI API 僅指圖片。", "Google 將多家合作方列為支援項目，但資料是否保留相關訊號視來源而定。"], "category": "tech", "published": "2026-12-10（官方發布日期）", "product": "Google／SynthID Detector／C2PA／Verify AI API", "time_basis": "Google 12/10 公告，含檢測器新能力與 Google Cloud API 正式開放段落。", "history": "在近 14 個日期可取得的 11 份日報未發現同一事件。", "summary": "SynthID Detector 可在同一入口檢查 Google 與合作方的浮水印，以及檔案有沒有 C2PA 內容憑證。", "why": "兩種訊號用途不同：內容憑證提供出處線索，浮水印可提供特定系統的生成訊號；整合後較易比對。", "entities": "Google／SynthID Detector／C2PA／Verify AI API", "uncertainty": "沒有偵測到不等於由真人創作，也不能靠單一檢測結果證明內容真偽。", "sources": [{"label": "Google 官方公告", "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"}], "datetime": "2026-12-10", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/slides-2026-12-14.html?story=t7#t7"}, {"id": "t8", "rank": "T8", "title": "WhatsApp 開始推出 Scam Alert，讓陌生訊息的疑似詐騙提醒在手機上運算", "facts": ["Meta 表示首批為廣泛使用英語的市場，且用戶需自行啟用。", "用戶可依提醒決定封鎖、通報或信任對話；功能不是自動判定發件者違法。"], "category": "tech", "published": "2026-12-07（官方發布日期）", "product": "Meta／WhatsApp／Scam Alert", "time_basis": "Meta 頁面顯示 12/07 開始推出，HTML 發布欄為 12/08 05:00:30 UTC，兩者日期不同；保留官方頁面所示日期，WIRED 12/12 為後續報導。", "history": "在近 14 個日期可取得的 11 份日報未發現同一事件。", "summary": "WhatsApp 增加選用的防詐提醒。訊息被判為可能有風險時，會在聊天室內提醒收件者，由本人決定如何處理。", "why": "把提醒放在可能遭詐的互動之前，可多一次查核機會；在手機端執行，不須為此把私人訊息送往伺服器。", "entities": "Meta／WhatsApp／Scam Alert", "uncertainty": "偵測可能誤判或漏報，尚無全面推出至各語言與市場的日期。", "sources": [{"label": "Meta Newsroom", "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/"}, {"label": "WIRED", "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/"}], "datetime": "2026-12-07", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/slides-2026-12-14.html?story=t8#t8"}, {"id": "t9", "rank": "T9", "title": "Karman 宣布募資 3.2 億美元，擴充 AI 資料中心冷卻業務", "facts": ["融資金額與估值來自公司公告，不能當成產品營收。", "公司主張其熱泵設備能以較少占地及用電搬移等量熱能。"], "category": "tech", "published": "2026-12-11 22:00:00（Asia/Taipei）", "product": "Karman Industries／B 輪融資／資料中心冷卻", "time_basis": "公司原始新聞稿 12/11 09:00 EST（14:00 UTC），TechCrunch 同日核對。", "history": "在近 14 個日期可取得的 11 份日報未發現同一事件。", "summary": "Karman Industries 公布 B 輪募資 3.2 億美元，投後估值 16 億美元，將資本用於擴充資料中心的散熱及電力設備。", "why": "AI 基礎設施的瓶頸不只在晶片，大規模散熱系統能否快速安裝、維修及擴充也是支出的一部分。", "entities": "Karman Industries／B 輪融資／資料中心冷卻", "uncertainty": "節能及安裝效率數字是公司工程估算；訂單與需求不等於已完工容量。", "sources": [{"label": "Karman 原始新聞稿", "url": "https://www.globenewswire.com/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-orders.html"}, {"label": "TechCrunch", "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"}], "datetime": "2026-12-11T14:00:00Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/slides-2026-12-14.html?story=t9#t9"}, {"id": "t10", "rank": "T10", "title": "Nexstrom 在工研院安裝晶圓級沉積設備，啟動二維半導體多年合作", "facts": ["合作計畫為多年期，重點在測試薄膜均勻性、重複性和晶圓製程銜接。", "這是 Nexstrom 宣布的首個海外安裝點，設備落地不等於已有代工客戶量產。"], "category": "tech", "published": "2026-12-11（官方發布日期）", "product": "Nexstrom／工研院／二維半導體／CWCVD", "time_basis": "Nexstrom 12/11 公司稿確立已安裝；12/13 科技新報是後續報導。", "history": "在近 14 個日期可取得的 11 份日報未發現同一事件。", "summary": "新加坡半導體設備商 Nexstrom 在台灣工研院設置晶圓級冷壁式化學氣相沉積系統，將驗證二維材料如何整合進晶圓製程。", "why": "它把材料實驗推進到設備與製程整合階段，但是否成熟到可用於晶圓代工量產仍須實證。", "entities": "Nexstrom／工研院／二維半導體／CWCVD", "uncertainty": "公告沒有給出量產良率、客戶資格或量產日期。", "sources": [{"label": "Nexstrom 公司稿／Taiwan News", "url": "https://www.taiwannews.com.tw/news/6487430"}, {"label": "科技新報", "url": "https://technews.tw/2026/12/13/nexstrom/"}, {"label": "Southeast Asia Connect", "url": "https://www.southeastasiaconnect.com/nexstrom-itri-taiwan-first-overseas-deposition-tool-20261211/"}], "datetime": "2026-12-11", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/slides-2026-12-14.html?story=t10#t10"}, {"id": "1", "rank": "1", "title": "塞爾維亞更新巴里奇工廠爆炸傷亡，宣布提高國防設施警戒", "facts": ["塞爾維亞政府另證實救難人員找到兩名罹難者，讓先前所報死亡人數增加。", "爆炸波及居民區，有住戶需撤離；搜救、安置及調查同步進行。"], "category": "world", "published": "2026-12-13 17:48:30（Asia/Taipei）", "time_basis": "12/13 國安會後公布警戒與傷亡；美聯社當日 09:48:30 UTC 報導。", "history": "在近 14 個日期可取得的 11 份日報未發現同一事件。", "summary": "塞爾維亞稱巴里奇工廠爆炸已造成 13 人死亡、逾 1,700 人受傷，並提高軍事及國防工業設施的安全措施。", "why": "新資訊是傷亡上修及政府採取警戒；警方仍在調查，不能由區域安全緊張推斷事故原因。", "entities": "塞爾維亞／巴里奇／代理總統 Aleksandar Čupić／工業事故", "uncertainty": "早期報導與影片仍列 11 人死亡；後續政府和美聯社文字更新至 13 人。肇因未定。", "sources": [{"label": "塞爾維亞政府", "url": "https://www.srbija.gov.rs/vest/en/291834/bodies-of-two-more-baric-explosion-victims-found.php"}, {"label": "美聯社", "url": "https://apnews.com/article/39ab602ec724daa5d71201a8e8742f84"}], "datetime": "2026-12-13T09:48:30Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/slides-2026-12-14.html?story=1#1"}, {"id": "2", "rank": "2", "title": "續報｜普丁將遠端參與 G20，澤倫斯基在新一輪能源設施受損後籲勿讓俄羅斯重返國際舞台", "facts": ["烏方稱夜間攻擊損及多個地區的關鍵基礎設施，影響規模仍在評估。", "截至截點，G20 尚未開始，美方斡旋沒有帶來已生效的停火。"], "category": "world", "published": "2026-12-13 19:40:33（Asia/Taipei）", "time_basis": "美聯社 12/13 11:40:33 UTC 報導克里姆林宮最新確認及烏方通報。", "history": "2026-12-10 已報美方回應烏方與談判評估；本次新增克里姆林宮確認普丁遠端與會，以及烏方通報夜間設施受損。", "summary": "俄方發言人稱普丁將遠端出席 G20，外長拉夫羅夫率團與會。澤倫斯基呼籲各國不要在俄方持續攻擊烏克蘭的情況下恢復正常往來。", "why": "同一天出現俄方參與峰會方式的正式說明和烏方新的基礎設施損害通報，反映外交與民生危機同時發展。", "entities": "烏克蘭／澤倫斯基／俄羅斯／G20／關鍵基礎設施", "uncertainty": "基礎設施損害來自烏方通報；各方對談判進度的說法仍不同。", "sources": [{"label": "美聯社", "url": "https://apnews.com/article/545cf38e4968ca9689ce69ba973835df"}], "datetime": "2026-12-13T11:40:33Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/slides-2026-12-14.html?story=2#2"}, {"id": "3", "rank": "3", "title": "續報｜以色列總理通知最高法院院長，內閣將審議 10 月 7 日安全失誤的國家調查", "facts": ["以色列國會 12/10 已舉行新政府就職會議；12/13 是新的程序說明。", "此案預期由國家調查機制處理；具體調查範圍及成員尚未公布。"], "category": "world", "published": "2026-12-13 18:33:55（Asia/Taipei）", "time_basis": "總理辦公室 12/13 發布通話消息；美聯社 10:33:55 UTC 報導時程。", "history": "2026-12-08 已報新政府信任案將交國會；本次新增艾森科特就職後與司法首長確認國家調查的內閣程序。", "summary": "艾森科特告知最高法院院長，內閣預計週一審議成立國家調查委員會，釐清 2023 年 10 月 7 日襲擊前的安全失誤。", "why": "調查從新政府的一般承諾，推進到通知相關機關和擬定內閣決議日。", "entities": "以色列／總理艾森科特／最高法院院長艾密特／國家調查委員會", "uncertainty": "截點前內閣尚未完成審議，不能當成委員會已成立或已有責任結論。", "sources": [{"label": "以色列總理辦公室", "url": "https://www.gov.il/he/pages/spoke-court131226"}, {"label": "美聯社", "url": "https://apnews.com/article/6fdedcb3fc6103b5af10481cda63fd8b"}, {"label": "以色列國會 12/10 背景", "url": "https://main.knesset.gov.il/en/news/pressreleases/pages/press101226q.aspx"}], "datetime": "2026-12-13T10:33:55Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/slides-2026-12-14.html?story=3#3"}, {"id": "4", "rank": "4", "title": "續報｜川普簽署短期撥款法，多數聯邦機關資金延至 2027 年 3 月 19 日", "facts": ["退伍軍人事務、軍事建設與立法部門得到整個會計年度的撥款。", "新法亦延續部分即將到期的計畫與授權。"], "category": "world", "published": "2026-12-13 01:59:34（Asia/Taipei）", "time_basis": "白宮確認 12/12 簽署；美聯社 17:59:34 UTC 報導簽署，落在窗內。", "history": "2026-12-10 已報眾院表決；本次新增總統簽署及確定法律效力。", "summary": "川普將國會通過的 H.R. 1520 簽署成法，使多數聯邦機關的經費延續至明年 3 月 19 日。", "why": "與眾院單獨通過不同，總統簽字讓撥款有法律效力，避免這輪停擺。", "entities": "白宮／美國國會／H.R. 1520／短期撥款", "uncertainty": "多數機關沒有取得全年預算，明年 3 月仍須再就撥款作決定。", "sources": [{"label": "白宮簽署公告", "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"}, {"label": "美聯社", "url": "https://apnews.com/article/f13c82f6a5b1f25e14dc8a0cf4792a03"}], "datetime": "2026-12-12T17:59:34Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/slides-2026-12-14.html?story=4#4"}, {"id": "5", "rank": "5", "title": "續報｜加拿大與印度宣布完成經濟夥伴協定談判，尚未簽署生效", "facts": ["加方稱協定若全面實施，將降低或移除涉及逾 95% 貿易的關稅與非關稅障礙。", "兩國提出到 2030 年將雙邊貿易加倍至 700 億加元的目標。"], "category": "world", "published": "2026-12-12（官方發布日期）", "time_basis": "12/12 渥太華當地下午宣布；官方行程將共同發言列在 16:30 EST，公告只標日期，且政府於訪問結束後確認談判完成。", "history": "2026-12-10 已報加拿大北極星外交戰略及貿易多元化方向；本次新增加印宣布完成談判。", "summary": "加拿大與印度總理宣布完成全面經濟夥伴協定談判，將把雙邊合作延伸至市場准入、投資和供應鏈。", "why": "這是加拿大發表貿易多元化戰略後的具體進展，與只宣布互訪或展開談判不同。", "entities": "加拿大／印度／卡尼／莫迪／CEPA", "uncertainty": "談判完成不等於已簽署或生效；相關比例及規模為政府描述與目標。", "sources": [{"label": "加拿大總理辦公室", "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security"}, {"label": "加印聯合聲明", "url": "https://www.pm.gc.ca/en/news/statements/2026/12/12/joint-statement-prime-minister-carney-and-prime-minister-modi"}, {"label": "加拿大通訊社／CityNews", "url": "https://toronto.citynews.ca/2026/12/12/indian-prime-minister-narendra-modi-set-to-visit-parliament-hill-rideau-hall-today/"}], "datetime": "2026-12-12", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/slides-2026-12-14.html?story=5#5"}, {"id": "6", "rank": "6", "title": "共和黨勝出路易斯安那州兩場決選，美國眾議院期中選舉最後兩席底定", "facts": ["第五選區由 Gabe Firment 勝出，第六選區由 Blake Miguez 勝出。", "媒體按已公布結果估算民主黨 260 席、共和黨 175 席。"], "category": "world", "published": "2026-12-13 11:25:00（Asia/Taipei）", "time_basis": "ABC 12/12 22:25 EST 公布選情；投票為當地 12/12，Roll Call 和州選情資料交叉確認。", "history": "在近 14 個日期可取得的 11 份日報未發現同一事件。", "summary": "共和黨在路易斯安那州第五及第六選區決選勝出，結束本次期中選舉最後兩場聯邦眾議院競逐。", "why": "結果讓新一屆眾院席次更清楚：民主黨仍握多數，共和黨在州內淨增一席。", "entities": "路易斯安那州／美國眾議院／Gabe Firment／Blake Miguez", "uncertainty": "媒體宣布勝負不等同州政府完成正式認證。", "sources": [{"label": "ABC News", "url": "https://abcnews.com/amp/Politics/republicans-win-2-runoffs-louisiana-final-2026-house/story?id=138880603"}, {"label": "Roll Call", "url": "https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment"}, {"label": "Louisiana Data & Development Foundation", "url": "https://ladf.us/elections/2026-12-12/"}], "datetime": "2026-12-13T03:25:00Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/slides-2026-12-14.html?story=6#6"}, {"id": "7", "rank": "7", "title": "秘魯參院表決通過終止非正式採礦登記計畫，法案送交總統", "facts": ["表決為 40 票贊成、13 票反對、2 票棄權。", "路透指出合條件者有額外的過渡期限；採礦業者此前示威要求延期。"], "category": "world", "published": "2026-12-13 05:03:00（Asia/Taipei）", "time_basis": "路透原稿由 MarketScreener 於 12/12 16:03 EST（21:03 UTC）刊出，與議會文本核對。", "history": "在近 14 個日期可取得的 11 份日報未發現同一事件。", "summary": "秘魯參議院通過法案，擬於年底終止延續多年的 REINFO 登記方案，合資格礦工可再依條件轉入新制度。", "why": "監管寬限長期牽涉生計、環境治理與非法採礦管理；表決讓制度轉軌往前一步。", "entities": "秘魯／參議院／REINFO／小規模採礦", "uncertainty": "截點前待總統簽署；不將國會通過寫成規則已執行。", "sources": [{"label": "路透社／MarketScreener", "url": "https://www.marketscreener.com/news/peruvian-senate-votes-to-end-informal-mining-scheme-despite-protests-ce7850d9da88f123"}, {"label": "秘魯國會文本", "url": "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3OTI4/pdf"}], "datetime": "2026-12-12T21:03:00Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/slides-2026-12-14.html?story=7#7"}, {"id": "8", "rank": "8", "title": "斯里蘭卡更新洪水與惡劣天氣災情，官方統計逾九萬人受影響", "facts": ["官方合計有 27,882 戶受影響，9,223 人在安全收容地點。", "《星期日泰晤士報》較早資料為 78,362 人受影響；兩組統計截點不同。"], "category": "world", "published": "2026-12-13 12:30:00（Asia/Taipei）", "time_basis": "災害管理中心 12/13 10:00（斯里蘭卡時間，04:30 UTC）情勢報告。", "history": "在近 14 個日期可取得的 11 份日報未發現同一事件。", "summary": "斯里蘭卡災害管理中心彙整新一輪全國受災資料，列出 90,410 人受影響，1 人死亡、10 人受傷。", "why": "全國更新顯示救助需求大於此前媒體報導的規模；官方也列出臨時安置情形。", "entities": "斯里蘭卡／災害管理中心／洪水／撤離", "uncertainty": "這份表涵蓋多種惡劣天氣影響，不能把所有傷亡都歸於同一洪水事件。", "sources": [{"label": "斯里蘭卡災害管理中心", "url": "https://www.dmc.gov.lk/images/dmcreports/Situation_Report_on_2026__1797143823.pdf"}, {"label": "斯里蘭卡《星期日泰晤士報》", "url": "https://www.sundaytimes.lk/261213/news/78000-affected-by-adverse-weather-landslide-alerts-continue-666733.html"}], "datetime": "2026-12-13T04:30:00Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/slides-2026-12-14.html?story=8#8"}, {"id": "9", "rank": "9", "title": "伊朗外長在的黎波里與利比亞代理外長會談，恢復多年未見的高層訪問", "facts": ["抵達與正式會談不是同一時間；部分媒體稱代表團前一晚抵達，利比亞官方確認週日上午接見。", "利方強調推動政治諮商；聲明未宣布具約束力的商業或安全協議。"], "category": "world", "published": "2026-12-13（官方發布日期）", "time_basis": "利比亞外交部確認當地 12/13 上午接見；同日美聯社報導。", "history": "在近 14 個日期可取得的 11 份日報未發現同一事件。", "summary": "利比亞代理外長巴烏爾在首都的黎波里接見伊朗外長阿拉格齊一行，雙方討論雙邊關係與區域議題。", "why": "這是十多年來罕見的伊朗外長赴利比亞訪問，讓雙方政治聯繫有具體進展。", "entities": "利比亞／伊朗／阿拉格齊／塔赫爾・巴烏爾", "uncertainty": "各媒體對上一次同級訪問的表述不同，因此不把確切間隔寫成共同定論。", "sources": [{"label": "利比亞外交部", "url": "https://foreign.gov.ly/MOFA/4821"}, {"label": "美聯社", "url": "https://apnews.com/article/6fdedcb3fc6103b5af10481cda63fd8b"}, {"label": "Iran International", "url": "https://www.iranintl.com/en/202612137110"}], "datetime": "2026-12-13", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/slides-2026-12-14.html?story=9#9"}, {"id": "10", "rank": "10", "title": "中國官方確認習近平已自北京赴邁阿密，將出席 G20 峰會", "facts": ["美聯社報導川普與習近平預計在峰會後舉行會晤。", "峰會安排在 12/14–15；研究截點時尚無會晤結果。"], "category": "world", "published": "2026-12-13 10:39:16（Asia/Taipei）", "time_basis": "中國外交部 12/13 上午確認出發；英文新華社同日 10:39:16（北京時間）。", "history": "在近 14 個日期可取得的 11 份日報未發現同一事件。", "summary": "習近平搭機離開北京，準備出席邁阿密的 G20 領袖會議。此次消息是實際啟程，而非只宣布出訪計畫。", "why": "美中雙方將在峰會期間接觸；全球市場關注既有貿易休戰是否延續，也留意出口管制等摩擦。", "entities": "習近平／中國外交部／美國／G20／貿易休戰", "uncertainty": "未有新協議文本，不能將預定會晤視為已延長貿易休戰。", "sources": [{"label": "中國外交部", "url": "https://www.mfa.gov.cn/eng/gjhdq_665435/3376_665447/3432_664920/3435_664926/202612/t20261213_12078901.html"}, {"label": "新華社英文網", "url": "https://english.news.cn/20261213/5c5da6975ea8420dbe0e9f16c1cf1a3c/c.html"}, {"label": "美聯社", "url": "https://apnews.com/article/1b294e807f6d707c04d60dd84d83a0ab"}], "datetime": "2026-12-13T02:39:16Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/slides-2026-12-14.html?story=10#10"}], "followups": [], "cutoff": "2026-12-14 01:28:11（Asia/Taipei）", "world_window": "2026-12-13 01:28:11 至 2026-12-14 01:28:11（Asia/Taipei）", "tech_window": "2026-11-30 01:28:11 至 2026-12-14 01:28:11（Asia/Taipei）", "tech_window_days": 14, "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-14/slides-2026-12-14.html"}</script>
+  <script>(() => {
+  'use strict';
+  const report = JSON.parse(document.getElementById('report-data').textContent);
+  const stories = report.stories;
+  const byId = new Map(stories.map(story => [story.id, story]));
+  const articles = Array.from(document.querySelectorAll('article.story'));
+  const sections = [...articles, document.getElementById('notes')];
+  const askDialog = document.getElementById('ask-dialog');
+  const indexDialog = document.getElementById('index-dialog');
+  const question = document.getElementById('question');
+  const contextText = document.getElementById('context-text');
+  const chatLink = document.getElementById('chatgpt-link');
+  const note = document.getElementById('handoff-note');
+  const status = document.getElementById('copy-status');
+  const themeButton = document.getElementById('theme-toggle');
+  const prev = document.getElementById('prev');
+  const next = document.getElementById('next');
+  let current = 0;
+  let selected = null;
+  let opener = null;
+  let copiedContext = '';
+  let currentContext = '';
+  const MAX_LINK_LENGTH = 12000;
+
+  function setTheme(theme) {
+    document.documentElement.dataset.theme = theme;
+    const label = theme === 'dark' ? '切換淺色' : '切換深色';
+    themeButton.title = label;
+    themeButton.setAttribute('aria-label', label);
+  }
+  try { setTheme(localStorage.getItem('daily-reader-theme') === 'light' ? 'light' : 'dark'); } catch (_) { setTheme('dark'); }
+  themeButton.addEventListener('click', () => {
+    const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    setTheme(theme);
+    try { localStorage.setItem('daily-reader-theme', theme); } catch (_) { /* Private storage can be unavailable. */ }
+  });
+
+  function updatePosition() {
+    const threshold = document.querySelector('.masthead').getBoundingClientRect().height + 36;
+    let position = 0;
+    sections.forEach((section, i) => { if (section.getBoundingClientRect().top <= threshold) position = i; });
+    current = position;
+    const story = stories[current];
+    const label = story
+      ? `${story.category === 'tech' ? '科技' : '全球'} ${story.rank.replace('T', '')} / ${stories.filter(s => s.category === story.category).length}`
+      : '研究備註';
+    const counter = document.getElementById('position');
+    if (counter.textContent !== label) counter.textContent = label;
+    prev.disabled = current === 0;
+    next.disabled = current === sections.length - 1;
+    document.querySelectorAll('[data-section]').forEach(link => {
+      link.setAttribute('aria-current', String(link.dataset.section === (story ? story.category : 'notes')));
+    });
+  }
+
+  function jump(id, push = true) {
+    const target = sections.find(section => section.id === id);
+    if (!target) return;
+    if (push) {
+      const url = new URL(location.href);
+      if (byId.has(id)) url.searchParams.set('story', id);
+      else url.searchParams.delete('story');
+      url.hash = id;
+      if (url.href !== location.href) history.pushState(null, '', url);
+    }
+    target.scrollIntoView({ behavior: 'instant', block: 'start' });
+    const title = target.querySelector('h2');
+    if (title) { title.tabIndex = -1; title.focus({ preventScroll: true }); }
+    updatePosition();
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    if (link.classList.contains('skip-link')) return;
+    link.addEventListener('click', event => {
+      const id = link.hash.slice(1);
+      if (!sections.some(section => section.id === id)) return;
+      event.preventDefault();
+      if (indexDialog.open) { opener = null; indexDialog.close(); }
+      jump(id);
+    });
+  });
+  prev.addEventListener('click', () => jump(sections[Math.max(0, current - 1)].id));
+  next.addEventListener('click', () => jump(sections[Math.min(sections.length - 1, current + 1)].id));
+  let scrollPending = false;
+  document.getElementById('content').addEventListener('scroll', () => {
+    if (!scrollPending) requestAnimationFrame(() => { updatePosition(); scrollPending = false; });
+    scrollPending = true;
+  }, { passive: true });
+  window.addEventListener('resize', updatePosition);
+  function locationTarget() {
+    const hashId = location.hash.slice(1);
+    if (sections.some(section => section.id === hashId)) return hashId;
+    const queryId = new URLSearchParams(location.search).get('story');
+    return sections.some(section => section.id === queryId) ? queryId : '';
+  }
+  window.addEventListener('hashchange', () => {
+    const id = locationTarget();
+    if (id) jump(id, false);
+  });
+  window.addEventListener('keydown', event => {
+    if (askDialog.open || indexDialog.open || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey ||
+        event.target.closest('input, textarea, select, button, summary, [contenteditable]')) return;
+    if (event.key === 'ArrowLeft') { event.preventDefault(); prev.click(); }
+    if (event.key === 'ArrowRight') { event.preventDefault(); next.click(); }
+  });
+
+  function openDialog(dialog, source) {
+    opener = source;
+    dialog.showModal();
+    document.body.classList.add('modal-open');
+  }
+  for (const dialog of [askDialog, indexDialog]) {
+    dialog.querySelector('[data-close]').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('close', () => {
+      document.body.classList.remove('modal-open');
+      if (opener && !indexDialog.open && !askDialog.open) opener.focus({ preventScroll: true });
+    });
+    dialog.addEventListener('click', event => {
+      if (event.target !== dialog) return;
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    });
+  }
+  document.getElementById('open-index').addEventListener('click', event => openDialog(indexDialog, event.currentTarget));
+
+  function makeContext(story, userQuestion) {
+    const lines = [
+      '請使用繁體中文，根據下列新聞筆記協助我討論後續問題。區分已知事實、來源主張與推測；若需要最新資訊，請重新查證並附來源。',
+      '', `新聞標題：${story.title}`, `發佈時間：${story.published}`, `研究截點：${report.cutoff}`,
+      `本文連結：${story.url}`, '', `摘要：${story.summary || story.why}`, '', '關鍵事實：',
+      ...story.facts.map(fact => `- ${fact}`), '', `背景與影響：${story.why}`,
+      `事件與發佈依據：${story.time_basis}`, `不確定性：${story.uncertainty}`, `相關實體與概念：${story.entities}`,
+    ];
+    if (story.product) lines.push(`公司與產品：${story.product}`);
+    if (story.title.startsWith('續報｜')) lines.push(`前次收錄與新進展：${story.history}`);
+    lines.push('', '原始來源：', ...story.sources.map(source => `${source.label}\n${source.url}`), '',
+      `我的問題：${userQuestion.trim() || '這篇新聞還有哪些值得追問的重點？請列出後續問題，並指出回答它們需要哪些資料。'}`);
+    return lines.join('\n');
+  }
+
+  function updateHandoff() {
+    if (!selected) return;
+    currentContext = makeContext(selected, question.value);
+    contextText.value = currentContext;
+    const url = new URL('https://chatgpt.com/');
+    url.searchParams.set('prompt', currentContext);
+    const oversized = url.href.length > MAX_LINK_LENGTH;
+    chatLink.href = oversized ? 'https://chatgpt.com/#native' : url.href;
+    const ready = !oversized || copiedContext === currentContext;
+    chatLink.setAttribute('aria-disabled', String(!ready));
+    note.textContent = oversized
+      ? (ready ? '完整內容已複製。開啟 ChatGPT 後可貼上提問。' : '文章與問題較長，請先複製完整內容，再開啟 ChatGPT 貼上。')
+      : 'Safari 將依裝置設定開啟 ChatGPT App 或網頁。若未帶入文字，可使用右側複製按鈕。';
+  }
+  document.querySelectorAll('[data-ask]').forEach(button => {
+    button.addEventListener('click', () => {
+      selected = byId.get(button.dataset.ask);
+      document.getElementById('ask-story-title').textContent = selected.title;
+      question.value = '';
+      status.textContent = '';
+      copiedContext = '';
+      askDialog.querySelector('.context-details').open = false;
+      updateHandoff();
+      openDialog(askDialog, button);
+    });
+  });
+  document.querySelectorAll('[data-share]').forEach(button => {
+    button.addEventListener('click', async () => {
+      const story = byId.get(button.dataset.share);
+      if (!story) return;
+      const shareData = {
+        title: story.title,
+        text: `每日新聞｜${story.title}`,
+        url: story.url,
+      };
+      if (navigator.share) {
+        try {
+          await navigator.share(shareData);
+          return;
+        } catch (error) {
+          if (error && error.name === 'AbortError') return;
+        }
+      }
+      const label = button.querySelector('span');
+      try {
+        await navigator.clipboard.writeText(story.url);
+        label.textContent = '已複製';
+        button.setAttribute('aria-label', '新聞連結已複製');
+      } catch (_) {
+        const helper = document.createElement('textarea');
+        helper.value = story.url;
+        helper.setAttribute('readonly', '');
+        helper.style.position = 'fixed';
+        helper.style.opacity = '0';
+        document.body.appendChild(helper);
+        helper.select();
+        let copied = false;
+        try { copied = document.execCommand('copy'); } catch (_) { /* Keep the normal label when copying is blocked. */ }
+        helper.remove();
+        if (!copied) return;
+        label.textContent = '已複製';
+        button.setAttribute('aria-label', '新聞連結已複製');
+      }
+      setTimeout(() => {
+        label.textContent = '分享';
+        button.setAttribute('aria-label', '分享這則新聞');
+      }, 1800);
+    });
+  });
+  question.addEventListener('input', () => { status.textContent = ''; updateHandoff(); });
+  chatLink.addEventListener('click', event => {
+    if (chatLink.getAttribute('aria-disabled') === 'true') {
+      event.preventDefault();
+      status.textContent = '請先複製完整內容。';
+      document.getElementById('copy-context').focus();
+    }
+    // Keep a normal, user-initiated HTTPS navigation so Safari can hand off to iOS.
+  });
+  document.getElementById('copy-context').addEventListener('click', async () => {
+    const pending = currentContext;
+    let copied = false;
+    try { await navigator.clipboard.writeText(pending); copied = true; } catch (_) {
+      askDialog.querySelector('.context-details').open = true;
+      contextText.focus();
+      contextText.select();
+      contextText.setSelectionRange(0, contextText.value.length);
+      try { copied = document.execCommand('copy'); } catch (_) { /* Keep the text selected for manual copying. */ }
+    }
+    if (copied) {
+      copiedContext = pending;
+      status.textContent = '已複製完整文章與問題。';
+      updateHandoff();
+    } else {
+      status.textContent = '無法自動複製。完整文字已選取，可長按複製。';
+    }
+  });
+  contextText.addEventListener('copy', () => {
+    if (contextText.selectionStart === 0 && contextText.selectionEnd === contextText.value.length) {
+      copiedContext = contextText.value;
+      setTimeout(updateHandoff, 0);
+    }
+  });
+  document.querySelectorAll('.story-media img').forEach(img => {
+    const failure = () => {
+      const figure = img.closest('figure');
+      figure.classList.add('image-failed');
+      figure.querySelector('figcaption').prepend(figure.querySelector('.cover-fallback') ? '原圖暫時無法載入，改顯示示意卡。' : '圖片暫時無法載入。');
+    };
+    img.addEventListener('error', failure, { once: true });
+    if (img.complete && !img.naturalWidth) failure();
+  });
+  window.addEventListener('load', () => {
+    const id = locationTarget();
+    if (id) jump(id, false);
+    updatePosition();
+  });
+  updatePosition();
+})();
+</script>
+</body>
+</html>
