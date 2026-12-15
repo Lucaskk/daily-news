@@ -1,7 +1,7 @@
 ---
 title: "科技產品新聞最近 14 天比對表"
 type: product-news-ledger-recent
-updated: 2026-12-10
+updated: 2026-12-14
 status: generated
 tags: [daily-news, tech-products, deduplication, recent]
 ---
@@ -11,11 +11,21 @@ tags: [daily-news, tech-products, deduplication, recent]
 本檔只整理產製日前 14 天的日報，可完整讀取做去重確認；不搜尋更早日報、完整歷史表或來源筆記。實際發布窗仍以當日研究截點與來源筆記判定。
 
 - 掃描日報：11 份。
-- 最近 14 天項目：64 則。
-- 日報日期範圍：2026-11-30 至 2026-12-10。
+- 最近 14 天項目：73 則。
+- 日報日期範圍：2026-12-01 至 2026-12-14。
 
 | 公司 | 產品 | 更新內容 | 發佈時間 | 收錄日期 | 狀態 | 來源網址 | 比對鍵 |
 |---|---|---|---|---|---|---|---|
+| Meta | WhatsApp 開始推出 Scam Alert | WhatsApp 開始推出 Scam Alert，讓陌生訊息的疑似詐騙提醒在手機上運算 | 2026-12-07（官方發布日期） | 2026-12-14 | 首次收錄 | https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/<br>https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/ | 45db3f5b3538 |
+| Threads 將 Friends 名單擴至美國，最多可向 | 50 人分享限定貼文 | Threads 將 Friends 名單擴至美國，最多可向 50 人分享限定貼文 | 2026-12-10（官方發布日期） | 2026-12-14 | 首次收錄 | https://www.threads.com/share/G1M0DSC3L<br>https://www.socialmediatoday.com/news/threads-expands-close-friends-feature-to-us-users/877031/<br>https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/ | 811b50061699 |
+| OpenAI | GPT‑6.3 Astra | OpenAI 發表 GPT‑6.3 Astra，加入直接理解影片與聲音的能力 | 2026-12-12 03:00:00（Asia/Taipei） | 2026-12-14 | 首次收錄 | https://openai.com/index/introducing-gpt-6-3-astra<br>https://www.inside.com.tw/article/43154-openai-gpt-6-3-astra-native-video-audio<br>https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/ | 2251da3b83a1 |
+| Nexstrom 在工研院安裝晶圓級沉積設備，啟動二維半導體多年合作 | Nexstrom 在工研院安裝晶圓級沉積設備 | Nexstrom 在工研院安裝晶圓級沉積設備，啟動二維半導體多年合作 | 2026-12-11（官方發布日期） | 2026-12-14 | 首次收錄 | https://www.taiwannews.com.tw/news/6487430<br>https://technews.tw/2026/12/13/nexstrom/<br>https://www.southeastasiaconnect.com/nexstrom-itri-taiwan-first-overseas-deposition-tool-20261211/ | 1216203c7195 |
+| Karman | 募資 3.2 億美元 | Karman 宣布募資 3.2 億美元，擴充 AI 資料中心冷卻業務 | 2026-12-11 22:00:00（Asia/Taipei） | 2026-12-14 | 首次收錄 | https://www.globenewswire.com/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-orders.html<br>https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/ | 929189422435 |
+| Google | SynthID Detector 加查 C2PA 內容憑證 | Google SynthID Detector 加查 C2PA 內容憑證，圖像 Verify AI API 正式開放 | 2026-12-10（官方發布日期） | 2026-12-14 | 首次收錄 | https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/ | ab3f52a1dba1 |
+| GitHub | Desktop 4.0 可依帳戶配置提交身分 | GitHub Desktop 4.0 可依帳戶配置提交身分，並用 Copilot 拆分提交 | 2026-12-11 01:56:49（Asia/Taipei） | 2026-12-14 | 首次收錄 | https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/ | d69455dee508 |
+| GitHub | Copilot 公開測試 Decision models | GitHub Copilot 公開測試 Decision models，讓工作流程取得結構化分類結果 | 2026-12-13 04:14:56（Asia/Taipei） | 2026-12-14 | 首次收錄 | https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/ | 56f0b7a5e919 |
+| Fitbit Air | 游泳心率追蹤與 12 種運動 | Fitbit Air 新增游泳心率追蹤與 12 種運動，並調整同步與步數估算 | 2026-12-10（官方發布日期） | 2026-12-14 | 首次收錄 | https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/ | 88743a892e0a |
+| Discord 以 Rust 重寫客戶端，Phoenix | 開始向 Nitro 訂戶開放早期試用 | Discord 以 Rust 重寫客戶端，Phoenix 開始向 Nitro 訂戶開放早期試用 | 2026-12-11 23:50:23（Asia/Taipei） | 2026-12-14 | 首次收錄 | https://support.discord.com/hc/en-us/articles/45653406599575-How-to-Try-Discord-Phoenix-with-Nitro-Early-Access/<br>https://discord.com/servers/169256939211980800<br>https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/<br>https://www.tomshardware.com/software/applications/discord-rebuilt-using-rust-to-reduce-impact-on-pc-resources-and-gaming-performance-early-access-program-up-to-10x-less-resource-intensive-using-less-ram-and-cpu | 6c46b620c390 |
 | Meta | 英國 CMA 就 WhatsApp 第三方 AI 代理接取限制對 Meta 展開調查 | 英國 CMA 就 WhatsApp 第三方 AI 代理接取限制對 Meta 展開調查 | 2026-12-09（來源日期） | 2026-12-10 | 首次收錄 | https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk<br>https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/ | 6d9b68b0657a |
 | Google | YouTube 開始推出動態縮圖 | YouTube 開始推出動態縮圖，同一支影片可向不同觀眾展示不同版本 | 2026-12-10 03:47:51（Asia/Taipei） | 2026-12-10 | 首次收錄 | https://support.google.com/youtube/answer/18997321?hl=en-55<br>https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails | bb211bee8d80 |
 | Microsoft | Windows 11 十二月例行更新納入原生搜尋 | Windows 11 十二月例行更新納入原生搜尋，從選用預覽擴至正式發行 | 2026-12-08（來源日期） | 2026-12-10 | 首次收錄 | https://support.microsoft.com/en-gb/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update<br>https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/ | e7f2431c9593 |
@@ -79,4 +89,3 @@ tags: [daily-news, tech-products, deduplication, recent]
 | Amazon / AWS | 權重模型 Ergo 正式在 Bedrock | Amazon 開放權重模型 Ergo 正式在 Bedrock 提供 | 2026-12-01（來源日期） | 2026-12-02 | 首次收錄 | https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/<br>https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html | 99ef2f006282 |
 | Microsoft | Decision-1.1 正式開放 | Microsoft-Decision-1.1 正式開放，新增影像輸入 | 2026-11-17（來源日期） | 2026-12-01 | 首次收錄 | https://commandline.microsoft.com/microsoft-decision-model-ga/ | d1a68f24637a |
 | Amazon / AWS | 公布 Quick Docs、Sheets 與 Slides 的預覽時程 | AWS 公布 Quick Docs、Sheets 與 Slides 的預覽時程 | 2026-11-30（來源日期） | 2026-12-01 | 首次收錄 | https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work | 6be5442f97a1 |
-| RIVAL 上架女子運動社群 App，整合賽程與免費賽果預測 | RIVAL 上架女子運動社群 App | RIVAL 上架女子運動社群 App，整合賽程與免費賽果預測 | 2026-11-21（來源日期） | 2026-11-30 | 首次收錄 | https://www.prnewswire.com/news-releases/rival-launches-womens-sports-platform-to-redefine-how-fans-participate-connect-and-belong-302948235.html<br>https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/ | 63b33dde6dcd |
