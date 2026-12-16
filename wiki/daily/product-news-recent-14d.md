@@ -1,7 +1,7 @@
 ---
 title: "科技產品新聞最近 14 天比對表"
 type: product-news-ledger-recent
-updated: 2026-12-14
+updated: 2026-12-15
 status: generated
 tags: [daily-news, tech-products, deduplication, recent]
 ---
@@ -11,11 +11,21 @@ tags: [daily-news, tech-products, deduplication, recent]
 本檔只整理產製日前 14 天的日報，可完整讀取做去重確認；不搜尋更早日報、完整歷史表或來源筆記。實際發布窗仍以當日研究截點與來源筆記判定。
 
 - 掃描日報：11 份。
-- 最近 14 天項目：73 則。
-- 日報日期範圍：2026-12-01 至 2026-12-14。
+- 最近 14 天項目：81 則。
+- 日報日期範圍：2026-12-02 至 2026-12-15。
 
 | 公司 | 產品 | 更新內容 | 發佈時間 | 收錄日期 | 狀態 | 來源網址 | 比對鍵 |
 |---|---|---|---|---|---|---|---|
+| 元太董事會通過以 27.37 億元向友達買下電子紙研發基地用地 | 元太董事會通過以 27.37 億元向友達買下電子紙研發基地用地 | 元太董事會通過以 27.37 億元向友達買下電子紙研發基地用地 | 2026-12-14（官方發布日期） | 2026-12-15 | 首次收錄 | https://tw.eink.com/news/detail/TEA1UEDM6O<br>https://www.cool3c.com/article/254862<br>https://udn.com/news/story/7240/9939969 | 7276e3f9c46d |
+| Verizon 與三星啟用採用 Intel Xeon | 6 的商用虛擬化基地台站點 | Verizon 與三星啟用採用 Intel Xeon 6 的商用虛擬化基地台站點 | 2026-12-11 07:00:00（Asia/Taipei） | 2026-12-15 | 首次收錄 | https://news.samsung.com/global/verizon-and-samsung-launch-sites-with-next-generation-vran | 64c5932650b6 |
+| OpenAI | Skydive | OpenAI 推出 Skydive，讓 ChatGPT 聽從口頭指令操作 Mac 桌面 | 2026-12-15 02:00:00（Asia/Taipei） | 2026-12-15 | 首次收錄 | https://openai.com/index/meet-skydive/<br>https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/ | 1c375a9f07b2 |
+| Kodiak AI 在德州公路開始為 IKEA | 提供每日無人駕駛貨運 | Kodiak AI 在德州公路開始為 IKEA 提供每日無人駕駛貨運 | 2026-12-14（官方發布日期） | 2026-12-15 | 首次收錄 | https://kodiak.ai/news/kodiak-launches-driverless-highway-service-ikea<br>https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas<br>https://www.axios.com/2026/12/14/kodiak-driverless-long-haul-trucking-texas | c10e0519e5b7 |
+| Google | 向部分市場的個人帳戶開放新版 Gemini agent | Google 向部分市場的個人帳戶開放新版 Gemini agent，能在同一對話跟進多件工作 | 2026-12-15 01:00:00（Asia/Taipei） | 2026-12-15 | 首次收錄 | https://gemini.google/release-notes/?a289adb9_page=2<br>https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/<br>https://technews.tw/2026/12/15/google-introduces-the-new-gemini-agent/ | 65c67ed3a019 |
+| Google | Drive | Google Drive 加入 HTML 預覽，可交由 Google Sites 編輯成私人草稿 | 2026-12-10（官方發布日期） | 2026-12-15 | 首次收錄 | https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html<br>https://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html<br>https://www.cool3c.com/article/254856 | bc0bd5819879 |
+| GitHub | 的套件防火牆擴及 PyPI | GitHub 的套件防火牆擴及 PyPI，企業可在安裝前套用安全政策 | 2026-12-15 02:23:16（Asia/Taipei） | 2026-12-15 | 首次收錄 | https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/ | 86a9621242d6 |
+| ClickHouse | 5 億美元 E 輪融資 | ClickHouse 完成 5 億美元 E 輪融資，估值達 250 億美元 | 2026-12-14（官方發布日期） | 2026-12-15 | 首次收錄 | https://clickhouse.com/blog/clickhouse-raises-500-million-series-e<br>https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/ | 0a4b3b8c6bdc |
+| Apple | 27.3 系列更新 | Apple 發布 27.3 系列更新，擴大 Siri AI 跨 App 操作並改版健康 App | 2026-12-15 02:17:32（Asia/Taipei） | 2026-12-15 | 首次收錄 | https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/<br>https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/<br>https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/ | 69cde5f97432 |
+| Anthropic | Claude 自製手機主畫面小工具測試 | Anthropic 開放 Claude 自製手機主畫面小工具測試 | 2026-12-14（官方發布日期） | 2026-12-15 | 首次收錄 | https://claude.com/changelog?surface=mobile<br>https://www.youtube.com/watch?v=Vyf_xvsn4Os<br>https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/ | b577e827e62b |
 | Meta | WhatsApp 開始推出 Scam Alert | WhatsApp 開始推出 Scam Alert，讓陌生訊息的疑似詐騙提醒在手機上運算 | 2026-12-07（官方發布日期） | 2026-12-14 | 首次收錄 | https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/<br>https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/ | 45db3f5b3538 |
 | Threads 將 Friends 名單擴至美國，最多可向 | 50 人分享限定貼文 | Threads 將 Friends 名單擴至美國，最多可向 50 人分享限定貼文 | 2026-12-10（官方發布日期） | 2026-12-14 | 首次收錄 | https://www.threads.com/share/G1M0DSC3L<br>https://www.socialmediatoday.com/news/threads-expands-close-friends-feature-to-us-users/877031/<br>https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/ | 811b50061699 |
 | OpenAI | GPT‑6.3 Astra | OpenAI 發表 GPT‑6.3 Astra，加入直接理解影片與聲音的能力 | 2026-12-12 03:00:00（Asia/Taipei） | 2026-12-14 | 首次收錄 | https://openai.com/index/introducing-gpt-6-3-astra<br>https://www.inside.com.tw/article/43154-openai-gpt-6-3-astra-native-video-audio<br>https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/ | 2251da3b83a1 |
@@ -87,5 +97,3 @@ tags: [daily-news, tech-products, deduplication, recent]
 | Google | Gemini 4 Live 與 Live Translate 即時語音模型 | Google 推出 Gemini 4 Live 與 Live Translate 即時語音模型 | 2026-12-02（來源日期） | 2026-12-03 | 首次收錄 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/ | bfaab8af2818 |
 | Google | Android 12 月更新擴大碰觸分享與手語轉錄 | Android 12 月更新擴大碰觸分享與手語轉錄 | 2026-12-01（來源日期） | 2026-12-03 | 首次收錄 | https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/ | e9beb64b5b05 |
 | Amazon / AWS | 權重模型 Ergo 正式在 Bedrock | Amazon 開放權重模型 Ergo 正式在 Bedrock 提供 | 2026-12-01（來源日期） | 2026-12-02 | 首次收錄 | https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/<br>https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html | 99ef2f006282 |
-| Microsoft | Decision-1.1 正式開放 | Microsoft-Decision-1.1 正式開放，新增影像輸入 | 2026-11-17（來源日期） | 2026-12-01 | 首次收錄 | https://commandline.microsoft.com/microsoft-decision-model-ga/ | d1a68f24637a |
-| Amazon / AWS | 公布 Quick Docs、Sheets 與 Slides 的預覽時程 | AWS 公布 Quick Docs、Sheets 與 Slides 的預覽時程 | 2026-11-30（來源日期） | 2026-12-01 | 首次收錄 | https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work | 6be5442f97a1 |
