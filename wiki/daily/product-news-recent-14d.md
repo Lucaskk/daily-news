@@ -1,7 +1,7 @@
 ---
 title: "科技產品新聞最近 14 天比對表"
 type: product-news-ledger-recent
-updated: 2026-12-15
+updated: 2026-12-16
 status: generated
 tags: [daily-news, tech-products, deduplication, recent]
 ---
@@ -11,11 +11,21 @@ tags: [daily-news, tech-products, deduplication, recent]
 本檔只整理產製日前 14 天的日報，可完整讀取做去重確認；不搜尋更早日報、完整歷史表或來源筆記。實際發布窗仍以當日研究截點與來源筆記判定。
 
 - 掃描日報：11 份。
-- 最近 14 天項目：81 則。
-- 日報日期範圍：2026-12-02 至 2026-12-15。
+- 最近 14 天項目：90 則。
+- 日報日期範圍：2026-12-03 至 2026-12-16。
 
 | 公司 | 產品 | 更新內容 | 發佈時間 | 收錄日期 | 狀態 | 來源網址 | 比對鍵 |
 |---|---|---|---|---|---|---|---|
+| Hugging Face | Diffusers.js 預覽 | Hugging Face 發布 Diffusers.js 預覽，讓瀏覽器在本機執行圖像、短片與音樂模型 | 2026-12-15（官方發布日期） | 2026-12-16 | 首次收錄 | https://huggingface.co/blog/diffusersjs<br>https://huggingface.co/spaces/webgpu-kernels/diffusers.js | 65a9bb373383 |
+| Google | Gemini Decision 2 | Google 推出 Gemini Decision 2，讓多模態分類回傳選項機率 | 2026-12-16 05:00:00（Asia/Taipei） | 2026-12-16 | 首次收錄 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/ | a116a2f79562 |
+| Google | 將 Lyria 4 帶進 Flow Music | Google 將 Lyria 4 帶進 Flow Music，支援參考音訊與分軌編輯 | 2026-12-16 02:00:00（Asia/Taipei） | 2026-12-16 | 首次收錄 | https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/<br>https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/<br>https://deepmind.google/models/model-cards/lyria-4/ | ff6fd3c7cfe1 |
+| Google | Flow 新版影片代理開放早期試用 | Google Flow 新版影片代理開放早期試用，可在同一對話製作多鏡頭短片 | 2026-12-16 02:00:00（Asia/Taipei） | 2026-12-16 | 首次收錄 | https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/ | 3bb37a2e6e63 |
+| Goodfire | 2 億美元 C 輪融資 | Goodfire 完成 2 億美元 C 輪融資，加碼 AI 可解釋性研究 | 2026-12-15（官方發布日期） | 2026-12-16 | 首次收錄 | https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/<br>https://finance.yahoo.com/technology/ai/articles/goodfire-raises-200-million-bid-170013579.html<br>https://www.goodfire.com/blog/our-series-c | 57eae6619367 |
+| GitHub | Enterprise Cloud 正式開放印度與巴西資料落地 | GitHub Enterprise Cloud 正式開放印度與巴西資料落地 | 2026-12-16 05:10:27（Asia/Taipei） | 2026-12-16 | 首次收錄 | https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/ | 28576441cbf5 |
+| GitHub | Copilot 正式提供 Moonshot AI 的 Kimi K3.1 Pro | GitHub Copilot 正式提供 Moonshot AI 的 Kimi K3.1 Pro | 2026-12-16 05:31:11（Asia/Taipei） | 2026-12-16 | 首次收錄 | https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/ | 57ee0f9c5603 |
+| Bluesky | 貼文編輯測試 | Bluesky 開放貼文編輯測試，發文五分鐘內可更正文字 | 2026-12-16 01:01:05（Asia/Taipei） | 2026-12-16 | 首次收錄 | https://bsky.app/profile/bsky.app/post/3n4pwhcnzok2b<br>https://www.theverge.com/tech/1056900/bluesky-post-edit-button<br>https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts/ | 1f7195f89a07 |
+| Apple | 首度從休士頓廠出貨當地完成最終組裝的 Mac mini | Apple 首度從休士頓廠出貨當地完成最終組裝的 Mac mini | 2026-12-15 20:00:05（Asia/Taipei） | 2026-12-16 | 首次收錄 | https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/<br>https://www.macrumors.com/2026/12/15/apple-begins-shipping-mac-minis-assembled-in-texas/ | 02282224ca7e |
+| Apple | Music 推出 Selfie Sing | Apple Music 推出 Selfie Sing，可邊唱邊自拍錄製片段 | 2026-12-15 22:59:07（Asia/Taipei） | 2026-12-16 | 首次收錄 | https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/ | f7b749c0965d |
 | 元太董事會通過以 27.37 億元向友達買下電子紙研發基地用地 | 元太董事會通過以 27.37 億元向友達買下電子紙研發基地用地 | 元太董事會通過以 27.37 億元向友達買下電子紙研發基地用地 | 2026-12-14（官方發布日期） | 2026-12-15 | 首次收錄 | https://tw.eink.com/news/detail/TEA1UEDM6O<br>https://www.cool3c.com/article/254862<br>https://udn.com/news/story/7240/9939969 | 7276e3f9c46d |
 | Verizon 與三星啟用採用 Intel Xeon | 6 的商用虛擬化基地台站點 | Verizon 與三星啟用採用 Intel Xeon 6 的商用虛擬化基地台站點 | 2026-12-11 07:00:00（Asia/Taipei） | 2026-12-15 | 首次收錄 | https://news.samsung.com/global/verizon-and-samsung-launch-sites-with-next-generation-vran | 64c5932650b6 |
 | OpenAI | Skydive | OpenAI 推出 Skydive，讓 ChatGPT 聽從口頭指令操作 Mac 桌面 | 2026-12-15 02:00:00（Asia/Taipei） | 2026-12-15 | 首次收錄 | https://openai.com/index/meet-skydive/<br>https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/ | 1c375a9f07b2 |
@@ -96,4 +106,3 @@ tags: [daily-news, tech-products, deduplication, recent]
 | NVIDIA | RTX Spark | NVIDIA RTX Spark 開放試用 Ubuntu 與 Omarchy | 2026-12-01（來源日期） | 2026-12-03 | 首次收錄 | https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/#linux-experimental-distributions-now-available-on-nvidia-rtx-spark-systems | 64146f748b72 |
 | Google | Gemini 4 Live 與 Live Translate 即時語音模型 | Google 推出 Gemini 4 Live 與 Live Translate 即時語音模型 | 2026-12-02（來源日期） | 2026-12-03 | 首次收錄 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/ | bfaab8af2818 |
 | Google | Android 12 月更新擴大碰觸分享與手語轉錄 | Android 12 月更新擴大碰觸分享與手語轉錄 | 2026-12-01（來源日期） | 2026-12-03 | 首次收錄 | https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/ | e9beb64b5b05 |
-| Amazon / AWS | 權重模型 Ergo 正式在 Bedrock | Amazon 開放權重模型 Ergo 正式在 Bedrock 提供 | 2026-12-01（來源日期） | 2026-12-02 | 首次收錄 | https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/<br>https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html | 99ef2f006282 |

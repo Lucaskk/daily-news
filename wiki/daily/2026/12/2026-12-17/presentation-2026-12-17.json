@@ -1,0 +1,262 @@
+{
+  "image_audit": {
+    "1": {
+      "checked_url": "https://elpais.com/internacional/2026-12-16/trump-y-xi-se-reunen-para-discutir-salvaguardas-para-controlar-la-ia.html",
+      "status": "link_preview",
+      "note": "川普與習近平會晤相關影像；非晶片許可文件；取得原圖 HTTP 206。"
+    },
+    "2": {
+      "checked_url": "https://www.local10.com/news/world/2026/12/16/russia-and-ukraine-conduct-their-biggest-prisoner-swap-as-us-envoys-watch/",
+      "status": "link_preview",
+      "note": "12/16 俄烏第二日換俘報導預覽；取得原圖 HTTP 206。"
+    },
+    "3": {
+      "checked_url": "https://malaysia.news.yahoo.com/eu-india-sign-free-trade-151719132.html",
+      "status": "link_preview",
+      "note": "印度總理莫迪赴布魯塞爾之歐印貿易簽署報導圖；取得原圖 HTTP 206。"
+    },
+    "4": {
+      "checked_url": "https://focustaiwan.tw/business/202612160019",
+      "status": "link_preview",
+      "note": "台日簽署經濟架構協議的中央社報導預覽；取得原圖 HTTP 206。"
+    },
+    "5": {
+      "checked_url": "https://infonews.ca/news/8012224/with-time-running-out-un-fails-to-agree-on-a-successor-to-guterres-for-the-11th-time/",
+      "status": "link_preview",
+      "note": "古特瑞斯 12/11 接受訪問資料照，非安理會投票現場；取得原圖 HTTP 206。"
+    },
+    "6": {
+      "checked_url": "https://cmg-cmg-tv-10020-prod.web.arc-cdn.net/news/world/north-korea-again/7M74B2JRPI4TXLBAUXO7UXFPWQ/",
+      "status": "link_preview",
+      "note": "首爾車站新聞畫面，螢幕內使用既有影像；取得原圖 HTTP 206。"
+    },
+    "7": {
+      "checked_url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know",
+      "status": "link_preview",
+      "note": "資料照：敘以邊界與聯合國觀察任務相關，非 12/16 事發現場；取得原圖 HTTP 206。"
+    },
+    "8": {
+      "checked_url": "https://www.wral.com/news/ap/37826-trump-administration-is-ending-temporary-deportation-protections-for-sudanese-nationals/",
+      "status": "link_preview",
+      "note": "資料照：美國國土安全部設施；取得原圖 HTTP 206。"
+    },
+    "9": {
+      "checked_url": "https://www.investing.com/news/economy-news/french-government-survives-noconfidence-votes-5090718",
+      "status": "cover_card",
+      "reason": "source_blocked",
+      "note": "主機直接抓取路透轉載頁回傳 HTTP 403，未確認原始預覽網址"
+    },
+    "10": {
+      "checked_url": "https://abcnews.com/Technology/wireStory/trump-administration-started-tracking-ai-changing-us-jobs-138976458",
+      "status": "link_preview",
+      "note": "資料照：川普 12/15 出席 G20 記者會，非追蹤中心發布現場；取得原圖 HTTP 206。"
+    },
+    "t1": {
+      "checked_url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
+      "status": "official_asset",
+      "note": "LG 智慧門鎖、門鈴及室內攝影機；取得原圖 HTTP 200。"
+    },
+    "t2": {
+      "checked_url": "https://newsroom.spotify.com/2026-12-15/audiobooks-plus-unlimited-listening-updates/",
+      "status": "official_asset",
+      "note": "Spotify Audiobooks+ 方案介面；取得原圖 HTTP 200。"
+    },
+    "t3": {
+      "checked_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "status": "official_asset",
+      "note": "Meta 的 Muse Image 2 官方宣傳圖；取得原圖 HTTP 200。"
+    },
+    "t4": {
+      "checked_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+      "status": "official_asset",
+      "note": "Gemini Notebook 沉浸式音訊概覽官方示意；取得原圖 HTTP 200。"
+    },
+    "t5": {
+      "checked_url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+      "status": "cover_card",
+      "reason": "not_relevant",
+      "note": "官方變更紀錄只有通用發布版頭，未見此功能操作圖"
+    },
+    "t6": {
+      "checked_url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "status": "official_asset",
+      "note": "官方比較圖：Tokenizers 1.0 與 0.23.1 的分詞效能；取得原圖 HTTP 200。"
+    },
+    "t7": {
+      "checked_url": "https://www.aboutamazon.com/news/amazon-prime/how-to-use-amazon-photos-storage",
+      "status": "official_asset",
+      "note": "Amazon Photos 內 Alexa 的相片查詢介面；取得原圖 HTTP 200。"
+    },
+    "t8": {
+      "checked_url": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/",
+      "status": "link_preview",
+      "note": "情境資料照：學童使用 Chromebook，非和解現場；取得原圖 HTTP 206。"
+    },
+    "t9": {
+      "checked_url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "status": "cover_card",
+      "reason": "not_relevant",
+      "note": "聯合新聞稿社群預覽只有 Apple 標誌，正文未見合作照片"
+    },
+    "t10": {
+      "checked_url": "https://www.qualcomm.com/news/releases/2026/12/-qualcomm-completes-aimotive-acquisition--building-on-snapdragon",
+      "status": "official_asset",
+      "note": "Qualcomm 與 aiMotive 收購公告宣傳圖；取得原圖 HTTP 200。"
+    }
+  },
+  "images": {
+    "1": {
+      "src": "https://imagenes.elpais.com/resizer/v2/5DMB36TELNJBPFKJJWTRTFTPDA.jpg?auth=ac576d25c90b070e0f73697e2d6b99759a7ec4f6171e857bebed44f086bed139&width=1200",
+      "credit": "El País",
+      "alt": "川普與習近平會晤相關影像；非晶片許可文件",
+      "caption": "川普與習近平會晤相關影像；非晶片許可文件",
+      "source_url": "https://elpais.com/internacional/2026-12-16/trump-y-xi-se-reunen-para-discutir-salvaguardas-para-controlar-la-ia.html",
+      "original_url": "https://imagenes.elpais.com/resizer/v2/5DMB36TELNJBPFKJJWTRTFTPDA.jpg?auth=ac576d25c90b070e0f73697e2d6b99759a7ec4f6171e857bebed44f086bed139&width=1200",
+      "rights": "媒體預覽圖，僅連結"
+    },
+    "2": {
+      "src": "https://wplginc-wplg-prod.web.arc-cdn.net/resizer/v2/https%3A%2F%2Fd2p7h58ldpiqzj.cloudfront.net%2F12-16-2026%2Ft_67c2d0304b8343b3b057ffeef909b4a3_name_50287434996_hdtv.jpg?auth=69c34c620f6120a8d7a78dc4413290c511ae29f12c660f1c85fc3c906a4d110e&width=700",
+      "credit": "Local 10／美聯社",
+      "alt": "12/16 俄烏第二日換俘報導預覽",
+      "caption": "12/16 俄烏第二日換俘報導預覽",
+      "source_url": "https://www.local10.com/news/world/2026/12/16/russia-and-ukraine-conduct-their-biggest-prisoner-swap-as-us-envoys-watch/",
+      "original_url": "https://wplginc-wplg-prod.web.arc-cdn.net/resizer/v2/https%3A%2F%2Fd2p7h58ldpiqzj.cloudfront.net%2F12-16-2026%2Ft_67c2d0304b8343b3b057ffeef909b4a3_name_50287434996_hdtv.jpg?auth=69c34c620f6120a8d7a78dc4413290c511ae29f12c660f1c85fc3c906a4d110e&width=700",
+      "rights": "媒體預覽圖，僅連結"
+    },
+    "3": {
+      "src": "https://s.yimg.com/lo/mysterio/api/94bbe566beba1c9589cf6459f5237c067e296b2ae5268e7d1fb783854854696d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F53eb8f8b6b7830418e9b3ab90481f535.jpg_up.jpg",
+      "credit": "Yahoo／Reuters",
+      "alt": "印度總理莫迪赴布魯塞爾之歐印貿易簽署報導圖",
+      "caption": "印度總理莫迪赴布魯塞爾之歐印貿易簽署報導圖",
+      "source_url": "https://malaysia.news.yahoo.com/eu-india-sign-free-trade-151719132.html",
+      "original_url": "https://s.yimg.com/lo/mysterio/api/94bbe566beba1c9589cf6459f5237c067e296b2ae5268e7d1fb783854854696d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F53eb8f8b6b7830418e9b3ab90481f535.jpg_up.jpg",
+      "rights": "媒體預覽圖，僅連結"
+    },
+    "4": {
+      "src": "https://imgcdn.cna.com.tw/Eng/WebEngPhotos/WebOg/600/2026/20261216/1200x630_658037378032.jpg",
+      "credit": "中央社 Focus Taiwan",
+      "alt": "台日簽署經濟架構協議的中央社報導預覽",
+      "caption": "台日簽署經濟架構協議的中央社報導預覽",
+      "source_url": "https://focustaiwan.tw/business/202612160019",
+      "original_url": "https://imgcdn.cna.com.tw/Eng/WebEngPhotos/WebOg/600/2026/20261216/1200x630_658037378032.jpg",
+      "rights": "媒體預覽圖，僅連結"
+    },
+    "5": {
+      "src": "https://infonews.ca/wp-content/uploads/e5115230444bd7d277107f6ee84fc55be8d6cd9b8ec5762ae1a0f53f6f2b7bbe.jpg",
+      "credit": "iNFOnews／美聯社",
+      "alt": "古特瑞斯 12/11 接受訪問資料照，非安理會投票現場",
+      "caption": "古特瑞斯 12/11 接受訪問資料照，非安理會投票現場",
+      "source_url": "https://infonews.ca/news/8012224/with-time-running-out-un-fails-to-agree-on-a-successor-to-guterres-for-the-11th-time/",
+      "original_url": "https://infonews.ca/wp-content/uploads/e5115230444bd7d277107f6ee84fc55be8d6cd9b8ec5762ae1a0f53f6f2b7bbe.jpg",
+      "rights": "媒體預覽圖，僅連結"
+    },
+    "6": {
+      "src": "https://www.boston25news.com/resizer/YfZvmIjV-TGg3pXDbAuXjMQWvSU=/arc-anglerfish-arc2-prod-cmg/public/7T2N7FPRLJFKVKIZ5LL46WDCDE.png",
+      "credit": "Boston 25／美聯社",
+      "alt": "首爾車站新聞畫面，螢幕內使用既有影像",
+      "caption": "首爾車站新聞畫面，螢幕內使用既有影像",
+      "source_url": "https://cmg-cmg-tv-10020-prod.web.arc-cdn.net/news/world/north-korea-again/7M74B2JRPI4TXLBAUXO7UXFPWQ/",
+      "original_url": "https://www.boston25news.com/resizer/YfZvmIjV-TGg3pXDbAuXjMQWvSU=/arc-anglerfish-arc2-prod-cmg/public/7T2N7FPRLJFKVKIZ5LL46WDCDE.png",
+      "rights": "媒體預覽圖，僅連結"
+    },
+    "7": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2014-08-28T120000Z_2127640487_GM1EA8S1F1901_RTRMADP_3_SYRIA-CRISIS-BORDER-FIGHTING-1797455802.jpg?resize=1920%2C1440",
+      "credit": "半島電視台／Reuters",
+      "alt": "資料照：敘以邊界與聯合國觀察任務相關，非 12/16 事發現場",
+      "caption": "資料照：敘以邊界與聯合國觀察任務相關，非 12/16 事發現場",
+      "source_url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know",
+      "original_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2014-08-28T120000Z_2127640487_GM1EA8S1F1901_RTRMADP_3_SYRIA-CRISIS-BORDER-FIGHTING-1797455802.jpg?resize=1920%2C1440",
+      "rights": "媒體預覽圖，僅連結"
+    },
+    "8": {
+      "src": "https://images.wral.com/a355dbd9-ba37-5530-a0ef-60f45373894f?w=1200&h=630&height=630",
+      "credit": "WRAL／美聯社",
+      "alt": "資料照：美國國土安全部設施",
+      "caption": "資料照：美國國土安全部設施",
+      "source_url": "https://www.wral.com/news/ap/37826-trump-administration-is-ending-temporary-deportation-protections-for-sudanese-nationals/",
+      "original_url": "https://images.wral.com/a355dbd9-ba37-5530-a0ef-60f45373894f?w=1200&h=630&height=630",
+      "rights": "媒體預覽圖，僅連結"
+    },
+    "10": {
+      "src": "https://i.abcnewsfe.com/a/693475c4-8992-411b-89c4-74c9dded5451/wirestory_278819ecc55d96fa621cc0d75a5e80cc_16x9.jpg?w=1600",
+      "credit": "ABC News／美聯社",
+      "alt": "資料照：川普 12/15 出席 G20 記者會，非追蹤中心發布現場",
+      "caption": "資料照：川普 12/15 出席 G20 記者會，非追蹤中心發布現場",
+      "source_url": "https://abcnews.com/Technology/wireStory/trump-administration-started-tracking-ai-changing-us-jobs-138976458",
+      "original_url": "https://i.abcnewsfe.com/a/693475c4-8992-411b-89c4-74c9dded5451/wirestory_278819ecc55d96fa621cc0d75a5e80cc_16x9.jpg?w=1600",
+      "rights": "媒體預覽圖，僅連結"
+    },
+    "t1": {
+      "src": "assets/t1.jpg",
+      "credit": "Apple Newsroom",
+      "alt": "LG 智慧門鎖、門鈴及室內攝影機",
+      "caption": "LG 智慧門鎖、門鈴及室內攝影機",
+      "source_url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
+      "original_url": "https://www.apple.com/newsroom/images/2026/12/apple-home-collection-available-starting-today/article/Apple-Home-Collection-LG-accessories_big.jpg.large.jpg",
+      "rights": "官方公告素材，註明出處"
+    },
+    "t2": {
+      "src": "assets/t2.png",
+      "credit": "Spotify Newsroom",
+      "alt": "Spotify Audiobooks+ 方案介面",
+      "caption": "Spotify Audiobooks+ 方案介面",
+      "source_url": "https://newsroom.spotify.com/2026-12-15/audiobooks-plus-unlimited-listening-updates/",
+      "original_url": "https://storage.googleapis.com/pr-newsroom-wp/1/2026/12/Unlimited-GTMScreens-1.png",
+      "rights": "官方公告素材，註明出處"
+    },
+    "t3": {
+      "src": "assets/t3.png",
+      "credit": "Meta Newsroom",
+      "alt": "Meta 的 Muse Image 2 官方宣傳圖",
+      "caption": "Meta 的 Muse Image 2 官方宣傳圖",
+      "source_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "original_url": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Social-Share.png?w=1200",
+      "rights": "官方公告素材，註明出處"
+    },
+    "t4": {
+      "src": "assets/t4.png",
+      "credit": "Google The Keyword",
+      "alt": "Gemini Notebook 沉浸式音訊概覽官方示意",
+      "caption": "Gemini Notebook 沉浸式音訊概覽官方示意",
+      "source_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+      "original_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_IAO1_2784x1566.max-1440x810.png",
+      "rights": "官方公告素材，註明出處"
+    },
+    "t6": {
+      "src": "assets/t6.webp",
+      "credit": "Hugging Face Blog",
+      "alt": "官方比較圖：Tokenizers 1.0 與 0.23.1 的分詞效能",
+      "caption": "官方比較圖：Tokenizers 1.0 與 0.23.1 的分詞效能",
+      "source_url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "original_url": "https://huggingface.co/buckets/tokenizers-community/blog-assets/resolve/v1-announcement/speedup-by-language-light.webp",
+      "rights": "官方公告素材，註明出處"
+    },
+    "t7": {
+      "src": "assets/t7.png",
+      "credit": "Amazon 官方說明",
+      "alt": "Amazon Photos 內 Alexa 的相片查詢介面",
+      "caption": "Amazon Photos 內 Alexa 的相片查詢介面",
+      "source_url": "https://www.aboutamazon.com/news/amazon-prime/how-to-use-amazon-photos-storage",
+      "original_url": "https://assets.aboutamazon.com/57/ab/7a724df6410880ce5e63dbdaab26/alexa-for-amazon-photos-1600x900-b.png",
+      "rights": "官方公告素材，註明出處"
+    },
+    "t8": {
+      "src": "https://www.engadget.com/img/gallery/google-has-agreed-to-pay-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/l-intro-1797444291.jpg",
+      "credit": "Engadget",
+      "alt": "情境資料照：學童使用 Chromebook，非和解現場",
+      "caption": "情境資料照：學童使用 Chromebook，非和解現場",
+      "source_url": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/",
+      "original_url": "https://www.engadget.com/img/gallery/google-has-agreed-to-pay-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/l-intro-1797444291.jpg",
+      "rights": "媒體預覽圖，僅連結"
+    },
+    "t10": {
+      "src": "assets/t10.jpg",
+      "credit": "Qualcomm",
+      "alt": "Qualcomm 與 aiMotive 收購公告宣傳圖",
+      "caption": "Qualcomm 與 aiMotive 收購公告宣傳圖",
+      "source_url": "https://www.qualcomm.com/news/releases/2026/12/-qualcomm-completes-aimotive-acquisition--building-on-snapdragon",
+      "original_url": "https://s7d1.scene7.com/is/image/dmqualcommprod/qcxaimotive",
+      "rights": "官方公告素材，註明出處"
+    }
+  }
+}
