@@ -1,7 +1,7 @@
 ---
 title: "科技產品新聞最近 14 天比對表"
 type: product-news-ledger-recent
-updated: 2026-12-16
+updated: 2026-12-17
 status: generated
 tags: [daily-news, tech-products, deduplication, recent]
 ---
@@ -11,11 +11,21 @@ tags: [daily-news, tech-products, deduplication, recent]
 本檔只整理產製日前 14 天的日報，可完整讀取做去重確認；不搜尋更早日報、完整歷史表或來源筆記。實際發布窗仍以當日研究截點與來源筆記判定。
 
 - 掃描日報：11 份。
-- 最近 14 天項目：90 則。
-- 日報日期範圍：2026-12-03 至 2026-12-16。
+- 最近 14 天項目：95 則。
+- 日報日期範圍：2026-12-04 至 2026-12-17。
 
 | 公司 | 產品 | 更新內容 | 發佈時間 | 收錄日期 | 狀態 | 來源網址 | 比對鍵 |
 |---|---|---|---|---|---|---|---|
+| Spotify | Audiobooks+ 增加每月 30 小時選項與不限時書目 | Spotify Audiobooks+ 增加每月 30 小時選項與不限時書目 | 2026-12-15 18:57:27（Asia/Taipei） | 2026-12-17 | 首次收錄 | https://newsroom.spotify.com/2026-12-15/audiobooks-plus-unlimited-listening-updates/<br>https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/ | 1e5a82e6f13f |
+| Qualcomm | 自 Stellantis 收購 aiMotive | Qualcomm 完成自 Stellantis 收購 aiMotive，擴充 Snapdragon Ride 技術 | 2026-12-15（官方發布日期） | 2026-12-17 | 首次收錄 | https://www.qualcomm.com/news/releases/2026/12/-qualcomm-completes-aimotive-acquisition--building-on-snapdragon<br>https://www.cool3c.com/article/254929 | 4e89e35acaec |
+| Apple | Micron 與 Apple 簽署約 85 億美元承諾 | Micron 與 Apple 簽署約 85 億美元承諾，規劃在維州生產 5G 數據機記憶體 | 2026-12-16（官方發布日期） | 2026-12-17 | 首次收錄 | https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ | 4e5fbfbfae8c |
+| Meta | Muse Image 2 與 Muse Video 2 | Meta 推出 Muse Image 2 與 Muse Video 2，短片可同步生成聲音 | 2026-12-16 18:00:38（Asia/Taipei） | 2026-12-17 | 首次收錄 | https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/<br>https://www.testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis/ | c138092ff084 |
+| Hugging Face | 釋出 Tokenizers 1.0 | Hugging Face 釋出 Tokenizers 1.0，加入 WebAssembly 綁定 | 2026-12-16（官方發布日期） | 2026-12-17 | 首次收錄 | https://huggingface.co/blog/tokenizers-v1-release | 9f7d962b0fb6 |
+| Google | 同意支付 10 億美元和解 | Google 同意支付 10 億美元和解，FTC 要求家長和校方能關閉搜尋 AI | 2026-12-17 01:29:30（Asia/Taipei） | 2026-12-17 | 首次收錄 | https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law<br>https://apnews.com/article/39f1e77e7fe235b8b00e10af06ef8b27<br>https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/<br>https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-AlphabetInc-Complaint.pdf | 7abea8700309 |
+| GitHub | Copilot App 公開預覽 MCP Apps | GitHub Copilot App 公開預覽 MCP Apps，可在對話內操作圖表和表單 | 2026-12-17 00:50:08（Asia/Taipei） | 2026-12-17 | 首次收錄 | https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/ | 8d08978fb2b3 |
+| Google | Gemini Notebook | Gemini Notebook 開放沉浸式音訊概覽測試 | 2026-12-16（官方發布日期） | 2026-12-17 | 首次收錄 | https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/ | 93c646e8e079 |
+| Apple | Home Collection 首批 LG 智慧家庭配件開賣 | Apple Home Collection 首批 LG 智慧家庭配件開賣 | 2026-12-16（官方發布日期） | 2026-12-17 | 首次收錄 | https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/ | 69f464f58855 |
+| Amazon / AWS | 在手機版 Photos 整合 Alexa | Amazon 在手機版 Photos 整合 Alexa，首波面向美國訂戶 | 2026-12-17 04:06:29（Asia/Taipei） | 2026-12-17 | 首次收錄 | https://www.aboutamazon.com/news/amazon-prime/how-to-use-amazon-photos-storage<br>https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search | 9adad5611911 |
 | Hugging Face | Diffusers.js 預覽 | Hugging Face 發布 Diffusers.js 預覽，讓瀏覽器在本機執行圖像、短片與音樂模型 | 2026-12-15（官方發布日期） | 2026-12-16 | 首次收錄 | https://huggingface.co/blog/diffusersjs<br>https://huggingface.co/spaces/webgpu-kernels/diffusers.js | 65a9bb373383 |
 | Google | Gemini Decision 2 | Google 推出 Gemini Decision 2，讓多模態分類回傳選項機率 | 2026-12-16 05:00:00（Asia/Taipei） | 2026-12-16 | 首次收錄 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/ | a116a2f79562 |
 | Google | 將 Lyria 4 帶進 Flow Music | Google 將 Lyria 4 帶進 Flow Music，支援參考音訊與分軌編輯 | 2026-12-16 02:00:00（Asia/Taipei） | 2026-12-16 | 首次收錄 | https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/<br>https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/<br>https://deepmind.google/models/model-cards/lyria-4/ | ff6fd3c7cfe1 |
@@ -101,8 +111,3 @@ tags: [daily-news, tech-products, deduplication, recent]
 | GitHub | Issues | GitHub Issues 開放試用新版時間軸，另設完整活動面板 | 2026-12-04 04:26:56（Asia/Taipei） | 2026-12-04 | 首次收錄 | https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/ | 815acdffab04 |
 | GitHub | Copilot 程式碼審查加入套件漏洞與授權檢查 | GitHub Copilot 程式碼審查加入套件漏洞與授權檢查 | 2026-12-04 07:47:58（Asia/Taipei） | 2026-12-04 | 首次收錄 | https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/ | 62ab1b5e2158 |
 | Baseten | 籌得 30 億美元 | Baseten 宣布籌得 30 億美元，最新一批融資估值達 300 億美元 | 2026-12-04 00:00:00（Asia/Taipei） | 2026-12-04 | 首次收錄 | https://www.globenewswire.com/fr/news-release/2026/12/03/3415029/0/en/baseten-raises-3-billion-to-help-companies-build-durable-intelligence.html<br>https://news.bloomberglaw.com/capital-markets/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai | 830f107c9157 |
-| 富士 | 富士發表 X-T6 無反相機 | 富士發表 X-T6 無反相機，換用第六代感光元件與處理器 | 2026-12-02（來源日期） | 2026-12-03 | 首次收錄 | https://www.fujifilm.com/jp/en/news/hq/14248<br>https://newsroom-us.fujifilm.com/press-releases/press-release-details/2026/Where-Tradition-Moves-Forward-Fujifilm-Introduces-FUJIFILM-X-T6-Mirrorless-Digital-Camera/default.aspx | 0fdb825bdaed |
-| NVIDIA | 公布 Aerial Sense 開源無線感知工具組 | NVIDIA 公布 Aerial Sense 開源無線感知工具組 | 2026-12-01（來源日期） | 2026-12-03 | 首次收錄 | https://blogs.nvidia.com/blog/wireless-networks-physical-ai/ | 20fe3402561a |
-| NVIDIA | RTX Spark | NVIDIA RTX Spark 開放試用 Ubuntu 與 Omarchy | 2026-12-01（來源日期） | 2026-12-03 | 首次收錄 | https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/#linux-experimental-distributions-now-available-on-nvidia-rtx-spark-systems | 64146f748b72 |
-| Google | Gemini 4 Live 與 Live Translate 即時語音模型 | Google 推出 Gemini 4 Live 與 Live Translate 即時語音模型 | 2026-12-02（來源日期） | 2026-12-03 | 首次收錄 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/ | bfaab8af2818 |
-| Google | Android 12 月更新擴大碰觸分享與手語轉錄 | Android 12 月更新擴大碰觸分享與手語轉錄 | 2026-12-01（來源日期） | 2026-12-03 | 首次收錄 | https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/ | e9beb64b5b05 |

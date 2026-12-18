@@ -1,0 +1,262 @@
+{
+  "image_audit": {
+    "1": {
+      "checked_url": "https://www.goodmorningamerica.com/news/story/trump-vetoes-2nd-epstein-files-transparency-act-138991561",
+      "status": "link_preview",
+      "note": "美國國會表決報導預覽；通過原圖 HTTP 標頭驗證。"
+    },
+    "2": {
+      "checked_url": "https://abcnews.com/International/wireStory/european-union-leaders-rally-zelenskyy-us-moves-closer-138998864",
+      "status": "link_preview",
+      "note": "布魯塞爾烏歐會談報導預覽；通過原圖 HTTP 標頭驗證。"
+    },
+    "3": {
+      "checked_url": "https://uk.marketscreener.com/news/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says-ce7850dcd180f52d",
+      "status": "cover_card",
+      "note": "路透轉載與美聯社原頁直接讀取均回傳 HTTP 403",
+      "reason": "source_blocked"
+    },
+    "4": {
+      "checked_url": "https://www.aol.com/articles/boe-rate-pause-ecb-hike-173309000.html",
+      "status": "link_preview",
+      "note": "歐英央行決策的路透報導預覽；通過原圖 HTTP 標頭驗證。"
+    },
+    "5": {
+      "checked_url": "https://theprint.in/world/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase/3129458/",
+      "status": "cover_card",
+      "note": "原文可讀但無相關的原始預覽；Just Security 使用網站通用圖",
+      "reason": "no_image_in_source"
+    },
+    "6": {
+      "checked_url": "https://abcnews.com/International/wireStory/romania-foiled-russian-sabotage-plots-targeting-defense-energy-139017453",
+      "status": "link_preview",
+      "note": "羅馬尼亞國防部披露的報導預覽；通過原圖 HTTP 標頭驗證。"
+    },
+    "7": {
+      "checked_url": "https://www.reutersconnect.com/item/eu-pledges-64-million-to-help-serbia-recover-from-deadly-ammunition-factory-explosion/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XQU5BQ0FBVklERU8yMDI2MTIxNzQzMzkwMzM3",
+      "status": "cover_card",
+      "note": "重試原圖存取仍失敗：curl: (22) The requested URL returned error: 401",
+      "reason": "source_blocked"
+    },
+    "8": {
+      "checked_url": "https://www.youtube.com/watch?v=G2H5fy51Wkg",
+      "status": "link_preview",
+      "note": "南非公營廣播的國會說明報導預覽；通過原圖 HTTP 標頭驗證。"
+    },
+    "9": {
+      "checked_url": "https://abcnews.com/International/wireStory/paris-trial-targets-french-businessman-alleged-africa-campaign-139013481",
+      "status": "link_preview",
+      "note": "波洛雷與巴黎庭審相關報導預覽；通過原圖 HTTP 標頭驗證。"
+    },
+    "10": {
+      "checked_url": "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?entryId=139010075&id=138951567",
+      "status": "link_preview",
+      "note": "盧特尼克出席參議院聽證；通過原圖 HTTP 標頭驗證。"
+    },
+    "t1": {
+      "checked_url": "https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027/",
+      "status": "official_asset",
+      "note": "45GX950C 螢幕官方圖；取得檔案並核對格式。"
+    },
+    "t2": {
+      "checked_url": "https://www.cool3c.com/article/254954",
+      "status": "link_preview",
+      "note": "Dyson HushJet MP01 報導圖片，非較舊 HJ10；通過原圖 HTTP 標頭驗證。"
+    },
+    "t3": {
+      "checked_url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+      "status": "link_preview",
+      "note": "Acer Googlebook 資料照；非 Apps Lab 介面；通過原圖 HTTP 標頭驗證。"
+    },
+    "t4": {
+      "checked_url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "status": "official_asset",
+      "note": "Copilot 新增的個人配置同步畫面；取得檔案並核對格式。"
+    },
+    "t5": {
+      "checked_url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
+      "status": "official_asset",
+      "note": "新版 PR 概覽的重跑檢查介面；取得檔案並核對格式。"
+    },
+    "t6": {
+      "checked_url": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027",
+      "status": "official_asset",
+      "note": "三星 CES 廚房新品官方圖；取得檔案並核對格式。"
+    },
+    "t7": {
+      "checked_url": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/",
+      "status": "official_asset",
+      "note": "青少年防護新聞稿的官方情境圖；取得檔案並核對格式。"
+    },
+    "t8": {
+      "checked_url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
+      "status": "official_asset",
+      "note": "歐盟數位服務法的處分公告圖；取得檔案並核對格式。"
+    },
+    "t9": {
+      "checked_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "status": "official_asset",
+      "note": "新版 Decision 轉接器比較測試，來源為 IBM；取得檔案並核對格式。"
+    },
+    "t10": {
+      "checked_url": "https://www.scoutmotors.com/newsroom/scout-motors-to-manufacture-all-new-audi-vehicle-for-the-u-s-market-at-its-south-carolina-production-center",
+      "status": "official_asset",
+      "note": "南卡 Blythewood 工廠；非尚未公開的 Audi 車款；取得檔案並核對格式。"
+    }
+  },
+  "images": {
+    "1": {
+      "src": "https://i.abcnewsfe.com/a/d4d0f928-7ef0-40d9-8fe9-068ad07e3eda/epstein-6-ht-gmh-261217_1797534613339_hpMain_16x9.jpg?w=992",
+      "alt": "美國國會表決報導預覽",
+      "caption": "美國國會表決報導預覽",
+      "credit": "ABC News",
+      "source_url": "https://www.goodmorningamerica.com/news/story/trump-vetoes-2nd-epstein-files-transparency-act-138991561",
+      "original_url": "https://i.abcnewsfe.com/a/d4d0f928-7ef0-40d9-8fe9-068ad07e3eda/epstein-6-ht-gmh-261217_1797534613339_hpMain_16x9.jpg?w=992",
+      "rights": "媒體預覽圖，僅連結"
+    },
+    "2": {
+      "src": "https://i.abcnewsfe.com/a/3ce6fd78-9b6d-491a-9ebb-167599346b68/wirestory_17f3e3d451d25f20d9a5e1d25f844dc5_16x9.jpg?w=1600",
+      "alt": "布魯塞爾烏歐會談報導預覽",
+      "caption": "布魯塞爾烏歐會談報導預覽",
+      "credit": "ABC News／美聯社",
+      "source_url": "https://abcnews.com/International/wireStory/european-union-leaders-rally-zelenskyy-us-moves-closer-138998864",
+      "original_url": "https://i.abcnewsfe.com/a/3ce6fd78-9b6d-491a-9ebb-167599346b68/wirestory_17f3e3d451d25f20d9a5e1d25f844dc5_16x9.jpg?w=1600",
+      "rights": "媒體預覽圖，僅連結"
+    },
+    "4": {
+      "src": "https://hermes.media.transform.aol.com/6fa5cece7d85cf1fd5bd6bb10a356d94f3708481/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/17/d37e3ddf-7cf0-399c-ac6c-f4b6ee71ef73/bbbd455b-ae68-488d-af9c-4f5ba4088f11.jpg",
+      "alt": "歐英央行決策的路透報導預覽",
+      "caption": "歐英央行決策的路透報導預覽",
+      "credit": "AOL／Reuters",
+      "source_url": "https://www.aol.com/articles/boe-rate-pause-ecb-hike-173309000.html",
+      "original_url": "https://hermes.media.transform.aol.com/6fa5cece7d85cf1fd5bd6bb10a356d94f3708481/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/17/d37e3ddf-7cf0-399c-ac6c-f4b6ee71ef73/bbbd455b-ae68-488d-af9c-4f5ba4088f11.jpg",
+      "rights": "媒體預覽圖，僅連結"
+    },
+    "6": {
+      "src": "https://i.abcnewsfe.com/a/0e6421fe-ba16-4d36-ac97-6f8596266d3e/wirestory_ec2f0acd870f67cf66fbd701319b942f_16x9.jpg?w=1600",
+      "alt": "羅馬尼亞國防部披露的報導預覽",
+      "caption": "羅馬尼亞國防部披露的報導預覽",
+      "credit": "ABC News／美聯社",
+      "source_url": "https://abcnews.com/International/wireStory/romania-foiled-russian-sabotage-plots-targeting-defense-energy-139017453",
+      "original_url": "https://i.abcnewsfe.com/a/0e6421fe-ba16-4d36-ac97-6f8596266d3e/wirestory_ec2f0acd870f67cf66fbd701319b942f_16x9.jpg?w=1600",
+      "rights": "媒體預覽圖，僅連結"
+    },
+    "8": {
+      "src": "https://i.ytimg.com/vi/G2H5fy51Wkg/maxresdefault.jpg",
+      "alt": "南非公營廣播的國會說明報導預覽",
+      "caption": "南非公營廣播的國會說明報導預覽",
+      "credit": "SABC News",
+      "source_url": "https://www.youtube.com/watch?v=G2H5fy51Wkg",
+      "original_url": "https://i.ytimg.com/vi/G2H5fy51Wkg/maxresdefault.jpg",
+      "rights": "媒體預覽圖，僅連結"
+    },
+    "9": {
+      "src": "https://i.abcnewsfe.com/a/ef85d663-f0b5-4f0f-b466-79d9b6af485d/wirestory_7005211696558623e00e4402f4284d54_16x9.jpg?w=1600",
+      "alt": "波洛雷與巴黎庭審相關報導預覽",
+      "caption": "波洛雷與巴黎庭審相關報導預覽",
+      "credit": "ABC News／美聯社",
+      "source_url": "https://abcnews.com/International/wireStory/paris-trial-targets-french-businessman-alleged-africa-campaign-139013481",
+      "original_url": "https://i.abcnewsfe.com/a/ef85d663-f0b5-4f0f-b466-79d9b6af485d/wirestory_7005211696558623e00e4402f4284d54_16x9.jpg?w=1600",
+      "rights": "媒體預覽圖，僅連結"
+    },
+    "10": {
+      "src": "https://i.abcnewsfe.com/a/4619e034-c5fd-4615-b0f0-d7fcf30101cd/lutnick-36-epa-gmh-261217_1797522671839_hpMain.jpg",
+      "alt": "盧特尼克出席參議院聽證",
+      "caption": "盧特尼克出席參議院聽證",
+      "credit": "ABC News",
+      "source_url": "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?entryId=139010075&id=138951567",
+      "original_url": "https://i.abcnewsfe.com/a/4619e034-c5fd-4615-b0f0-d7fcf30101cd/lutnick-36-epa-gmh-261217_1797522671839_hpMain.jpg",
+      "rights": "媒體預覽圖，僅連結"
+    },
+    "t1": {
+      "src": "assets/t1.jpg",
+      "alt": "45GX950C 螢幕官方圖",
+      "caption": "45GX950C 螢幕官方圖",
+      "credit": "LG Global Newsroom",
+      "source_url": "https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027/",
+      "original_url": "https://www.lg.com/content/dam/channel/wcms/global/newsroom/news/media-entertainment-solution/lg-electronics-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027/press-setting-image-desktop-tablet-ultragear-1440.jpg",
+      "rights": "官方發布素材，註明出處"
+    },
+    "t2": {
+      "src": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/1d2e2a92-4ed7-4b20-bad5-8d5cde1eda12.webp",
+      "alt": "Dyson HushJet MP01 報導圖片，非較舊 HJ10",
+      "caption": "Dyson HushJet MP01 報導圖片，非較舊 HJ10",
+      "credit": "Cool3c",
+      "source_url": "https://www.cool3c.com/article/254954",
+      "original_url": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/1d2e2a92-4ed7-4b20-bad5-8d5cde1eda12.webp",
+      "rights": "媒體預覽圖，僅連結"
+    },
+    "t3": {
+      "src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "alt": "Acer Googlebook 資料照；非 Apps Lab 介面",
+      "caption": "Acer Googlebook 資料照；非 Apps Lab 介面",
+      "credit": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+      "original_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "rights": "媒體預覽圖，僅連結"
+    },
+    "t4": {
+      "src": "assets/t4.jpg",
+      "alt": "Copilot 新增的個人配置同步畫面",
+      "caption": "Copilot 新增的個人配置同步畫面",
+      "credit": "GitHub Changelog",
+      "source_url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "original_url": "https://blog.github.com/media/changelog/sync-your-copilot-customizations-to-the-cloud-with-dotfiles/header.jpg",
+      "rights": "官方發布素材，註明出處"
+    },
+    "t5": {
+      "src": "assets/t5.png",
+      "alt": "新版 PR 概覽的重跑檢查介面",
+      "caption": "新版 PR 概覽的重跑檢查介面",
+      "credit": "GitHub Changelog",
+      "source_url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
+      "original_url": "https://blog.github.com/media/changelog/pull-request-overview-page-improvements-public-preview/changelog-rerun-checks.png",
+      "rights": "官方發布素材，註明出處"
+    },
+    "t6": {
+      "src": "assets/t6.jpg",
+      "alt": "三星 CES 廚房新品官方圖",
+      "caption": "三星 CES 廚房新品官方圖",
+      "credit": "Samsung Newsroom",
+      "source_url": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027",
+      "original_url": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/16170920/Samsung-Digital-Appliances-CES-2027-Kitchen-Lineup-Bespoke-AI_Thumb932.jpg",
+      "rights": "官方發布素材，註明出處"
+    },
+    "t7": {
+      "src": "assets/t7.jpg",
+      "alt": "青少年防護新聞稿的官方情境圖",
+      "caption": "青少年防護新聞稿的官方情境圖",
+      "credit": "Meta Newsroom",
+      "source_url": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/",
+      "original_url": "https://about.fb.com/wp-content/uploads/2026/12/Rolling-out-our-strongest-teen-protections-on-Instagram-and-Facebook_Header.jpg?w=1200",
+      "rights": "官方發布素材，註明出處"
+    },
+    "t8": {
+      "src": "assets/t8.png",
+      "alt": "歐盟數位服務法的處分公告圖",
+      "caption": "歐盟數位服務法的處分公告圖",
+      "credit": "歐盟執委會",
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
+      "original_url": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/DSA_variation_v4_brxGpaXxIqeMmBWnG1sjacn5w_2417851_PSIiDPzXEUQksrj4uHKOOvK94I_2465361_X5cNPGJGMRx3Vr6NgQNulA2ZJ8_2495261_z8MhV3KHTYeCTsXO6pgwplIxeXk_2545611_52oXsXYl6SeLTshg9hKHO1fkk8_256723.png?itok=4YvjzFWy",
+      "rights": "官方發布素材，註明出處"
+    },
+    "t9": {
+      "src": "assets/t9.png",
+      "alt": "新版 Decision 轉接器比較測試，來源為 IBM",
+      "caption": "新版 Decision 轉接器比較測試，來源為 IBM",
+      "credit": "IBM Granite",
+      "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "original_url": "https://cdn-uploads.huggingface.co/production/uploads/6484ca4d5ff9a3d2ee52a83b/jdvN-Fbs6ZoXSVVo8BdXb.png",
+      "rights": "官方發布素材，註明出處"
+    },
+    "t10": {
+      "src": "assets/t10.jpg",
+      "alt": "南卡 Blythewood 工廠；非尚未公開的 Audi 車款",
+      "caption": "南卡 Blythewood 工廠；非尚未公開的 Audi 車款",
+      "credit": "Scout Motors",
+      "source_url": "https://www.scoutmotors.com/newsroom/scout-motors-to-manufacture-all-new-audi-vehicle-for-the-u-s-market-at-its-south-carolina-production-center",
+      "original_url": "https://images.ctfassets.net/bi0eniwfxrs8/1TOEQthaClqBx1cM5jWSKc/bf3f97e2578f05f1fa0799a0bea90bef/ScoutMotors_Aerial_BlythewoodProductionCenter-4.jpg",
+      "rights": "官方發布素材，註明出處"
+    }
+  }
+}
