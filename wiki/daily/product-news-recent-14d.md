@@ -1,7 +1,7 @@
 ---
 title: "科技產品新聞最近 14 天比對表"
 type: product-news-ledger-recent
-updated: 2026-12-17
+updated: 2026-12-18
 status: generated
 tags: [daily-news, tech-products, deduplication, recent]
 ---
@@ -11,11 +11,21 @@ tags: [daily-news, tech-products, deduplication, recent]
 本檔只整理產製日前 14 天的日報，可完整讀取做去重確認；不搜尋更早日報、完整歷史表或來源筆記。實際發布窗仍以當日研究截點與來源筆記判定。
 
 - 掃描日報：11 份。
-- 最近 14 天項目：95 則。
-- 日報日期範圍：2026-12-04 至 2026-12-17。
+- 最近 14 天項目：100 則。
+- 日報日期範圍：2026-12-05 至 2026-12-18。
 
 | 公司 | 產品 | 更新內容 | 發佈時間 | 收錄日期 | 狀態 | 來源網址 | 比對鍵 |
 |---|---|---|---|---|---|---|---|
+| ByteDance | 歐盟以成癮式設計違反《數位服務法》對 TikTok 開罰 19.1 億歐元 | 歐盟以成癮式設計違反《數位服務法》對 TikTok 開罰 19.1 億歐元 | 2026-12-17（來源日期） | 2026-12-18 | 首次收錄 | https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act<br>https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf<br>https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/ | 8692cf8e75ea |
+| 三星公布 CES 廚房新品路線，冰箱辨識食材、電磁爐偵測沸騰 | 三星公布 CES 廚房新品路線 | 三星公布 CES 廚房新品路線，冰箱辨識食材、電磁爐偵測沸騰 | 2026-12-17（來源日期） | 2026-12-18 | 首次收錄 | https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027 | 2994c6a2d531 |
+| Scout Motors 計畫投資 8 | 億美元 | Scout Motors 計畫投資 8 億美元，在美國南卡廠生產 Audi 專用新車 | 2026-12-17（來源日期） | 2026-12-18 | 首次收錄 | https://www.scoutmotors.com/newsroom/scout-motors-to-manufacture-all-new-audi-vehicle-for-the-u-s-market-at-its-south-carolina-production-center<br>https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/<br>https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/ | 09f1c1ad7065 |
+| Meta | 開始為美國青少年帳號提供滑動休息提醒與時間序貼文 | Meta 開始為美國青少年帳號提供滑動休息提醒與時間序貼文 | 2026-12-16 21:30:06（Asia/Taipei） | 2026-12-18 | 首次收錄 | https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/ | f10e9d8783cd |
+| LG 公布 45 吋 | UltraGear evo GX9 | LG 公布 45 吋 UltraGear evo GX9，規劃在 CES 展出 AI 側欄 | 2026-12-17（來源日期） | 2026-12-18 | 首次收錄 | https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027/<br>https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/ | 21f776295456 |
+| IBM | Granite Switch 4.1.2 | IBM 發布 Granite Switch 4.1.2，更新代理的選項排序與信心校準 | 2026-12-17（來源日期） | 2026-12-18 | 首次收錄 | https://research.ibm.com/blog/granite-switch-412-augmenting-frontier-models-with-granite-switch<br>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2 | f36792d3991e |
+| Google | Googlebook | Googlebook 開放 Apps Lab 早期預覽，可讓 Linux 桌面程式與 Android App 並排 | 2026-12-18 06:00:03（Asia/Taipei） | 2026-12-18 | 首次收錄 | https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab<br>https://www.reddit.com/r/Googlebook/comments/1ynacag/introducing_apps_lab_run_linux_apps_alongside/ | bd357b4af9b9 |
+| GitHub | 的 PR 概覽預覽新增重跑失敗檢查與撤銷審查 | GitHub 的 PR 概覽預覽新增重跑失敗檢查與撤銷審查 | 2026-12-18 04:17:50（Asia/Taipei） | 2026-12-18 | 首次收錄 | https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/ | a7e96f947aa8 |
+| GitHub | Copilot 新增個人 dotfiles 同步 | GitHub Copilot 新增個人 dotfiles 同步，雲端工作階段可沿用技能與指令 | 2026-12-18 01:45:23（Asia/Taipei） | 2026-12-18 | 首次收錄 | https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/ | 218d7d8ae69a |
+| Dyson | HushJet BP10、MP01 在台開賣 | Dyson HushJet BP10、MP01 在台開賣，兩款面向不同空間 | 2026-12-16 12:00:00（Asia/Taipei） | 2026-12-18 | 首次收錄 | https://shop.dyson.tw/promotions/latest-offers/dyson-hushjet-purifier-compact<br>https://www.cool3c.com/article/254954<br>https://aws.feds.com.tw/tw/1/Event/Detail/33780?EntryPoint=activity_list_web&Source=Website<br>https://www.havefunytchannel.com/dyson-hushjet-bp10-mp01-taiwan-price/ | 3c35e7d6e205 |
 | Spotify | Audiobooks+ 增加每月 30 小時選項與不限時書目 | Spotify Audiobooks+ 增加每月 30 小時選項與不限時書目 | 2026-12-15 18:57:27（Asia/Taipei） | 2026-12-17 | 首次收錄 | https://newsroom.spotify.com/2026-12-15/audiobooks-plus-unlimited-listening-updates/<br>https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/ | 1e5a82e6f13f |
 | Qualcomm | 自 Stellantis 收購 aiMotive | Qualcomm 完成自 Stellantis 收購 aiMotive，擴充 Snapdragon Ride 技術 | 2026-12-15（官方發布日期） | 2026-12-17 | 首次收錄 | https://www.qualcomm.com/news/releases/2026/12/-qualcomm-completes-aimotive-acquisition--building-on-snapdragon<br>https://www.cool3c.com/article/254929 | 4e89e35acaec |
 | Apple | Micron 與 Apple 簽署約 85 億美元承諾 | Micron 與 Apple 簽署約 85 億美元承諾，規劃在維州生產 5G 數據機記憶體 | 2026-12-16（官方發布日期） | 2026-12-17 | 首次收錄 | https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ | 4e5fbfbfae8c |
@@ -106,8 +116,3 @@ tags: [daily-news, tech-products, deduplication, recent]
 | OpenAI | 與加州合作 | OpenAI 與加州合作，向合資格公部門提供 ChatGPT Enterprise 採購方案 | 2026-12-04（來源日期） | 2026-12-05 | 首次收錄 | https://openai.com/index/expanding-ai-access-california-government/ | 0943ceb3a774 |
 | GitHub | 新註冊的 GitHub Apps 與 OAuth 應用將改用到期權杖 | GitHub 宣布新註冊的 GitHub Apps 與 OAuth 應用將改用到期權杖 | 2026-12-05 06:59:55（Asia/Taipei） | 2026-12-05 | 首次收錄 | https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/ | ae48fb06fb59 |
 | Commodore 開通行動服務，Callback 8020 掀蓋手機開始出貨 | Commodore 開通行動服務 | Commodore 開通行動服務，Callback 8020 掀蓋手機開始出貨 | 2026-12-04（來源日期） | 2026-12-05 | 首次收錄 | https://www.prnewswire.com/news-releases/commodore-launches-commodore-mobile-cellular-service-as-its-callback-8020-flip-phone-starts-to-ship-in-select-territories-302957957.html<br>https://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/ | 2d804b7f69e4 |
-| Microsoft | Xbox | Xbox 開放合資格開發者將零售主機用作開發機 | 2026-12-02（來源日期） | 2026-12-04 | 首次收錄 | https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/<br>https://www.cool3c.com/article/254556 | 30b9ec1e9597 |
-| SEMI 統計第三季全球半導體設備帳單額增加 45% | SEMI 統計第三季全球半導體設備帳單額增加 45% | SEMI 統計第三季全球半導體設備帳單額增加 45% | 2026-12-04 07:01:00（Asia/Taipei） | 2026-12-04 | 首次收錄 | https://www.prnewswire.com/news-releases/global-semiconductor-equipment-billings-increased-45-year-over-year-in-q3-2026-semi-reports-302957191.html | 091cf07345ed |
-| GitHub | Issues | GitHub Issues 開放試用新版時間軸，另設完整活動面板 | 2026-12-04 04:26:56（Asia/Taipei） | 2026-12-04 | 首次收錄 | https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/ | 815acdffab04 |
-| GitHub | Copilot 程式碼審查加入套件漏洞與授權檢查 | GitHub Copilot 程式碼審查加入套件漏洞與授權檢查 | 2026-12-04 07:47:58（Asia/Taipei） | 2026-12-04 | 首次收錄 | https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/ | 62ab1b5e2158 |
-| Baseten | 籌得 30 億美元 | Baseten 宣布籌得 30 億美元，最新一批融資估值達 300 億美元 | 2026-12-04 00:00:00（Asia/Taipei） | 2026-12-04 | 首次收錄 | https://www.globenewswire.com/fr/news-release/2026/12/03/3415029/0/en/baseten-raises-3-billion-to-help-companies-build-durable-intelligence.html<br>https://news.bloomberglaw.com/capital-markets/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai | 830f107c9157 |
