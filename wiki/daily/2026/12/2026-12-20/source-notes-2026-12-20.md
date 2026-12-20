@@ -209,13 +209,13 @@
 - INSIDE 的 Rimac 線索以 [Motor Illustrated](https://motorillustrated.com/rimac-completes-nevera-production-after-more-than-50-performance-records/205094/) 與原廠引述補查。選擇其他候選，未把 Nevera 產線收尾推成整個公司永久離開汽車製造；`Nevera\|Rimac` 無命中。三星／KDDI 的 [官方部署公告](https://news.samsung.com/global/samsung-and-kddi-deepen-strategic-partnership-to-advance-ai-driven-network-evolution) 有 2027 計畫，`KDDI\|XDU100` 無命中，留備選。Appy Pie 官方通稿為 12/18 但已有 12/15 原廠教學，先不採。
 - 數位時代 feed 回退首頁，得到無時間的影片和訪談；用 [逐站近期索引備援](https://tag.observe.tw/media/bnext/?hours=168) 查到 [12/16 Mindify Astra](https://www.bnext.com.tw/article/93517/MindifyAI-2026mtpe)（供稿、未優先）、[12/16 DRAM 預估](https://www.bnext.com.tw/article/93522/omdia-dram-price-decline-2028)（預測而非新品）。無日期首頁項與讀取失敗不當成全站沒新聞。
 - Microsoft Source RSS 為舊頁，沒有本窗可列條目；補看 [Microsoft 365 release notes](https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes)，未用未定位更新填數。昨日已收 Quick Write、GPT-Live-1.2、Gemini Helium、Mistral 5、GitHub Mobile 與 HDR10+；不以報導更新時間重列。
-- GitHub 停用公告與預告要分開核對；12/14 已先公告部分模型及 12/18 Kimi 日期，未優先採用。Alfred／Molmo 等模型工具研究、WEF 就業報告、促銷與導購均不以舊材料補數。
+- GitHub 停用公告與預告要分開核對；12/14 已先公告部分模型及 12/18 Kimi 日期，未優先採用。Molmo 等模型工具研究、WEF 就業報告、促銷與導購均不以舊材料補數。
 
 ## 全球時點與去重
 
 | 項目 | 實質新動作及時間 | 歷史判定 |
 | --- | --- | --- |
-| 1．羅馬尼亞 | 12/19 12:25 EET（10:25 UTC）BTA；路透及 AP 補證，官方指控附歸屬。 [新聞源](https://www.bta.bg/en/news/balkans/1270880-romanian-president-accuses-russia-of-drone-attacks-on-three-commercial-ships-in-) | 窄查「羅馬尼亞.*(黑海\|商船)\|黑海.*(貨船\|商船)」無同事件；寬查命中 12/18 第 240 行早前破壞指控，標續報。 |
+| 1．羅馬尼亞 | 12/19 14:25 EET（12:25 UTC，20:25 台北）BTA；路透及 AP 補證，官方指控附歸屬。 [新聞源](https://www.bta.bg/en/news/balkans/1270880-romanian-president-accuses-russia-of-drone-attacks-on-three-commercial-ships-in-) | 窄查「羅馬尼亞.*(黑海\|商船)\|黑海.*(貨船\|商船)」無同事件；寬查命中 12/18 第 240 行早前破壞指控，標續報。 |
 | 2．聖維森特 | AP 12/19 17:00:37 UTC。AP 西文早稿 01:46 UTC 引述 11 死 14 失蹤；AFP 同日下午報 11 死 12 失蹤。區分當日搜救與不同口徑。 [新聞源](https://apnews.com/article/f1d18667e016db512d30bfd39027476e) | 「厄瓜多\|Ecuador\|厄瓜多爾」及加入「聖維森特」無命中。 |
 | 3．西孟加拉 | 路透轉載 12/19 18:31 IST（13:01 UTC）；The Star 較晚的刊載不是首次時刻。 [新聞源](https://in.marketscreener.com/news/india-coal-mine-death-toll-rises-to-50-eight-still-missing-ce7850d2dc81f127) | 「Chinakuri\|印度.*(礦災\|煤礦)\|Asansol」命中 12/16 第 222 行；本次死亡與失蹤數確有更新。 |
 | 4．WHO | AP 12/19 11:35:47 UTC；以 12/19 抵達布尼亞及當日說法入選，不以公共衛生背景替代新進展。 [新聞源](https://apnews.com/article/78031a8d2f121a06f79c811125fe2cee) | 「譚德塞\|剛果\|Bunia」命中 12/10 第 236 行；改為抵達疫區而非再次報安理會提案。 |
