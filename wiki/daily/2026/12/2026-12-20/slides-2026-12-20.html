@@ -1,0 +1,1802 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <meta name="referrer" content="no-referrer">
+  <meta name="reader-version" content="20261220-081123-reader">
+  <title>每日全球與科技 AI 新聞 2026-12-20</title>
+  <!-- Product/press images retain their owners' rights; each figure links to its source.
+       Other photographs are identified as thematic, not event evidence.
+       Icons: Lucide 0.468.0, ISC license, https://lucide.dev/license
+       Official iOS association checked 2026-09-08:
+       https://chatgpt.com/.well-known/apple-app-site-association
+       / with a nonempty prompt or q is an associated app link. Safari/iOS controls
+       the final handoff. No custom URL scheme, API key or automatic transmission. -->
+  <style>* { box-sizing: border-box; }
+:root { color-scheme: dark; --paper: #171717; --surface: #222222; --ink: #efeeeb; --muted: #aaa9a5; --line: #383838; --accent: #91cec5; --warm: #e6bd8a; }
+:root[data-theme="light"] { color-scheme: light; --paper: #fafafa; --surface: #eeeeec; --ink: #202221; --muted: #606660; --line: #d5d8d4; --accent: #216d64; --warm: #85571f; }
+html { height: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; font-size: 18px; line-height: 1.8; letter-spacing: 0; -webkit-text-size-adjust: 100%; height: 100vh; height: 100dvh; display: flex; flex-direction: column; overflow: hidden; }
+body.modal-open { overflow: hidden; }
+button, textarea, a { -webkit-tap-highlight-color: transparent; }
+button, textarea { font: inherit; color: inherit; }
+button, summary, a { touch-action: manipulation; }
+a { color: var(--accent); text-underline-offset: 4px; }
+a, p, h1, h2, h3, li, time { overflow-wrap: anywhere; }
+button, summary { cursor: pointer; }
+button { border: 1px solid var(--line); background: transparent; border-radius: 8px; }
+button:disabled { opacity: .3; cursor: default; }
+button:hover:not(:disabled), summary:hover { background: var(--surface); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+[tabindex="-1"]:focus { outline: none; }
+svg { width: 21px; height: 21px; flex: 0 0 21px; stroke-width: 1.7; }
+.icon-button { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; flex: 0 0 44px; }
+.masthead { position: relative; flex: 0 0 auto; z-index: 5; background: var(--paper); border-bottom: 1px solid var(--line); padding-top: env(safe-area-inset-top); }
+.masthead-inner { max-width: 1056px; margin: auto; min-height: 74px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 28px; }
+.brand { display: flex; align-items: baseline; gap: 14px; }
+h1 { font-size: 22px; line-height: 1.25; margin: 0; }
+.brand > span { font-size: 14px; color: var(--muted); }
+.header-tools { display: flex; gap: 8px; align-items: center; }
+.header-tools > time { font-size: 14px; color: var(--muted); margin-right: 10px; font-variant-numeric: tabular-nums; }
+.header-tools button { border: 0; }
+.sections { max-width: 760px; display: flex; gap: 32px; margin: auto; min-height: 44px; font-size: 15px; }
+.sections a { display: inline-flex; gap: 7px; align-items: center; padding: 6px 0 10px; color: var(--muted); text-decoration: none; border-bottom: 2px solid transparent; }
+.sections a[aria-current="true"] { color: var(--ink); border-color: var(--accent); }
+.sections a[aria-disabled="true"] { display: none; }
+.sections span { font-size: 13px; color: var(--accent); }
+main { width: 100%; flex: 1; min-height: 0; padding: 0 max(28px, calc((100% - 760px) / 2)) 42px; margin: 0 auto; overflow-y: auto; scroll-padding-top: 12px; scrollbar-width: thin; }
+.story { padding: 30px 0 52px; border-bottom: 1px solid var(--line); scroll-margin-top: 6px; }
+.story + .story { padding-top: 46px; }
+.eyebrow { color: var(--accent); font-size: 14px; font-weight: 600; margin: 0 0 16px; display: flex; align-items: center; gap: 12px; }
+.eyebrow span { color: var(--muted); font-weight: 400; }
+.story-media { margin: 0 0 24px; }
+.story-media img { display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover; background: #eee; border-radius: 8px; }
+.story-media.contain img { object-fit: contain; }
+.story-media figcaption { color: var(--muted); font-size: 12px; line-height: 1.5; margin-top: 8px; }
+.story-media figcaption a { color: inherit; }
+.story-media.image-failed img { display: none; }
+.story-media svg { display: block; width: 100%; height: auto; border-radius: 8px; }
+.story-media .cover-fallback { display: none; }
+.story-media.image-failed .cover-fallback { display: block; }
+h2 { font-size: 32px; line-height: 1.45; font-weight: 650; margin: 0 0 18px; }
+.metadata { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); font-size: 14px; line-height: 1.6; }
+.metadata time { font-variant-numeric: tabular-nums; }
+.byline { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; font-size: 14px; line-height: 1.6; margin-top: 7px; }
+.byline > span { color: var(--muted); }
+.source-label { color: var(--accent); text-decoration: none; }
+.source-label:hover { text-decoration: underline; }
+.product { color: var(--warm); font-size: 14px; margin: 18px 0 -10px; }
+.lead { font-size: 20px; line-height: 1.85; margin: 24px 0 20px; }
+.key-facts { padding-left: 24px; margin: 0 0 30px; }
+.key-facts li { padding-left: 6px; margin-bottom: 14px; }
+.key-facts li::marker { color: var(--muted); }
+.article-actions { position: relative; }
+.ask-action, .share-action, .full-report > summary { display: flex; align-items: center; justify-content: center; gap: 9px; min-height: 50px; padding: 10px 14px; font-size: 16px; line-height: 1.4; border: 1px solid var(--line); border-radius: 8px; }
+.ask-action { position: absolute; top: 0; left: 0; width: calc(33.333% - 8px); }
+.share-action { position: absolute; top: 0; right: 0; width: calc(33.333% - 8px); }
+summary { list-style: none; }
+summary::-webkit-details-marker { display: none; }
+.full-report > summary { width: calc(33.333% - 8px); margin: 0 auto; }
+.full-report > summary svg:last-child { width: 16px; height: 16px; flex-basis: 16px; }
+.full-report[open] > summary svg:last-child { transform: rotate(180deg); }
+.when-open, .full-report[open] .when-closed { display: none; }
+.full-report[open] .when-open { display: inline; }
+.report-body { margin-top: 28px; padding-top: 4px; border-top: 1px solid var(--line); font-size: 17px; }
+.report-body h3 { font-size: 17px; font-weight: 650; margin: 24px 0 8px; color: var(--warm); }
+.report-body p { margin: 0; }
+.sources { padding-top: 20px; margin-top: 28px; border-top: 1px solid var(--line); font-size: 14px; }
+.sources h4 { margin: 0 0 12px; font-size: 14px; font-weight: 600; color: var(--muted); }
+.sources a { display: block; margin-top: 14px; text-decoration: none; overflow-wrap: anywhere; }
+.sources a:hover span { text-decoration: underline; }
+.sources strong { display: block; font-weight: 600; }
+.sources span { display: block; color: var(--muted); line-height: 1.7; margin-top: 3px; }
+.research-notes { padding-top: 44px; }
+.research-notes h2 { font-size: 26px; }
+.note { border-bottom: 1px solid var(--line); }
+.note > summary { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 18px 0; font-size: 17px; }
+.note[open] > summary svg { transform: rotate(180deg); }
+.note-body { padding-bottom: 24px; font-size: 16px; }
+.reader-nav { position: relative; flex: 0 0 auto; align-self: center; display: flex; align-items: center; gap: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 4px; margin: 8px auto max(8px, env(safe-area-inset-bottom)); }
+.reader-nav button { border: 0; }
+#position { min-width: 112px; font-size: 14px; text-align: center; font-variant-numeric: tabular-nums; }
+dialog { border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); width: min(560px, calc(100% - 32px)); max-height: calc(100dvh - 48px); padding: 24px; overflow-y: auto; overscroll-behavior: contain; }
+dialog::backdrop { background: #0009; }
+.dialog-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
+.dialog-head h2 { font-size: 23px; margin: 0; }
+.dialog-head button { border: 0; }
+.ask-story-title { font-size: 17px; line-height: 1.7; margin: 0 0 20px; }
+label { display: block; font-size: 15px; margin: 10px 0 8px; }
+label > span { color: var(--muted); font-size: 13px; margin-left: 6px; }
+textarea { display: block; width: 100%; resize: vertical; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); padding: 12px; font-size: 16px; line-height: 1.7; }
+textarea::placeholder { color: var(--muted); }
+.context-details { margin-top: 16px; font-size: 14px; color: var(--muted); }
+.context-details > summary { padding: 8px 0; text-decoration: underline; text-underline-offset: 4px; }
+.context-details textarea { font-size: 14px; color: var(--ink); }
+.handoff-note { font-size: 13px; color: var(--muted); margin: 14px 0; line-height: 1.7; }
+.handoff-actions { display: flex; gap: 12px; align-items: center; }
+.primary-action { display: flex; align-items: center; justify-content: center; gap: 12px; flex: 1; min-height: 48px; padding: 10px 12px; border-radius: 8px; text-decoration: none; font-size: 16px; background: var(--accent); color: var(--paper); font-weight: 600; }
+.primary-action[aria-disabled="true"] { opacity: .45; cursor: not-allowed; }
+.status { color: var(--accent); min-height: 24px; margin: 12px 0 0; font-size: 14px; }
+.toc a { display: flex; gap: 14px; border-bottom: 1px solid var(--line); padding: 14px 0; text-decoration: none; font-size: 15px; line-height: 1.7; color: var(--ink); }
+.toc a span { color: var(--accent); flex: 0 0 26px; }
+.theme-toggle svg:last-child, [data-theme="light"] .theme-toggle svg:first-child { display: none; }
+[data-theme="light"] .theme-toggle svg:last-child { display: block; }
+.skip-link { position: fixed; left: 8px; top: -80px; z-index: 10; padding: 8px; background: var(--paper); }
+.skip-link:focus { top: 8px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.noscript { padding: 16px 24px 100px; font-size: 14px; }
+@media (max-width: 850px) { .sections { padding: 0 28px; } }
+@media (max-width: 600px) {
+  body { font-size: 17px; }
+  .masthead-inner { padding: 10px 18px; min-height: 66px; gap: 6px; }
+  .brand { display: block; }
+  .brand h1 { font-size: 20px; }
+  .brand > span { font-size: 12px; line-height: 1.3; display: block; margin-top: 3px; }
+  .header-tools { gap: 2px; }
+  .header-tools > time { font-size: 12px; margin-right: 4px; }
+  .header-tools .icon-button { width: 38px; height: 44px; flex-basis: 38px; }
+  .sections { padding: 0 18px; gap: 26px; font-size: 14px; }
+  main { padding: 0 18px 36px; }
+  .story { padding-top: 22px; }
+  .story + .story { padding-top: 36px; }
+  .eyebrow { margin-bottom: 12px; }
+  .story-media { margin-bottom: 20px; }
+  h2 { font-size: 26px; line-height: 1.5; margin-bottom: 14px; }
+  .lead { font-size: 18px; line-height: 1.9; margin-top: 22px; }
+  .key-facts { padding-left: 21px; }
+  .key-facts li { padding-left: 4px; margin-bottom: 16px; }
+  .ask-action, .share-action, .full-report > summary { padding: 10px 5px; font-size: 14px; gap: 5px; min-height: 50px; }
+  .full-report > summary svg:last-child { display: none; }
+  .report-body { font-size: 16px; }
+  dialog { padding: 20px; }
+}
+@media (max-width: 350px) {
+  .header-tools > time { display: none; }
+  .sections { gap: 20px; }
+  h2 { font-size: 24px; }
+  .ask-action, .share-action, .full-report > summary { font-size: 13px; gap: 4px; }
+  .ask-action svg, .share-action svg, .full-report > summary svg { width: 17px; height: 17px; flex-basis: 17px; }
+}
+@media print {
+  body { display: block; height: auto; overflow: visible; }
+  .masthead { position: static; }
+  .header-tools button, .reader-nav, .ask-action, .share-action, dialog { display: none; }
+  main { max-width: none; padding-bottom: 0; overflow: visible; }
+  body { color: #111; background: white; }
+  .story { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+  <a class="skip-link" href="#content">跳至新聞</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand"><h1>每日新聞</h1><span>全球與科技 AI</span></div>
+      <div class="header-tools"><time datetime="2026-12-20">2026-12-20</time>
+        <button class="icon-button theme-toggle" id="theme-toggle" title="切換淺色" aria-label="切換淺色"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-sun"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-moon"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></button>
+        <button class="icon-button" id="open-index" title="新聞目錄" aria-label="新聞目錄" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-list"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg></button>
+      </div>
+    </div>
+    <nav class="sections" aria-label="新聞分類">
+      <a href="#t1" data-section="tech" >科技／AI <span>10</span></a>
+      <a href="#1" data-section="world">全球焦點 <span>10</span></a>
+      <a href="#notes" data-section="notes">研究備註</a>
+    </nav>
+  </header>
+  <main id="content">
+    <article id="t1" class="story" data-category="tech" data-rank="T1" aria-labelledby="title-t1">
+      <p class="eyebrow">科技／AI <span>T1</span></p>
+      <!-- Image original: https://se-cdn.djiits.com/tpc/uploads/core_selling_point/image/fd5180be820562f2efec054c82cc0fc1%40origin.jpg?format=webp --><figure class="story-media cover"><img src="assets/dji-osmo-mobile-9.jpg" alt="DJI 原廠示意圖：Osmo Mobile 9 舞台追蹤" width="1200" height="720" loading="eager" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="科技／AI示意卡：DJI Osmo Mobile 9 手機雲台在中港推出，香港官方價 839 港元起" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#0f3b46"/><circle cx="1050" cy="120" r="300" fill="#5fd3c6" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#5fd3c6" opacity=".08"/><text x="72" y="118" fill="#5fd3c6" font-size="34" font-weight="700" letter-spacing="4">科技／AI · T1</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">DJI Osmo Mobile 9 手機雲台</tspan><tspan x="72" dy="84">在中港推出，香港官方價 839 港</tspan><tspan x="72" dy="84">元起</tspan></text><text x="72" y="640" fill="#5fd3c6" font-size="30">DJI／Osmo Mobile 9</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-17</text></svg></div><figcaption>DJI 原廠示意圖：Osmo Mobile 9 舞台追蹤 <a href="https://store.dji.com/hk-en/product/osmo-mobile-9?set_region=HK" target="_blank" rel="noopener noreferrer">DJI</a></figcaption></figure>
+      <h2 id="title-t1" tabindex="-1">DJI Osmo Mobile 9 手機雲台在中港推出，香港官方價 839 港元起</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-17">2026-12-17（中國首發日期，DroneXL）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://store.dji.com/hk-en/product/osmo-mobile-9?set_region=HK" target="_blank" rel="noopener noreferrer">DJI 香港官方商店</a><a class="source-label" href="https://dronexl.co/2026/12/17/dji-osmo-mobile-9-china-launch/" target="_blank" rel="noopener noreferrer">DroneXL 首發報導</a><a class="source-label" href="https://tw.news.yahoo.com/dji-osmo-mobile-9-%E7%99%BB%E6%B8%AF-120253686.html" target="_blank" rel="noopener noreferrer">Yahoo 奇摩科技</a></div>
+      <p class="product">DJI／Osmo Mobile 9</p><p class="lead">DJI 新手機雲台導入第九代主體追蹤，香港店同步列出標準組與進階組。</p>
+      <ul class="key-facts"><li>原廠列出三軸穩定、水平連續 360 度轉動、內建腳架與延伸桿。</li><li>多人構圖最多八人；DJI FAQ 將 ActiveTrack 9.0 限於 Mimo 和部分 iPhone，不能與其他追蹤模式的支援混為一談。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="t1" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="t1" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-t1">
+          <summary aria-controls="full-t1"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-t1"><h3>事件背景與影響</h3><p>拍攝多人活動或舞台時，取景可跟著人物，毋須由拍攝者持續調整方向。</p><h3>事件與發佈依據</h3><p>DroneXL 記錄 12/17 中國首發，DJI 香港商店列出同款可購與價格。</p><h3>收錄紀錄</h3><p>新一代雲台；與 8P 的產品比較不是同一事件。</p><h3>尚待確認</h3><p>港幣價格僅香港商店；未以此推定台灣上市時間。</p><h3>相關實體與概念</h3><p>DJI／Osmo Mobile 9／DJI Mimo／ActiveTrack 9.0</p><div class="sources"><h4>原始來源</h4><a href="https://store.dji.com/hk-en/product/osmo-mobile-9?set_region=HK" target="_blank" rel="noopener noreferrer"><strong>DJI 香港官方商店</strong><span>https://store.dji.com/hk-en/product/osmo-mobile-9?set_region=HK</span></a><a href="https://dronexl.co/2026/12/17/dji-osmo-mobile-9-china-launch/" target="_blank" rel="noopener noreferrer"><strong>DroneXL 首發報導</strong><span>https://dronexl.co/2026/12/17/dji-osmo-mobile-9-china-launch/</span></a><a href="https://tw.news.yahoo.com/dji-osmo-mobile-9-%E7%99%BB%E6%B8%AF-120253686.html" target="_blank" rel="noopener noreferrer"><strong>Yahoo 奇摩科技</strong><span>https://tw.news.yahoo.com/dji-osmo-mobile-9-%E7%99%BB%E6%B8%AF-120253686.html</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="t2" class="story" data-category="tech" data-rank="T2" aria-labelledby="title-t2">
+      <p class="eyebrow">科技／AI <span>T2</span></p>
+      <!-- Image original: https://www.oppo.com/content/dam/oppo_com/common/mkt/v2-2/oppo-a7-pro-serice-en/list-page/a7-pro/480-600-blue.png --><figure class="story-media cover"><img src="assets/oppo-a7-pro.png" alt="OPPO A7 Pro 5G 香港官方產品圖" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="科技／AI示意卡：OPPO A7 Pro 5G 在香港開賣，當地版本主打 8,000 mAh 大電池" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#0f3b46"/><circle cx="1050" cy="120" r="300" fill="#5fd3c6" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#5fd3c6" opacity=".08"/><text x="72" y="118" fill="#5fd3c6" font-size="34" font-weight="700" letter-spacing="4">科技／AI · T2</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">OPPO A7 Pro 5G 在香港開賣，</tspan><tspan x="72" dy="84">當地版本主打 8,000 mAh 大電</tspan><tspan x="72" dy="84">池</tspan></text><text x="72" y="640" fill="#5fd3c6" font-size="30">OPPO／A7 Pro 5G</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-18</text></svg></div><figcaption>OPPO A7 Pro 5G 香港官方產品圖 <a href="https://www.oppo.com/hk/smartphones/series-a/a7-pro-5g/" target="_blank" rel="noopener noreferrer">OPPO 香港</a></figcaption></figure>
+      <h2 id="title-t2" tabindex="-1">OPPO A7 Pro 5G 在香港開賣，當地版本主打 8,000 mAh 大電池</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-18">2026-12-18（香港上市日，Qooah）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://www.oppo.com/hk/smartphones/series-a/a7-pro-5g/" target="_blank" rel="noopener noreferrer">OPPO 香港</a><a class="source-label" href="https://qooah.com/2026/12/19/oppo-a7-pro-5g-powerful-mid-range-smartphone-arrives-in-hong-kong/" target="_blank" rel="noopener noreferrer">Qooah 香港上市報導</a><a class="source-label" href="https://www.oppo.com/ae/newsroom/press/introducing-oppo-a7-pro-in-gcc/" target="_blank" rel="noopener noreferrer">OPPO 海灣地區原先公告</a></div>
+      <p class="product">OPPO／A7 Pro 5G</p><p class="lead">OPPO 把配備大容量電池與超廣角前鏡頭的 A 系列手機帶到香港，當地版本建議售價 2,999 港元。</p>
+      <ul class="key-facts"><li>Qooah 報導香港販售 8GB RAM／256GB 儲存版本。</li><li>OPPO 香港列出 8,000 mAh 電池、5,000 萬畫素前鏡頭與多項防塵防水等級，測試以原廠條件為準。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="t2" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="t2" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-t2">
+          <summary aria-controls="full-t2"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-t2"><h3>事件背景與影響</h3><p>區域上架改變本地購買選項，但不同市場的容量、保固及價格不一定相同。</p><h3>事件與發佈依據</h3><p>本地媒體定位 12/18 上架，香港原廠產品頁核對規格。</p><h3>收錄紀錄</h3><p>收錄香港新上架；不把 9/28 海灣市場發表當成本週新品。</p><h3>尚待確認</h3><p>港價與供貨通路據本地媒體；實驗室防護等級並非一般使用下的無條件保證。</p><h3>相關實體與概念</h3><p>OPPO A7 Pro 5G／香港／中階手機／IP69K</p><div class="sources"><h4>原始來源</h4><a href="https://www.oppo.com/hk/smartphones/series-a/a7-pro-5g/" target="_blank" rel="noopener noreferrer"><strong>OPPO 香港</strong><span>https://www.oppo.com/hk/smartphones/series-a/a7-pro-5g/</span></a><a href="https://qooah.com/2026/12/19/oppo-a7-pro-5g-powerful-mid-range-smartphone-arrives-in-hong-kong/" target="_blank" rel="noopener noreferrer"><strong>Qooah 香港上市報導</strong><span>https://qooah.com/2026/12/19/oppo-a7-pro-5g-powerful-mid-range-smartphone-arrives-in-hong-kong/</span></a><a href="https://www.oppo.com/ae/newsroom/press/introducing-oppo-a7-pro-in-gcc/" target="_blank" rel="noopener noreferrer"><strong>OPPO 海灣地區原先公告</strong><span>https://www.oppo.com/ae/newsroom/press/introducing-oppo-a7-pro-in-gcc/</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="t3" class="story" data-category="tech" data-rank="T3" aria-labelledby="title-t3">
+      <p class="eyebrow">科技／AI <span>T3</span></p>
+      <!-- Image original: https://blog.readwise.io/content/images/size/w1200/2026/12/readwise-books-cover&#45;&#45;1&#45;&#45;1.png --><figure class="story-media cover"><img src="assets/readwise-books.png" alt="Readwise Books 公開上線的原廠產品主視覺" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="科技／AI示意卡：Readwise Books 結束邀請制，電子書商店與閱讀 App 正式向公眾開放" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#0f3b46"/><circle cx="1050" cy="120" r="300" fill="#5fd3c6" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#5fd3c6" opacity=".08"/><text x="72" y="118" fill="#5fd3c6" font-size="34" font-weight="700" letter-spacing="4">科技／AI · T3</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">Readwise Books 結束邀請制，</tspan><tspan x="72" dy="84">電子書商店與閱讀 App 正式向公</tspan><tspan x="72" dy="84">眾開放</tspan></text><text x="72" y="640" fill="#5fd3c6" font-size="30">Readwise／Readwise Books</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-16</text></svg></div><figcaption>Readwise Books 公開上線的原廠產品主視覺 <a href="https://blog.readwise.io/readwise-books-launched/" target="_blank" rel="noopener noreferrer">Readwise</a></figcaption></figure>
+      <h2 id="title-t3" tabindex="-1">Readwise Books 結束邀請制，電子書商店與閱讀 App 正式向公眾開放</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-16">2026-12-16（Readwise 公告日期）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://blog.readwise.io/readwise-books-launched/" target="_blank" rel="noopener noreferrer">Readwise 上線公告</a><a class="source-label" href="https://readwise.io/books" target="_blank" rel="noopener noreferrer">Readwise Books</a><a class="source-label" href="https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/" target="_blank" rel="noopener noreferrer">TechCrunch</a></div>
+      <p class="product">Readwise／Readwise Books</p><p class="lead">原本只開放給受邀者的 Readwise Books 正式推出，整合購書、閱讀、劃線和閱讀紀錄。</p>
+      <ul class="key-facts"><li>產品面向 iOS 和 Android，官方也說明可使用部分 Android 電子墨水裝置。</li><li>正式版公告列出更多字型、預購及語音朗讀等選項，預購通常在作品發行時扣款。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="t3" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="t3" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-t3">
+          <summary aria-controls="full-t3"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-t3"><h3>事件背景與影響</h3><p>同一個服務可管理在店內買的書，也能手動記錄紙本等外部閱讀活動。</p><h3>事件與發佈依據</h3><p>官方文章明列正式對外開放；10 月邀請測試不是這次的正式公開。</p><h3>收錄紀錄</h3><p>新可用性；過去 14 日日報未收該次開放。</p><h3>尚待確認</h3><p>書目、地區供應以及個別檔案支援不能從全球公告一概推定。</p><h3>相關實體與概念</h3><p>Readwise Books／電子書商店／閱讀紀錄</p><div class="sources"><h4>原始來源</h4><a href="https://blog.readwise.io/readwise-books-launched/" target="_blank" rel="noopener noreferrer"><strong>Readwise 上線公告</strong><span>https://blog.readwise.io/readwise-books-launched/</span></a><a href="https://readwise.io/books" target="_blank" rel="noopener noreferrer"><strong>Readwise Books</strong><span>https://readwise.io/books</span></a><a href="https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/" target="_blank" rel="noopener noreferrer"><strong>TechCrunch</strong><span>https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="t4" class="story" data-category="tech" data-rank="T4" aria-labelledby="title-t4">
+      <p class="eyebrow">科技／AI <span>T4</span></p>
+      <!-- Image original: https://www.lg.com/content/dam/channel/wcms/global/newsroom/news/media-entertainment-solution/lg-electronics-unveils-quad-color-micro-rgb-ai-tv-featuring-worlds-first-ultra-density-rgb-color-tech-with-quad-color-enhancer/main-image-desktopmobile-quad-464.jpg --><figure class="story-media cover"><img src="assets/lg-mrgb99.jpg" alt="LG 官方情境圖：116 吋 MRGB99 電視" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="科技／AI示意卡：LG 公布 116 吋 MRGB99 電視，在紅綠藍之外加入青色光源" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#0f3b46"/><circle cx="1050" cy="120" r="300" fill="#5fd3c6" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#5fd3c6" opacity=".08"/><text x="72" y="118" fill="#5fd3c6" font-size="34" font-weight="700" letter-spacing="4">科技／AI · T4</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">LG 公布 116 吋 MRGB99 電視</tspan><tspan x="72" dy="84">，在紅綠藍之外加入青色光源</tspan></text><text x="72" y="640" fill="#5fd3c6" font-size="30">LG／Quad Color Micro RGB AI</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-16</text></svg></div><figcaption>LG 官方情境圖：116 吋 MRGB99 電視 <a href="https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-unveils-quad-color-micro-rgb-ai-tv-featuring-worlds-first-ultra-density-rgb-color-tech-with-quad-color-enhancer/" target="_blank" rel="noopener noreferrer">LG</a></figcaption></figure>
+      <h2 id="title-t4" tabindex="-1">LG 公布 116 吋 MRGB99 電視，在紅綠藍之外加入青色光源</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-16">2026-12-16（LG 新聞室日期）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-unveils-quad-color-micro-rgb-ai-tv-featuring-worlds-first-ultra-density-rgb-color-tech-with-quad-color-enhancer/" target="_blank" rel="noopener noreferrer">LG 全球新聞室</a><a class="source-label" href="https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/" target="_blank" rel="noopener noreferrer">Engadget</a></div>
+      <p class="product">LG／Quad Color Micro RGB AI</p><p class="lead">LG 的 Quad Color Micro RGB AI 電視將紅、綠、藍及青色光源搭配對應的色彩系統。</p>
+      <ul class="key-facts"><li>官方標示 116 吋與 Alpha 11 AI Processor 27。</li><li>原廠新聞稿稱取得 NCS 色彩認證；發表不等於已上市。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="t4" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="t4" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-t4">
+          <summary aria-controls="full-t4"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-t4"><h3>事件背景與影響</h3><p>高階 LCD 電視不只追求亮度，也開始以不同背光架構區分色彩表現。</p><h3>事件與發佈依據</h3><p>LG 在 CES 2027 前公布 MRGB99 型號、尺寸與四種光源。</p><h3>收錄紀錄</h3><p>新電視型號；非 12/18 日報的 45 吋 UltraGear 螢幕。</p><h3>尚待確認</h3><p>未宣布正式零售日期或價格；色彩表現仍待獨立測試。</p><h3>相關實體與概念</h3><p>LG MRGB99／Micro RGB／RGBC／CES 2027</p><div class="sources"><h4>原始來源</h4><a href="https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-unveils-quad-color-micro-rgb-ai-tv-featuring-worlds-first-ultra-density-rgb-color-tech-with-quad-color-enhancer/" target="_blank" rel="noopener noreferrer"><strong>LG 全球新聞室</strong><span>https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-unveils-quad-color-micro-rgb-ai-tv-featuring-worlds-first-ultra-density-rgb-color-tech-with-quad-color-enhancer/</span></a><a href="https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/" target="_blank" rel="noopener noreferrer"><strong>Engadget</strong><span>https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="t5" class="story" data-category="tech" data-rank="T5" aria-labelledby="title-t5">
+      <p class="eyebrow">科技／AI <span>T5</span></p>
+      <!-- Image original: https://mmx.prnewswire.com/media/MS2055933/20261217075501EST_image_1.jpg?id=OA3137225 --><figure class="story-media cover"><img src="assets/romodynamics-rmm.jpg" alt="RomoDynamics 於發布稿所附 RMM 致動器素材" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="科技／AI示意卡：RomoDynamics 推出八款機器人行星減速致動器，分商用與教育系列" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#0f3b46"/><circle cx="1050" cy="120" r="300" fill="#5fd3c6" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#5fd3c6" opacity=".08"/><text x="72" y="118" fill="#5fd3c6" font-size="34" font-weight="700" letter-spacing="4">科技／AI · T5</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">RomoDynamics 推出八款機器人</tspan><tspan x="72" dy="84">行星減速致動器，分商用與教育系</tspan><tspan x="72" dy="84">列</tspan></text><text x="72" y="640" fill="#5fd3c6" font-size="30">RomoDynamics／ROMOMO</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-18</text></svg></div><figcaption>RomoDynamics 於發布稿所附 RMM 致動器素材 <a href="https://www.prnewswire.com/apac/news-releases/inside-the-muscles-behind-a-720-humanoid-corkscrew-romodynamics-launches-romomo-high-performance-planetary-actuators-302970905.html" target="_blank" rel="noopener noreferrer">RomoDynamics</a></figcaption></figure>
+      <h2 id="title-t5" tabindex="-1">RomoDynamics 推出八款機器人行星減速致動器，分商用與教育系列</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-17T18:00:00Z">2026-12-18 02:00:00（Asia/Taipei，公司新聞稿）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://www.prnewswire.com/apac/news-releases/inside-the-muscles-behind-a-720-humanoid-corkscrew-romodynamics-launches-romomo-high-performance-planetary-actuators-302970905.html" target="_blank" rel="noopener noreferrer">RomoDynamics 新聞稿</a><a class="source-label" href="https://roboparty.com/romodynamics_actuator" target="_blank" rel="noopener noreferrer">原廠產品入口</a><a class="source-label" href="https://www.robot24.com/romodynamics-launches-eight-actuator-modules-for-humanoid-and-quadruped-robots" target="_blank" rel="noopener noreferrer">Robot24</a></div>
+      <p class="product">RomoDynamics／ROMOMO</p><p class="lead">RomoDynamics 發表把馬達、減速機及控制器整合的關節模組，分為商用和原型開發兩個系列。</p>
+      <ul class="key-facts"><li>原廠列出 RMM 系列峰值扭矩為 30 至 160 N·m；四款 EDU 面向教育與原型。</li><li>公司提供 RMM 機械資料及產品訂購入口，兩系列共用 RoboDrive 工具。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="t5" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="t5" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-t5">
+          <summary aria-controls="full-t5"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-t5"><h3>事件背景與影響</h3><p>機器人開發者可按力矩與開發階段選件，而不用在每一款原型重新整合所有零件。</p><h3>事件與發佈依據</h3><p>RomoDynamics 亞太新聞稿列 12/18 02:00 CST（上海產品發布）；12/19 外語稿為同一系列重刊。</p><h3>收錄紀錄</h3><p>新硬體系列；四款 RMM 和四款 EDU 是同次推出。</p><h3>尚待確認</h3><p>負載演示和扭矩為公司所列；不是外部對所有型號做過相同測試。</p><h3>相關實體與概念</h3><p>RomoDynamics／ROMOMO／RMM／EDU</p><div class="sources"><h4>原始來源</h4><a href="https://www.prnewswire.com/apac/news-releases/inside-the-muscles-behind-a-720-humanoid-corkscrew-romodynamics-launches-romomo-high-performance-planetary-actuators-302970905.html" target="_blank" rel="noopener noreferrer"><strong>RomoDynamics 新聞稿</strong><span>https://www.prnewswire.com/apac/news-releases/inside-the-muscles-behind-a-720-humanoid-corkscrew-romodynamics-launches-romomo-high-performance-planetary-actuators-302970905.html</span></a><a href="https://roboparty.com/romodynamics_actuator" target="_blank" rel="noopener noreferrer"><strong>原廠產品入口</strong><span>https://roboparty.com/romodynamics_actuator</span></a><a href="https://www.robot24.com/romodynamics-launches-eight-actuator-modules-for-humanoid-and-quadruped-robots" target="_blank" rel="noopener noreferrer"><strong>Robot24</strong><span>https://www.robot24.com/romodynamics-launches-eight-actuator-modules-for-humanoid-and-quadruped-robots</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="t6" class="story" data-category="tech" data-rank="T6" aria-labelledby="title-t6">
+      <p class="eyebrow">科技／AI <span>T6</span></p>
+      <!-- Image original: https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/17110032/Samsung-TVs-and-Displays-Samsung-Gaming-Hub-Grand-Theft-Auto-VI-XBOX-Cloud-Gaming_Thumb932.jpg --><figure class="story-media cover"><img src="assets/samsung-xbox-gta-vi.jpg" alt="三星發布的 Xbox Cloud Gaming 與《GTA VI》主題圖，非遊戲畫面截圖" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="科技／AI示意卡：Xbox Cloud Gaming 開放在部分三星電視上直接玩《俠盜獵車手 VI》" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#0f3b46"/><circle cx="1050" cy="120" r="300" fill="#5fd3c6" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#5fd3c6" opacity=".08"/><text x="72" y="118" fill="#5fd3c6" font-size="34" font-weight="700" letter-spacing="4">科技／AI · T6</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">Xbox Cloud Gaming 開放在部</tspan><tspan x="72" dy="84">分三星電視上直接玩《俠盜獵車手</tspan><tspan x="72" dy="84"> VI》</tspan></text><text x="72" y="640" fill="#5fd3c6" font-size="30">Microsoft、Samsung／Xbox Clou…</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-08</text></svg></div><figcaption>三星發布的 Xbox Cloud Gaming 與《GTA VI》主題圖，非遊戲畫面截圖 <a href="https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming" target="_blank" rel="noopener noreferrer">Samsung</a></figcaption></figure>
+      <h2 id="title-t6" tabindex="-1">Xbox Cloud Gaming 開放在部分三星電視上直接玩《俠盜獵車手 VI》</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-08">2026-12-08（Xbox 首次開放日期）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/" target="_blank" rel="noopener noreferrer">Xbox Wire 首次開放公告</a><a class="source-label" href="https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming" target="_blank" rel="noopener noreferrer">三星全球新聞室</a><a class="source-label" href="https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs" target="_blank" rel="noopener noreferrer">The Verge</a></div>
+      <p class="product">Microsoft、Samsung／Xbox Cloud Gaming</p><p class="lead">符合資格的三星智慧電視可經 Xbox App 串流遊戲，無須另外接 Xbox 主機。</p>
+      <ul class="key-facts"><li>Xbox 列出 2021 年起部分三星智慧電視，並要求相容控制器、網路和相關帳戶資格。</li><li>《GTA VI》需另購；同日帶來的其他 Rockstar 作品未另拆計。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="t6" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="t6" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-t6">
+          <summary aria-controls="full-t6"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-t6"><h3>事件背景與影響</h3><p>把原本仰賴主機的遊玩方式延伸至部分電視，但買下遊戲仍不等於擁有所有雲端條件。</p><h3>事件與發佈依據</h3><p>Xbox 12/08 公告確認首度可玩；12/18 三星稿補充裝置範圍，非另一次首發。</p><h3>收錄紀錄</h3><p>新串流渠道；與昨日的 GeForce NOW HDR10+ 規劃不同，也非《GTA VI》本體首發。</p><h3>尚待確認</h3><p>地區、電視型號與方案須個別確認，非所有三星電視都適用。</p><h3>相關實體與概念</h3><p>Xbox Cloud Gaming／Samsung Gaming Hub／Rockstar Games</p><div class="sources"><h4>原始來源</h4><a href="https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/" target="_blank" rel="noopener noreferrer"><strong>Xbox Wire 首次開放公告</strong><span>https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/</span></a><a href="https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming" target="_blank" rel="noopener noreferrer"><strong>三星全球新聞室</strong><span>https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming</span></a><a href="https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs" target="_blank" rel="noopener noreferrer"><strong>The Verge</strong><span>https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="t7" class="story" data-category="tech" data-rank="T7" aria-labelledby="title-t7">
+      <p class="eyebrow">科技／AI <span>T7</span></p>
+      <!-- Image original: https://mmx.prnewswire.com/media/MS2056713/Littlebird-V2-Launch-Film-v32.mp4?id=OA3139004&amp;p=thumbnail --><figure class="story-media cover"><img src="assets/littlebird-v2.jpg" alt="Littlebird v2 會議助理原廠發布動畫的預覽畫面" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="科技／AI示意卡：Littlebird 2.0 加入會中即時找答案與會後待審工作清單" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#0f3b46"/><circle cx="1050" cy="120" r="300" fill="#5fd3c6" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#5fd3c6" opacity=".08"/><text x="72" y="118" fill="#5fd3c6" font-size="34" font-weight="700" letter-spacing="4">科技／AI · T7</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">Littlebird 2.0 加入會中即時</tspan><tspan x="72" dy="84">找答案與會後待審工作清單</tspan></text><text x="72" y="640" fill="#5fd3c6" font-size="30">Littlebird／Meeting Assist</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-19</text></svg></div><figcaption>Littlebird v2 會議助理原廠發布動畫的預覽畫面 <a href="https://www.prnewswire.com/news-releases/littlebird-launches-v2-with-ai-that-automatically-finds-answers-during-live-meetings-302971998.html" target="_blank" rel="noopener noreferrer">Littlebird</a></figcaption></figure>
+      <h2 id="title-t7" tabindex="-1">Littlebird 2.0 加入會中即時找答案與會後待審工作清單</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-18T19:24:00Z">2026-12-19 03:24:00（Asia/Taipei，公司新聞稿）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://www.prnewswire.com/news-releases/littlebird-launches-v2-with-ai-that-automatically-finds-answers-during-live-meetings-302971998.html" target="_blank" rel="noopener noreferrer">Littlebird 公司新聞稿</a><a class="source-label" href="https://littlebird.ai/privacy" target="_blank" rel="noopener noreferrer">Littlebird 隱私說明</a></div>
+      <p class="product">Littlebird／Meeting Assist</p><p class="lead">Littlebird 新增 Meeting Assist，在會議中從可存取的工作資料找答案；會後可先準備草稿，再由使用者審核。</p>
+      <ul class="key-facts"><li>Meeting Assist 以已連接資料及此前會議作為查找來源。</li><li>Feed 會列出待審工作，公告示例中的郵件或專案草稿在使用者確認前不當成已完成。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="t7" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="t7" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-t7">
+          <summary aria-controls="full-t7"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-t7"><h3>事件背景與影響</h3><p>讓即時資料查找與會後執行分開，使用者仍要核對引用脈絡及草稿內容。</p><h3>事件與發佈依據</h3><p>12/18 14:24 EST 原廠正式公告；創辦人 12/14 也已公開稱推出 2.0，兩日都在本窗。</p><h3>收錄紀錄</h3><p>新版本，同一次釋出不拆成會議助理與 Feed 兩則。</p><h3>尚待確認</h3><p>官方數據與教學示例不保證每次會議皆有正確答案，使用仍受帳戶及權限限制。</p><h3>相關實體與概念</h3><p>Littlebird 2.0／Meeting Assist／Feed／資料存取權限</p><div class="sources"><h4>原始來源</h4><a href="https://www.prnewswire.com/news-releases/littlebird-launches-v2-with-ai-that-automatically-finds-answers-during-live-meetings-302971998.html" target="_blank" rel="noopener noreferrer"><strong>Littlebird 公司新聞稿</strong><span>https://www.prnewswire.com/news-releases/littlebird-launches-v2-with-ai-that-automatically-finds-answers-during-live-meetings-302971998.html</span></a><a href="https://littlebird.ai/privacy" target="_blank" rel="noopener noreferrer"><strong>Littlebird 隱私說明</strong><span>https://littlebird.ai/privacy</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="t8" class="story" data-category="tech" data-rank="T8" aria-labelledby="title-t8">
+      <p class="eyebrow">科技／AI <span>T8</span></p>
+      <!-- Image original: https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg --><figure class="story-media cover"><img src="assets/inkling-interaction.jpg" alt="Inkling Interaction 原廠發布圖" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="科技／AI示意卡：Thinking Machines 開放 Inkling Interaction 即時互動模型的美國免費預覽" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#0f3b46"/><circle cx="1050" cy="120" r="300" fill="#5fd3c6" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#5fd3c6" opacity=".08"/><text x="72" y="118" fill="#5fd3c6" font-size="34" font-weight="700" letter-spacing="4">科技／AI · T8</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">Thinking Machines 開放 In</tspan><tspan x="72" dy="84">kling Interaction 即時互動</tspan><tspan x="72" dy="84">模型的美國免費預覽</tspan></text><text x="72" y="640" fill="#5fd3c6" font-size="30">Thinking Machines Lab／Inklin…</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-17</text></svg></div><figcaption>Inkling Interaction 原廠發布圖 <a href="https://thinkingmachines.ai/news/inkling-interaction/" target="_blank" rel="noopener noreferrer">Thinking Machines Lab</a></figcaption></figure>
+      <h2 id="title-t8" tabindex="-1">Thinking Machines 開放 Inkling Interaction 即時互動模型的美國免費預覽</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-17">2026-12-17（官方公告日期）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://thinkingmachines.ai/news/inkling-interaction/" target="_blank" rel="noopener noreferrer">Thinking Machines Lab</a><a class="source-label" href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/" target="_blank" rel="noopener noreferrer">TechCrunch</a></div>
+      <p class="product">Thinking Machines Lab／Inkling Interaction</p><p class="lead">Thinking Machines Lab 開始讓符合資格的美國使用者在試用介面即時透過語音和影像與模型互動。</p>
+      <ul class="key-facts"><li>美國滿 18 歲使用者可免費試用，需驗證付款方式；官方列每日最多 15 段、每段最長 6 分鐘。</li><li>試用介面作品無法下載；API 僅少數設計合作夥伴已獲得預覽，其餘開發者可登記。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="t8" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="t8" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-t8">
+          <summary aria-controls="full-t8"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-t8"><h3>事件背景與影響</h3><p>這次新增的是使用者可以自行試用，不再只有研究方展示，仍須區分消費者和開發者的權限。</p><h3>事件與發佈依據</h3><p>官方公告的試用段落明列可開始體驗，而非先前研究展示或已全面開放 API。</p><h3>收錄紀錄</h3><p>獨立模型與限量開放；不是 OpenAI GPT-Live-1.2。</p><h3>尚待確認</h3><p>不是全球推出，行動版部分功能不可用；公告的示範不能視為未來正式 API 的保證。</p><h3>相關實體與概念</h3><p>Thinking Machines Lab／Inkling Interaction／Tinker</p><div class="sources"><h4>原始來源</h4><a href="https://thinkingmachines.ai/news/inkling-interaction/" target="_blank" rel="noopener noreferrer"><strong>Thinking Machines Lab</strong><span>https://thinkingmachines.ai/news/inkling-interaction/</span></a><a href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/" target="_blank" rel="noopener noreferrer"><strong>TechCrunch</strong><span>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="t9" class="story" data-category="tech" data-rank="T9" aria-labelledby="title-t9">
+      <p class="eyebrow">科技／AI <span>T9</span></p>
+      <!-- Image original: https://img.technews.tw/wp-content/uploads/2026/12/19211950/Entity-List-JPG.jpg --><figure class="story-media cover"><img src="https://img.technews.tw/wp-content/uploads/2026/12/19211950/Entity-List-JPG.jpg" alt="科技新報採用的 Entity List 主題配圖，非規則文件正文" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="科技／AI示意卡：美國 BIS 新增 47 個出口管制實體，台灣名下有 10 家企業及 2 人" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#0f3b46"/><circle cx="1050" cy="120" r="300" fill="#5fd3c6" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#5fd3c6" opacity=".08"/><text x="72" y="118" fill="#5fd3c6" font-size="34" font-weight="700" letter-spacing="4">科技／AI · T9</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">美國 BIS 新增 47 個出口管制</tspan><tspan x="72" dy="84">實體，台灣名下有 10 家企業及 </tspan><tspan x="72" dy="84">2 人</tspan></text><text x="72" y="640" fill="#5fd3c6" font-size="30">美國商務部 BIS／出口管制</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-18</text></svg></div><figcaption>科技新報採用的 Entity List 主題配圖，非規則文件正文 <a href="https://finance.technews.tw/2026/12/19/dejin-added-to-u-s-export-control-entity-list/" target="_blank" rel="noopener noreferrer">TechNews 科技新報</a></figcaption></figure>
+      <h2 id="title-t9" tabindex="-1">美國 BIS 新增 47 個出口管制實體，台灣名下有 10 家企業及 2 人</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-18">2026-12-18（美國聯邦公報文件生效日）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://public-inspection.federalregister.gov/2026-26009.pdf" target="_blank" rel="noopener noreferrer">美國聯邦公報預閱 PDF</a><a class="source-label" href="https://www.cna.com.tw/news/afe/202612190024.aspx" target="_blank" rel="noopener noreferrer">中央社</a><a class="source-label" href="https://finance.technews.tw/2026/12/19/dejin-added-to-u-s-export-control-entity-list/" target="_blank" rel="noopener noreferrer">TechNews 科技新報</a></div>
+      <p class="product">美國商務部 BIS／出口管制</p><p class="lead">美國商務部工業暨安全局把分布於 12 個目的地的 47 個實體加入出口管制名單。</p>
+      <ul class="key-facts"><li>規則列出台灣等地；中央社依名單統計台灣名下有 10 家企業和 2 名個人。</li><li>德晉科技已就列名發布說明，稱涉及前員工個人行為；這是公司方面的說法。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="t9" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="t9" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-t9">
+          <summary aria-controls="full-t9"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-t9"><h3>事件背景與影響</h3><p>出現在名單上的對象涉及特定出口交易的許可限制；跨境科技供應商需核對交易對象與適用規定。</p><h3>事件與發佈依據</h3><p>聯邦公報預閱版列 12/18 生效、12/22 排定刊登；採原始規則，而非把兩日期混為一談。</p><h3>收錄紀錄</h3><p>新的名單修訂，並非 12/18 日報所載晶片出口國會質詢本身。</p><h3>尚待確認</h3><p>列入名單是美方行政規則，不表示相關個人或公司已被刑事定罪；不推定各企業責任。</p><h3>相關實體與概念</h3><p>美國 BIS／聯邦公報／Entity List／台灣科技供應鏈</p><div class="sources"><h4>原始來源</h4><a href="https://public-inspection.federalregister.gov/2026-26009.pdf" target="_blank" rel="noopener noreferrer"><strong>美國聯邦公報預閱 PDF</strong><span>https://public-inspection.federalregister.gov/2026-26009.pdf</span></a><a href="https://www.cna.com.tw/news/afe/202612190024.aspx" target="_blank" rel="noopener noreferrer"><strong>中央社</strong><span>https://www.cna.com.tw/news/afe/202612190024.aspx</span></a><a href="https://finance.technews.tw/2026/12/19/dejin-added-to-u-s-export-control-entity-list/" target="_blank" rel="noopener noreferrer"><strong>TechNews 科技新報</strong><span>https://finance.technews.tw/2026/12/19/dejin-added-to-u-s-export-control-entity-list/</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="t10" class="story" data-category="tech" data-rank="T10" aria-labelledby="title-t10">
+      <p class="eyebrow">科技／AI <span>T10</span></p>
+      <figure class="story-media cover-card"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="科技／AI示意卡：AI 研究新創 World Mechanics 宣布完成 3,000 萬美元種子前輪融資" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#0f3b46"/><circle cx="1050" cy="120" r="300" fill="#5fd3c6" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#5fd3c6" opacity=".08"/><text x="72" y="118" fill="#5fd3c6" font-size="34" font-weight="700" letter-spacing="4">科技／AI · T10</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">AI 研究新創 World Mechanic</tspan><tspan x="72" dy="84">s 宣布完成 3,000 萬美元種子</tspan><tspan x="72" dy="84">前輪融資</tspan></text><text x="72" y="640" fill="#5fd3c6" font-size="30">World Mechanics／AI 可解釋性</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-09</text></svg><figcaption>示意卡，非新聞照片：原文只有標誌或不相關圖片。</figcaption></figure>
+      <h2 id="title-t10" tabindex="-1">AI 研究新創 World Mechanics 宣布完成 3,000 萬美元種子前輪融資</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-09">2026-12-09（公司公告日期）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://worldmechanics.ai/blog/letter-from-our-ceo/" target="_blank" rel="noopener noreferrer">World Mechanics 執行長公開信</a><a class="source-label" href="https://www.prnewswire.com/news-releases/world-mechanics-launches-with-30m-pre-seed-led-by-a16z-to-reverse-engineer-ais-black-box-in-the-physical-world-302962371.html" target="_blank" rel="noopener noreferrer">公司融資公告</a><a class="source-label" href="https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/" target="_blank" rel="noopener noreferrer">TechCrunch</a></div>
+      <p class="product">World Mechanics／AI 可解釋性</p><p class="lead">World Mechanics 正式亮相，宣布由 Andreessen Horowitz 領投的 3,000 萬美元種子前融資。</p>
+      <ul class="key-facts"><li>公司自述採公益公司形式，創辦團隊包括 Sonia Joseph、Constantin Venhoff 與 Ananya Kachru。</li><li>公司說明研究面向包括模型的行為及可解釋性，並表示已接觸初期的設計合作夥伴。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="t10" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="t10" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-t10">
+          <summary aria-controls="full-t10"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-t10"><h3>事件背景與影響</h3><p>這宗融資聚焦理解會在實體環境使用的模型如何做決定，和以展示機器人原型為主的資金敘事不同。</p><h3>事件與發佈依據</h3><p>創辦人公開信與原廠新聞稿均記錄 12/09 宣布並揭露金額。</p><h3>收錄紀錄</h3><p>新創與融資同一事件；最近 14 日日報未收錄。</p><h3>尚待確認</h3><p>融資額為公司公開數字；合作或研究意圖不能證明已交付工具或驗證成效。</p><h3>相關實體與概念</h3><p>World Mechanics／a16z／模型可解釋性／種子前輪</p><div class="sources"><h4>原始來源</h4><a href="https://worldmechanics.ai/blog/letter-from-our-ceo/" target="_blank" rel="noopener noreferrer"><strong>World Mechanics 執行長公開信</strong><span>https://worldmechanics.ai/blog/letter-from-our-ceo/</span></a><a href="https://www.prnewswire.com/news-releases/world-mechanics-launches-with-30m-pre-seed-led-by-a16z-to-reverse-engineer-ais-black-box-in-the-physical-world-302962371.html" target="_blank" rel="noopener noreferrer"><strong>公司融資公告</strong><span>https://www.prnewswire.com/news-releases/world-mechanics-launches-with-30m-pre-seed-led-by-a16z-to-reverse-engineer-ais-black-box-in-the-physical-world-302962371.html</span></a><a href="https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/" target="_blank" rel="noopener noreferrer"><strong>TechCrunch</strong><span>https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="1" class="story" data-category="world" data-rank="1" aria-labelledby="title-1">
+      <p class="eyebrow">全球焦點 <span>1</span></p>
+      <!-- Image original: https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-19T131121Z_1_LYNXMPEMBI09T_RTROPTP_3_UKRAINE-CRISIS-ROMANIA-BLACKSEA.JPG?h=1925ac1e&amp;itok=HcQ0izwj --><figure class="story-media cover"><img src="https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-19T131121Z_1_LYNXMPEMBI09T_RTROPTP_3_UKRAINE-CRISIS-ROMANIA-BLACKSEA.JPG?h=1925ac1e&amp;itok=HcQ0izwj" alt="路透社黑海同一批事件的搜救配圖，非羅馬尼亞總統發言現場" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="全球焦點示意卡：續報｜羅馬尼亞總統指俄羅斯須為黑海三艘商船遇襲負責" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#3a2a12"/><circle cx="1050" cy="120" r="300" fill="#f0b45c" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#f0b45c" opacity=".08"/><text x="72" y="118" fill="#f0b45c" font-size="34" font-weight="700" letter-spacing="4">全球焦點 · 1</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">續報｜羅馬尼亞總統指俄羅斯須為</tspan><tspan x="72" dy="84">黑海三艘商船遇襲負責</tspan></text><text x="72" y="640" fill="#f0b45c" font-size="30">保加利亞通訊社</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-19</text></svg></div><figcaption>路透社黑海同一批事件的搜救配圖，非羅馬尼亞總統發言現場 <a href="https://www.al-monitor.com/originals/2026/12/romanian-president-blames-russia-drone-strikes-ships-black-sea" target="_blank" rel="noopener noreferrer">Reuters／Al-Monitor</a></figcaption></figure>
+      <h2 id="title-1" tabindex="-1">續報｜羅馬尼亞總統指俄羅斯須為黑海三艘商船遇襲負責</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-19T12:25:00Z">2026-12-19 20:25:00（Asia/Taipei，保加利亞通訊社）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://www.bta.bg/en/news/balkans/1270880-romanian-president-accuses-russia-of-drone-attacks-on-three-commercial-ships-in-" target="_blank" rel="noopener noreferrer">保加利亞通訊社</a><a class="source-label" href="https://apnews.com/article/1f1bd3bebc6cd421f1bbafe7d17d3b2b" target="_blank" rel="noopener noreferrer">美聯社</a><a class="source-label" href="https://www.al-monitor.com/originals/2026/12/romanian-president-blames-russia-drone-strikes-ships-black-sea" target="_blank" rel="noopener noreferrer">路透社（Al-Monitor）</a></div>
+      <p class="lead">羅馬尼亞總統稱俄方應為三艘商船遇襲負責；路透與美聯社均報導這項指控。</p>
+      <ul class="key-facts"><li>各家消息均引述羅馬尼亞當局談論三艘船；不把指控寫成已獨立證實。</li><li>報導指出事件位於羅馬尼亞附近黑海海域，與羅馬尼亞早先的破壞企圖通報有別。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="1" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="1" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-1">
+          <summary aria-controls="full-1"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-1"><h3>事件背景與影響</h3><p>黑海航運安全涉及烏克蘭對外出口和歐洲周邊海域安全，官方歸因也可能影響外交協調。</p><h3>事件與發佈依據</h3><p>12/19 總統尼庫紹爾・丹公開作出歸因；商船遇襲與總統發言是不同時點。</p><h3>收錄紀錄</h3><p>12/18 日報收錄羅馬尼亞指控俄方涉及多起破壞企圖；這次新增三艘商船事件及總統的公開歸因。</p><h3>尚待確認</h3><p>目前無獨立可核的完整調查結論；不據此推定責任方已獲司法認定。</p><h3>相關實體與概念</h3><p>羅馬尼亞／Nicușor Dan／黑海／商船</p><div class="sources"><h4>原始來源</h4><a href="https://www.bta.bg/en/news/balkans/1270880-romanian-president-accuses-russia-of-drone-attacks-on-three-commercial-ships-in-" target="_blank" rel="noopener noreferrer"><strong>保加利亞通訊社</strong><span>https://www.bta.bg/en/news/balkans/1270880-romanian-president-accuses-russia-of-drone-attacks-on-three-commercial-ships-in-</span></a><a href="https://apnews.com/article/1f1bd3bebc6cd421f1bbafe7d17d3b2b" target="_blank" rel="noopener noreferrer"><strong>美聯社</strong><span>https://apnews.com/article/1f1bd3bebc6cd421f1bbafe7d17d3b2b</span></a><a href="https://www.al-monitor.com/originals/2026/12/romanian-president-blames-russia-drone-strikes-ships-black-sea" target="_blank" rel="noopener noreferrer"><strong>路透社（Al-Monitor）</strong><span>https://www.al-monitor.com/originals/2026/12/romanian-president-blames-russia-drone-strikes-ships-black-sea</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="2" class="story" data-category="world" data-rank="2" aria-labelledby="title-2">
+      <p class="eyebrow">全球焦點 <span>2</span></p>
+      <!-- Image original: https://www.nacion.com/resizer/v2/IMPCXKYSQBAC3PVWFMLR7CTY5U.jpg?smart=true&amp;auth=fe7f91a5b2cb60fe5a5e0e9890b758ee9e415ceef9bb0c61c6e4d198635efeca&amp;width=1440 --><figure class="story-media cover"><img src="https://www.nacion.com/resizer/v2/IMPCXKYSQBAC3PVWFMLR7CTY5U.jpg?smart=true&amp;auth=fe7f91a5b2cb60fe5a5e0e9890b758ee9e415ceef9bb0c61c6e4d198635efeca&amp;width=1440" alt="厄瓜多聖巴勃羅 12/18 受災社區，同波降雨，非聖維森特拍攝" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="全球焦點示意卡：厄瓜多沿岸城鎮洪災後持續搜救，當局更新失蹤統計" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#3a2a12"/><circle cx="1050" cy="120" r="300" fill="#f0b45c" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#f0b45c" opacity=".08"/><text x="72" y="118" fill="#f0b45c" font-size="34" font-weight="700" letter-spacing="4">全球焦點 · 2</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">厄瓜多沿岸城鎮洪災後持續搜救，</tspan><tspan x="72" dy="84">當局更新失蹤統計</tspan></text><text x="72" y="640" fill="#f0b45c" font-size="30">美聯社當日搜救</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-20</text></svg></div><figcaption>厄瓜多聖巴勃羅 12/18 受災社區，同波降雨，非聖維森特拍攝 <a href="https://www.nacion.com/el-mundo/lluvias-por-el-nino-dejan-11-muertos-y-12/7BR2YZ3B2JGM3OYJFTSR6XC2NE/story/" target="_blank" rel="noopener noreferrer">Mauricio Torres／Anadolu via AFP，La Nación 刊載</a></figcaption></figure>
+      <h2 id="title-2" tabindex="-1">厄瓜多沿岸城鎮洪災後持續搜救，當局更新失蹤統計</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-19T17:00:37Z">2026-12-20 01:00:37（Asia/Taipei，美聯社）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://apnews.com/article/f1d18667e016db512d30bfd39027476e" target="_blank" rel="noopener noreferrer">美聯社當日搜救</a><a class="source-label" href="https://www.nacion.com/el-mundo/lluvias-por-el-nino-dejan-11-muertos-y-12/7BR2YZ3B2JGM3OYJFTSR6XC2NE/story/" target="_blank" rel="noopener noreferrer">法新社（La Nación）</a><a class="source-label" href="https://www.local10.com/espanol/2026/12/18/al-menos-11-muertos-y-14-desaparecidos-por-riada-causada-por-lluvias-en-poblado-costero-de-ecuador/" target="_blank" rel="noopener noreferrer">美聯社早稿（Local 10）</a></div>
+      <p class="lead">厄瓜多西部城鎮在強降雨與洪水之後繼續找尋失蹤者。不同機構和發稿時點的統計有出入。</p>
+      <ul class="key-facts"><li>西文美聯社早稿引述 11 人死亡及 14 人失蹤；法新社 12/19 引述搜救單位列 11 人死亡及 12 人失蹤。</li><li>美聯社後續報導記載當地仍在搜尋，並另外轉述全國自 8 月以來的累計災損，並非這一地點的死傷數。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="2" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="2" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-2">
+          <summary aria-controls="full-2"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-2"><h3>事件背景與影響</h3><p>多處沿岸社區同時受災，地方單次洪災與全國長期氣候災損不能混為同一組數字。</p><h3>事件與發佈依據</h3><p>12/19 美聯社報導當天實際搜救；12/19 凌晨的早稿及當局後續統計用於核對落差。</p><h3>收錄紀錄</h3><p>未見同一輪聖維森特洪災於既有日報收錄；錄入當天搜救與數字更新。</p><h3>尚待確認</h3><p>報導對地區、截止時點與失蹤人數口徑不完全一致，不以早報取代後續核對。</p><h3>相關實體與概念</h3><p>聖維森特／馬納比省／聖嬰現象／災害搜救</p><div class="sources"><h4>原始來源</h4><a href="https://apnews.com/article/f1d18667e016db512d30bfd39027476e" target="_blank" rel="noopener noreferrer"><strong>美聯社當日搜救</strong><span>https://apnews.com/article/f1d18667e016db512d30bfd39027476e</span></a><a href="https://www.nacion.com/el-mundo/lluvias-por-el-nino-dejan-11-muertos-y-12/7BR2YZ3B2JGM3OYJFTSR6XC2NE/story/" target="_blank" rel="noopener noreferrer"><strong>法新社（La Nación）</strong><span>https://www.nacion.com/el-mundo/lluvias-por-el-nino-dejan-11-muertos-y-12/7BR2YZ3B2JGM3OYJFTSR6XC2NE/story/</span></a><a href="https://www.local10.com/espanol/2026/12/18/al-menos-11-muertos-y-14-desaparecidos-por-riada-causada-por-lluvias-en-poblado-costero-de-ecuador/" target="_blank" rel="noopener noreferrer"><strong>美聯社早稿（Local 10）</strong><span>https://www.local10.com/espanol/2026/12/18/al-menos-11-muertos-y-14-desaparecidos-por-riada-causada-por-lluvias-en-poblado-costero-de-ecuador/</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="3" class="story" data-category="world" data-rank="3" aria-labelledby="title-3">
+      <p class="eyebrow">全球焦點 <span>3</span></p>
+      <!-- Image original: https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/19/2026-12-19T130545Z_1_LYNXMPEMBI0A1_RTROPTP_3_INDIA-BLAST-MINE.JPG --><figure class="story-media cover"><img src="https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/19/2026-12-19T130545Z_1_LYNXMPEMBI0A1_RTROPTP_3_INDIA-BLAST-MINE.JPG" alt="路透社西孟加拉煤礦救援報導的預覽圖" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="全球焦點示意卡：續報｜印度西孟加拉煤礦事故死亡增至 50 人，仍有 8 人失蹤" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#3a2a12"/><circle cx="1050" cy="120" r="300" fill="#f0b45c" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#f0b45c" opacity=".08"/><text x="72" y="118" fill="#f0b45c" font-size="34" font-weight="700" letter-spacing="4">全球焦點 · 3</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">續報｜印度西孟加拉煤礦事故死亡</tspan><tspan x="72" dy="84">增至 50 人，仍有 8 人失蹤</tspan></text><text x="72" y="640" fill="#f0b45c" font-size="30">路透社（MarketScreener）</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-19</text></svg></div><figcaption>路透社西孟加拉煤礦救援報導的預覽圖 <a href="https://d2233.cms.socastsrm.com/2026/12/19/india-coal-mine-death-toll-rises-to-50-eight-still-missing/" target="_blank" rel="noopener noreferrer">Reuters／MWC</a></figcaption></figure>
+      <h2 id="title-3" tabindex="-1">續報｜印度西孟加拉煤礦事故死亡增至 50 人，仍有 8 人失蹤</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-19T13:01:00Z">2026-12-19 21:01:00（Asia/Taipei，路透社）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://in.marketscreener.com/news/india-coal-mine-death-toll-rises-to-50-eight-still-missing-ce7850d2dc81f127" target="_blank" rel="noopener noreferrer">路透社（MarketScreener）</a><a class="source-label" href="https://d2233.cms.socastsrm.com/2026/12/19/india-coal-mine-death-toll-rises-to-50-eight-still-missing/" target="_blank" rel="noopener noreferrer">路透社全文轉載</a></div>
+      <p class="lead">印度東部一處煤礦的搜救團隊在事故多日後再找到八名遇難者，煤礦經營方稱仍有八人下落不明。</p>
+      <ul class="key-facts"><li>死亡人數由前一日路透報導的 42 人升到 50 人。</li><li>統計由國營 Coal India 旗下 Eastern Coalfields 主管對路透提供。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="3" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="3" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-3">
+          <summary aria-controls="full-3"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-3"><h3>事件背景與影響</h3><p>死亡與失蹤分類的更新直接改變救援及家屬所面對的處境。</p><h3>事件與發佈依據</h3><p>路透 12/19 18:31 IST 發稿，東部煤業主管同日更新救援數字。</p><h3>收錄紀錄</h3><p>12/16 日報曾記至少 5 人死亡、53 人受困；本次是官方煤礦經營方提供的新一輪死傷與失蹤數。</p><h3>尚待確認</h3><p>失蹤仍在查找；不把初步推測寫成事故的最終原因。</p><h3>相關實體與概念</h3><p>西孟加拉／Eastern Coalfields／Coal India／煤礦救援</p><div class="sources"><h4>原始來源</h4><a href="https://in.marketscreener.com/news/india-coal-mine-death-toll-rises-to-50-eight-still-missing-ce7850d2dc81f127" target="_blank" rel="noopener noreferrer"><strong>路透社（MarketScreener）</strong><span>https://in.marketscreener.com/news/india-coal-mine-death-toll-rises-to-50-eight-still-missing-ce7850d2dc81f127</span></a><a href="https://d2233.cms.socastsrm.com/2026/12/19/india-coal-mine-death-toll-rises-to-50-eight-still-missing/" target="_blank" rel="noopener noreferrer"><strong>路透社全文轉載</strong><span>https://d2233.cms.socastsrm.com/2026/12/19/india-coal-mine-death-toll-rises-to-50-eight-still-missing/</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="4" class="story" data-category="world" data-rank="4" aria-labelledby="title-4">
+      <p class="eyebrow">全球焦點 <span>4</span></p>
+      <!-- Image original: https://cmg-cmg-tv-10070-sandbox.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fsandbox.cmg%2FCNGG4Y2NWY35PMUNAOQBT4XLB4.jpg?auth=bd71f41e355f828ff101f17b015a806313cc3213ffc757cb75f67f481ed34df2&amp;width=1200&amp;height=630&amp;smart=true --><figure class="story-media cover"><img src="https://cmg-cmg-tv-10070-sandbox.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fsandbox.cmg%2FCNGG4Y2NWY35PMUNAOQBT4XLB4.jpg?auth=bd71f41e355f828ff101f17b015a806313cc3213ffc757cb75f67f481ed34df2&amp;width=1200&amp;height=630&amp;smart=true" alt="美聯社剛果民主共和國報導資料照，非此次抵達現場" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="全球焦點示意卡：續報｜WHO 秘書長抵剛果民主共和國東部，再籲為防疫暫停交戰" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#3a2a12"/><circle cx="1050" cy="120" r="300" fill="#f0b45c" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#f0b45c" opacity=".08"/><text x="72" y="118" fill="#f0b45c" font-size="34" font-weight="700" letter-spacing="4">全球焦點 · 4</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">續報｜WHO 秘書長抵剛果民主共</tspan><tspan x="72" dy="84">和國東部，再籲為防疫暫停交戰</tspan></text><text x="72" y="640" fill="#f0b45c" font-size="30">美聯社</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-19</text></svg></div><figcaption>美聯社剛果民主共和國報導資料照，非此次抵達現場 <a href="https://cmg-cmg-tv-10070-sandbox.cdn.arcpublishing.com/news/world/who-chief-arrives/ZFSGNXT24U5KLG4TH3A4257EIE/" target="_blank" rel="noopener noreferrer">AP／Dieudonne Dirole，WFTV 刊載</a></figcaption></figure>
+      <h2 id="title-4" tabindex="-1">續報｜WHO 秘書長抵剛果民主共和國東部，再籲為防疫暫停交戰</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-19T11:35:47Z">2026-12-19 19:35:47（Asia/Taipei，美聯社）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://apnews.com/article/78031a8d2f121a06f79c811125fe2cee" target="_blank" rel="noopener noreferrer">美聯社</a><a class="source-label" href="https://cmg-cmg-tv-10070-sandbox.cdn.arcpublishing.com/news/world/who-chief-arrives/ZFSGNXT24U5KLG4TH3A4257EIE/" target="_blank" rel="noopener noreferrer">WFTV 美聯社轉載</a></div>
+      <p class="lead">譚德塞抵達剛果民主共和國東部，呼籲各方暫停交戰，以利援助及公共衛生人員工作。</p>
+      <ul class="key-facts"><li>譚德塞稱相對安定地區的應對取得進展，衝突區仍面臨阻礙。</li><li>他此行前一天也在金夏沙與政府高層會晤。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="4" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="4" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-4">
+          <summary aria-controls="full-4"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-4"><h3>事件背景與影響</h3><p>安全情況決定醫護能否接觸有需要的社群，即使非衝突區已有進展，仍不能把區域改善推及全國。</p><h3>事件與發佈依據</h3><p>12/19 抵達布尼亞，AP 報導對現場局勢和安全的表態。</p><h3>收錄紀錄</h3><p>12/10 已收錄 WHO 向安理會提出人道停火；新增秘書長到當地及衡量防疫受阻的第一手觀察。</p><h3>尚待確認</h3><p>呼籲不是停火協議；未證明各方已同意。</p><h3>相關實體與概念</h3><p>WHO／譚德塞／剛果民主共和國／布尼亞</p><div class="sources"><h4>原始來源</h4><a href="https://apnews.com/article/78031a8d2f121a06f79c811125fe2cee" target="_blank" rel="noopener noreferrer"><strong>美聯社</strong><span>https://apnews.com/article/78031a8d2f121a06f79c811125fe2cee</span></a><a href="https://cmg-cmg-tv-10070-sandbox.cdn.arcpublishing.com/news/world/who-chief-arrives/ZFSGNXT24U5KLG4TH3A4257EIE/" target="_blank" rel="noopener noreferrer"><strong>WFTV 美聯社轉載</strong><span>https://cmg-cmg-tv-10070-sandbox.cdn.arcpublishing.com/news/world/who-chief-arrives/ZFSGNXT24U5KLG4TH3A4257EIE/</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="5" class="story" data-category="world" data-rank="5" aria-labelledby="title-5">
+      <p class="eyebrow">全球焦點 <span>5</span></p>
+      <!-- Image original: https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26a38a8488-1797694346.jpg?resize=1920%2C1440 --><figure class="story-media cover"><img src="https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26a38a8488-1797694346.jpg?resize=1920%2C1440" alt="半島電視台報導法國反生活成本示威的預覽圖" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="全球焦點示意卡：法國生活成本示威在多地實際登場，內政部稱全國約 7.3 萬人參與" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#3a2a12"/><circle cx="1050" cy="120" r="300" fill="#f0b45c" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#f0b45c" opacity=".08"/><text x="72" y="118" fill="#f0b45c" font-size="34" font-weight="700" letter-spacing="4">全球焦點 · 5</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">法國生活成本示威在多地實際登場</tspan><tspan x="72" dy="84">，內政部稱全國約 7.3 萬人參與</tspan></text><text x="72" y="640" fill="#f0b45c" font-size="30">美聯社</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-19</text></svg></div><figcaption>半島電視台報導法國反生活成本示威的預覽圖 <a href="https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests" target="_blank" rel="noopener noreferrer">AFP／Al Jazeera</a></figcaption></figure>
+      <h2 id="title-5" tabindex="-1">法國生活成本示威在多地實際登場，內政部稱全國約 7.3 萬人參與</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-19T12:38:29Z">2026-12-19 20:38:29（Asia/Taipei，美聯社）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://apnews.com/article/c08e016b4dfd0b7dc234bdb1b4d6c3e7" target="_blank" rel="noopener noreferrer">美聯社</a><a class="source-label" href="https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests" target="_blank" rel="noopener noreferrer">半島電視台</a></div>
+      <p class="lead">法國多地民眾抗議生活成本與其他社會問題，警方在主要城市實施限制；內政部報告逮捕數為 370 人。</p>
+      <ul class="key-facts"><li>美聯社報導約 7 萬名警力部署；這與內政部統計的 7.3 萬名示威者是不同數字。</li><li>內政部稱巴黎約 5,500 人參與；全國參加與拘捕統計均歸屬當局。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="5" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="5" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-5">
+          <summary aria-controls="full-5"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-5"><h3>事件背景與影響</h3><p>年底政府面臨物價與教育投入等訴求，同時須在公共安全與集會權之間作取捨。</p><h3>事件與發佈依據</h3><p>採 12/19 實際示威、警方部署和當局統計，不採前幾天的預告作事件。</p><h3>收錄紀錄</h3><p>近 14 日日報未收錄這次週六的多地示威。</p><h3>尚待確認</h3><p>主辦團體與警方的計法可能不同；不能用官方初報認定所有人都涉違法。</p><h3>相關實體與概念</h3><p>法國內政部／生活成本／勞工及學生團體／集會</p><div class="sources"><h4>原始來源</h4><a href="https://apnews.com/article/c08e016b4dfd0b7dc234bdb1b4d6c3e7" target="_blank" rel="noopener noreferrer"><strong>美聯社</strong><span>https://apnews.com/article/c08e016b4dfd0b7dc234bdb1b4d6c3e7</span></a><a href="https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests" target="_blank" rel="noopener noreferrer"><strong>半島電視台</strong><span>https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="6" class="story" data-category="world" data-rank="6" aria-labelledby="title-6">
+      <p class="eyebrow">全球焦點 <span>6</span></p>
+      <!-- Image original: https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/Y4BNAHS5BNGUXLOSCCGH3BZ3KY.jpg?smart=true&amp;auth=ec27c222e1d192b57df60b44f634d327e50b3ce82c117ed8b11ce76bf0332e41&amp;width=1200&amp;height=630 --><figure class="story-media cover"><img src="https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/Y4BNAHS5BNGUXLOSCCGH3BZ3KY.jpg?smart=true&amp;auth=ec27c222e1d192b57df60b44f634d327e50b3ce82c117ed8b11ce76bf0332e41&amp;width=1200&amp;height=630" alt="R7 巴西最高法院減刑報導的預覽圖，非裁定原文" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="全球焦點示意卡：巴西最高法院法官依新量刑法再裁減 40 人刑期" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#3a2a12"/><circle cx="1050" cy="120" r="300" fill="#f0b45c" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#f0b45c" opacity=".08"/><text x="72" y="118" fill="#f0b45c" font-size="34" font-weight="700" letter-spacing="4">全球焦點 · 6</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">巴西最高法院法官依新量刑法再裁</tspan><tspan x="72" dy="84">減 40 人刑期</tspan></text><text x="72" y="640" fill="#f0b45c" font-size="30">R7 當日更新</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-19</text></svg></div><figcaption>R7 巴西最高法院減刑報導的預覽圖，非裁定原文 <a href="https://noticias.r7.com/brasilia/moraes-reduz-penas-de-mais-40-condenados-pelo-8-de-janeiro-e-total-chega-a-107-casos-19122026/" target="_blank" rel="noopener noreferrer">R7 Notícias</a></figcaption></figure>
+      <h2 id="title-6" tabindex="-1">巴西最高法院法官依新量刑法再裁減 40 人刑期</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-19T15:50:00Z">2026-12-19 23:50:00（Asia/Taipei，R7）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://noticias.r7.com/brasilia/moraes-reduz-penas-de-mais-40-condenados-pelo-8-de-janeiro-e-total-chega-a-107-casos-19122026/" target="_blank" rel="noopener noreferrer">R7 當日更新</a><a class="source-label" href="https://apnews.com/article/131deae7b1b359e8e15d430c20bea771" target="_blank" rel="noopener noreferrer">美聯社</a><a class="source-label" href="https://noticias.stf.jus.br/postsnoticias/stf-valida-lei-da-dosimetria-e-entende-que-norma-nao-concede-anistia-para-crimes-contra-a-democracia/" target="_blank" rel="noopener noreferrer">巴西最高法院法律說明</a></div>
+      <p class="lead">最高法院法官莫賴斯對涉及 2023 年巴西利亞事件的 40 名已定罪者重新量刑。</p>
+      <ul class="key-facts"><li>R7 報導此批裁定後已重算 107 件，與當日新增的 40 件是不同口徑。</li><li>最高法院對法律的說明區分刑期重算與赦免；兩者法律效果不同。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="6" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="6" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-6">
+          <summary aria-controls="full-6"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-6"><h3>事件背景與影響</h3><p>新法被法院認可後，對個別已定罪案件的影響進入可辨認的裁定階段。</p><h3>事件與發佈依據</h3><p>12/19 巴西利亞時間 12:50 的報導記錄同日新增 40 份減刑裁定；合憲裁定是早前背景。</p><h3>收錄紀錄</h3><p>過去 14 日日報未收同一批量刑裁定。</p><h3>尚待確認</h3><p>該批裁定不等於博索納羅本人的刑期已在當天改變。</p><h3>相關實體與概念</h3><p>巴西最高法院／Alexandre de Moraes／Lei 15.402/2026</p><div class="sources"><h4>原始來源</h4><a href="https://noticias.r7.com/brasilia/moraes-reduz-penas-de-mais-40-condenados-pelo-8-de-janeiro-e-total-chega-a-107-casos-19122026/" target="_blank" rel="noopener noreferrer"><strong>R7 當日更新</strong><span>https://noticias.r7.com/brasilia/moraes-reduz-penas-de-mais-40-condenados-pelo-8-de-janeiro-e-total-chega-a-107-casos-19122026/</span></a><a href="https://apnews.com/article/131deae7b1b359e8e15d430c20bea771" target="_blank" rel="noopener noreferrer"><strong>美聯社</strong><span>https://apnews.com/article/131deae7b1b359e8e15d430c20bea771</span></a><a href="https://noticias.stf.jus.br/postsnoticias/stf-valida-lei-da-dosimetria-e-entende-que-norma-nao-concede-anistia-para-crimes-contra-a-democracia/" target="_blank" rel="noopener noreferrer"><strong>巴西最高法院法律說明</strong><span>https://noticias.stf.jus.br/postsnoticias/stf-valida-lei-da-dosimetria-e-entende-que-norma-nao-concede-anistia-para-crimes-contra-a-democracia/</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="7" class="story" data-category="world" data-rank="7" aria-labelledby="title-7">
+      <p class="eyebrow">全球焦點 <span>7</span></p>
+      <!-- Image original: https://www.wpxi.com/resizer/ZGCn3vlVm94I5vsZ5DFAamrd9_E=/arc-anglerfish-arc2-prod-cmg/public/WVMN6O5PNFFVTDQNJHCR4PFGDQ.jpeg --><figure class="story-media cover"><img src="https://www.wpxi.com/resizer/ZGCn3vlVm94I5vsZ5DFAamrd9_E=/arc-anglerfish-arc2-prod-cmg/public/WVMN6O5PNFFVTDQNJHCR4PFGDQ.jpeg" alt="WPXI 刊載美聯社蘭佩杜薩搜救報導的預覽圖" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="全球焦點示意卡：續報｜蘭佩杜薩移民船難又發現四名罹難者，死亡升至 19 人" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#3a2a12"/><circle cx="1050" cy="120" r="300" fill="#f0b45c" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#f0b45c" opacity=".08"/><text x="72" y="118" fill="#f0b45c" font-size="34" font-weight="700" letter-spacing="4">全球焦點 · 7</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">續報｜蘭佩杜薩移民船難又發現四</tspan><tspan x="72" dy="84">名罹難者，死亡升至 19 人</tspan></text><text x="72" y="640" fill="#f0b45c" font-size="30">美聯社</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-19</text></svg></div><figcaption>WPXI 刊載美聯社蘭佩杜薩搜救報導的預覽圖 <a href="https://www.wpxi.com/news/world/death-toll-migrant/GU7ETVHJZEY7BCGUH2Y4YJ2SQY/" target="_blank" rel="noopener noreferrer">AP／WPXI</a></figcaption></figure>
+      <h2 id="title-7" tabindex="-1">續報｜蘭佩杜薩移民船難又發現四名罹難者，死亡升至 19 人</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-19T13:25:50Z">2026-12-19 21:25:50（Asia/Taipei，美聯社）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://apnews.com/article/5b3e5547f3d5e8538276685fca181c6f" target="_blank" rel="noopener noreferrer">美聯社</a><a class="source-label" href="https://www.wpxi.com/news/world/death-toll-migrant/GU7ETVHJZEY7BCGUH2Y4YJ2SQY/" target="_blank" rel="noopener noreferrer">WPXI 美聯社轉載</a><a class="source-label" href="https://www.ansa.it/sito/notizie/flash/2026/12/19/naufragio-lampedusa-pompieri-recuperano-2-cadaveri-un-uomo-e-un-bambino_90a352ee-45e7-4b01-b2e0-d1c61035cb21.html" target="_blank" rel="noopener noreferrer">ANSA 較早更新</a></div>
+      <p class="lead">義大利當局更新蘭佩杜薩外海的移民船難死亡數，搜救持續。</p>
+      <ul class="key-facts"><li>美聯社引述海岸防衛隊稱死亡共 19 人，含 9 名兒童。</li><li>ANSA 和路透早一輪僅報又發現兩人，是不同搜救時點。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="7" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="7" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-7">
+          <summary aria-controls="full-7"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-7"><h3>事件背景與影響</h3><p>失事點與前一天相同；新發現改變死亡統計，不是另一艘船失事。</p><h3>事件與發佈依據</h3><p>義大利海岸防衛隊於 12/19 更新；AP 13:25:50 UTC 所核數字高於同日早稿。</p><h3>收錄紀錄</h3><p>12/19 日報收錄了初期 15 人死亡、含 7 名兒童；本次新增四名罹難者，兒童增至 9 名。</p><h3>尚待確認</h3><p>各家失蹤數仍可能變動，採註明時點的海岸防衛隊死亡統計。</p><h3>相關實體與概念</h3><p>蘭佩杜薩／義大利海岸防衛隊／地中海搜救</p><div class="sources"><h4>原始來源</h4><a href="https://apnews.com/article/5b3e5547f3d5e8538276685fca181c6f" target="_blank" rel="noopener noreferrer"><strong>美聯社</strong><span>https://apnews.com/article/5b3e5547f3d5e8538276685fca181c6f</span></a><a href="https://www.wpxi.com/news/world/death-toll-migrant/GU7ETVHJZEY7BCGUH2Y4YJ2SQY/" target="_blank" rel="noopener noreferrer"><strong>WPXI 美聯社轉載</strong><span>https://www.wpxi.com/news/world/death-toll-migrant/GU7ETVHJZEY7BCGUH2Y4YJ2SQY/</span></a><a href="https://www.ansa.it/sito/notizie/flash/2026/12/19/naufragio-lampedusa-pompieri-recuperano-2-cadaveri-un-uomo-e-un-bambino_90a352ee-45e7-4b01-b2e0-d1c61035cb21.html" target="_blank" rel="noopener noreferrer"><strong>ANSA 較早更新</strong><span>https://www.ansa.it/sito/notizie/flash/2026/12/19/naufragio-lampedusa-pompieri-recuperano-2-cadaveri-un-uomo-e-un-bambino_90a352ee-45e7-4b01-b2e0-d1c61035cb21.html</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="8" class="story" data-category="world" data-rank="8" aria-labelledby="title-8">
+      <p class="eyebrow">全球焦點 <span>8</span></p>
+      <figure class="story-media cover-card"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="全球焦點示意卡：續報｜塞爾維亞決定請國際專家協助調查巴里奇工廠爆炸" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#3a2a12"/><circle cx="1050" cy="120" r="300" fill="#f0b45c" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#f0b45c" opacity=".08"/><text x="72" y="118" fill="#f0b45c" font-size="34" font-weight="700" letter-spacing="4">全球焦點 · 8</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">續報｜塞爾維亞決定請國際專家協</tspan><tspan x="72" dy="84">助調查巴里奇工廠爆炸</tspan></text><text x="72" y="640" fill="#f0b45c" font-size="30">美聯社</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-20</text></svg><figcaption>示意卡，非新聞照片：原文或圖片存取受阻。</figcaption></figure>
+      <h2 id="title-8" tabindex="-1">續報｜塞爾維亞決定請國際專家協助調查巴里奇工廠爆炸</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-19T18:44:00Z">2026-12-20 02:44:00（Asia/Taipei，美聯社）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://apnews.com/article/e3385e10545de7a929c7022408fab150" target="_blank" rel="noopener noreferrer">美聯社</a><a class="source-label" href="https://www.srbija.gov.rs/vest/en/291999/government-adopts-decision-to-request-international-assistance-for-baric.php" target="_blank" rel="noopener noreferrer">塞爾維亞政府較早救災援助說明</a></div>
+      <p class="lead">塞爾維亞宣布尋求國際專業協助，調查一週前發生的巴里奇工廠爆炸。</p>
+      <ul class="key-facts"><li>代總統稱決策由高層國安會議作出，源於檢方要求。</li><li>美聯社稱此前爆炸造成 16 人死亡、逾 1,700 人受傷；今天的新發展是調查程序。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="8" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="8" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-8">
+          <summary aria-controls="full-8"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-8"><h3>事件背景與影響</h3><p>引入外部專家改變事故調查安排，但不等於認定爆炸責任或原因。</p><h3>事件與發佈依據</h3><p>代總統丘皮奇 12/19 在國安會議後對外說明決定。</p><h3>收錄紀錄</h3><p>12/18 日報已記檢方進場及歐盟援助；此次是應檢方要求尋求國際調查專家，不同於早前救災援助。</p><h3>尚待確認</h3><p>尚未公布受邀專家名單、參與範圍或調查結論。</p><h3>相關實體與概念</h3><p>塞爾維亞／巴里奇／Aleksandar Čupić／事故調查</p><div class="sources"><h4>原始來源</h4><a href="https://apnews.com/article/e3385e10545de7a929c7022408fab150" target="_blank" rel="noopener noreferrer"><strong>美聯社</strong><span>https://apnews.com/article/e3385e10545de7a929c7022408fab150</span></a><a href="https://www.srbija.gov.rs/vest/en/291999/government-adopts-decision-to-request-international-assistance-for-baric.php" target="_blank" rel="noopener noreferrer"><strong>塞爾維亞政府較早救災援助說明</strong><span>https://www.srbija.gov.rs/vest/en/291999/government-adopts-decision-to-request-international-assistance-for-baric.php</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="9" class="story" data-category="world" data-rank="9" aria-labelledby="title-9">
+      <p class="eyebrow">全球焦點 <span>9</span></p>
+      <figure class="story-media cover-card"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="全球焦點示意卡：以色列特拉維夫數千人抗議，為艾森科特就任後最大一場" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#3a2a12"/><circle cx="1050" cy="120" r="300" fill="#f0b45c" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#f0b45c" opacity=".08"/><text x="72" y="118" fill="#f0b45c" font-size="34" font-weight="700" letter-spacing="4">全球焦點 · 9</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">以色列特拉維夫數千人抗議，為艾</tspan><tspan x="72" dy="84">森科特就任後最大一場</tspan></text><text x="72" y="640" fill="#f0b45c" font-size="30">美聯社</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-20</text></svg><figcaption>示意卡，非新聞照片：原文或圖片存取受阻。</figcaption></figure>
+      <h2 id="title-9" tabindex="-1">以色列特拉維夫數千人抗議，為艾森科特就任後最大一場</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-19T19:12:24Z">2026-12-20 03:12:24（Asia/Taipei，美聯社）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://apnews.com/article/e297850b3e5ef2697bd247180a929dd9" target="_blank" rel="noopener noreferrer">美聯社</a><a class="source-label" href="https://www.timesofisrael.com/cops-said-worried-young-radical-settlers-could-attack-arabs-at-anti-government-protests/" target="_blank" rel="noopener noreferrer">以色列時報：會前背景</a></div>
+      <p class="lead">數千人週六在特拉維夫抗議以色列新政府，前總理納坦雅胡透過直播對與會者發言。</p>
+      <ul class="key-facts"><li>美聯社稱為艾森科特本月就任後最大一場反政府集會。</li><li>前總理原先表明會親自出席，美聯社稱最後以視訊發言。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="9" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="9" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-9">
+          <summary aria-controls="full-9"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-9"><h3>事件背景與影響</h3><p>新政府就職後，反對陣營在街頭動員；集會規模不等同全國民意或政府是否能維持多數。</p><h3>事件與發佈依據</h3><p>12/19 晚間集會實際發生，美聯社發稿與先前僅預告集會者區分。</p><h3>收錄紀錄</h3><p>查過去 14 日日報未見同日這場集會，早前刊載的組閣程序屬不同事件。</p><h3>尚待確認</h3><p>現場人數為媒體概估；不把個別暴力或仇恨事件歸因給所有參與者。</p><h3>相關實體與概念</h3><p>特拉維夫／Gadi Eisenkot／Benjamin Netanyahu／以色列國會</p><div class="sources"><h4>原始來源</h4><a href="https://apnews.com/article/e297850b3e5ef2697bd247180a929dd9" target="_blank" rel="noopener noreferrer"><strong>美聯社</strong><span>https://apnews.com/article/e297850b3e5ef2697bd247180a929dd9</span></a><a href="https://www.timesofisrael.com/cops-said-worried-young-radical-settlers-could-attack-arabs-at-anti-government-protests/" target="_blank" rel="noopener noreferrer"><strong>以色列時報：會前背景</strong><span>https://www.timesofisrael.com/cops-said-worried-young-radical-settlers-could-attack-arabs-at-anti-government-protests/</span></a></div></div>
+        </details>
+      </div>
+    </article><article id="10" class="story" data-category="world" data-rank="10" aria-labelledby="title-10">
+      <p class="eyebrow">全球焦點 <span>10</span></p>
+      <!-- Image original: https://abclive.in/wp-content/uploads/2026/12/sonia-gandhi-voter-case-dsla-team-abc-live.webp --><figure class="story-media cover"><img src="https://abclive.in/wp-content/uploads/2026/12/sonia-gandhi-voter-case-dsla-team-abc-live.webp" alt="ABC Live 就索妮亞・甘地選民名冊案製作的預覽圖" width="1200" height="720" loading="lazy" decoding="async"><div class="cover-fallback"><svg class="cover-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="全球焦點示意卡：印度德里法院命警方就索妮亞・甘地的早期選民名冊爭議立案" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"><rect width="1200" height="720" fill="#3a2a12"/><circle cx="1050" cy="120" r="300" fill="#f0b45c" opacity=".10"/><circle cx="1120" cy="610" r="190" fill="#f0b45c" opacity=".08"/><text x="72" y="118" fill="#f0b45c" font-size="34" font-weight="700" letter-spacing="4">全球焦點 · 10</text><text x="72" y="300" fill="#ffffff" font-size="68" font-weight="700"><tspan x="72" dy="0">印度德里法院命警方就索妮亞・甘</tspan><tspan x="72" dy="84">地的早期選民名冊爭議立案</tspan></text><text x="72" y="640" fill="#f0b45c" font-size="30">德里法院命令 PDF</text><text x="1128" y="640" fill="#ffffff" opacity=".6" font-size="26" text-anchor="end">示意卡，非新聞照片 · 2026-12-19</text></svg></div><figcaption>ABC Live 就索妮亞・甘地選民名冊案製作的預覽圖 <a href="https://abclive.in/2026/12/19/sonia-gandhi-voter-case" target="_blank" rel="noopener noreferrer">ABC Live</a></figcaption></figure>
+      <h2 id="title-10" tabindex="-1">印度德里法院命警方就索妮亞・甘地的早期選民名冊爭議立案</h2>
+      <div class="metadata"><span>發佈時間</span><time datetime="2026-12-19T10:00:00Z">2026-12-19 18:00:00（Asia/Taipei，ThePrint／路透）</time></div>
+      <div class="byline"><span>出處</span><a class="source-label" href="https://images.assettype.com/barandbench/2026-12-19/k154u685/Vikas_Tripathi_v_Sonia_Gandhi.pdf" target="_blank" rel="noopener noreferrer">德里法院命令 PDF</a><a class="source-label" href="https://theprint.in/world/india-court-tells-police-to-register-case-over-sonia-gandhi-voter-registration-allegations/3131203/" target="_blank" rel="noopener noreferrer">路透社（ThePrint）</a><a class="source-label" href="https://www.indiatoday.in/amp/india/video/delhi-court-orders-fir-against-sonia-gandhi-over-1980-electoral-roll-allegations-ytvd-3064948-2026-12-19" target="_blank" rel="noopener noreferrer">India Today</a></div>
+      <p class="lead">德里法院要求警方立案調查，釐清索妮亞・甘地在取得印度公民身分前是否及如何被列入選民名冊。</p>
+      <ul class="key-facts"><li>申訴人指出其名字出現在 1980 年名冊，所指取得公民身分年份為 1983。</li><li>法院要求釐清登錄及相關文件，是否行使投票權仍待查。</li></ul>
+      <div class="article-actions">
+        <button class="ask-action" type="button" data-ask="10" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</svg><span>詢問後續問題</span></button>
+        <button class="share-action" type="button" data-share="10" aria-label="分享這則新聞"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg><span>分享</span></button>
+        <details class="full-report" id="report-10">
+          <summary aria-controls="full-10"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-file-text"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" />
+</svg><span class="when-closed">完整報告</span><span class="when-open">收合報告</span><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary>
+          <div class="report-body" id="full-10"><h3>事件背景與影響</h3><p>爭議涉及選民登記資格及警方程序，法院下令調查不等於已判決指控成立。</p><h3>事件與發佈依據</h3><p>德里法院命令落款 12/19；ThePrint 的路透稿標示 15:30 IST。</p><h3>收錄紀錄</h3><p>過去 14 日報未見相同的正式立案命令；不是把原指控重刊。</p><h3>尚待確認</h3><p>甘地一方質疑指控的文件與推論，未有實體有罪裁判。</p><h3>相關實體與概念</h3><p>德里法院／Sonia Gandhi／印度國大黨／選民名冊</p><div class="sources"><h4>原始來源</h4><a href="https://images.assettype.com/barandbench/2026-12-19/k154u685/Vikas_Tripathi_v_Sonia_Gandhi.pdf" target="_blank" rel="noopener noreferrer"><strong>德里法院命令 PDF</strong><span>https://images.assettype.com/barandbench/2026-12-19/k154u685/Vikas_Tripathi_v_Sonia_Gandhi.pdf</span></a><a href="https://theprint.in/world/india-court-tells-police-to-register-case-over-sonia-gandhi-voter-registration-allegations/3131203/" target="_blank" rel="noopener noreferrer"><strong>路透社（ThePrint）</strong><span>https://theprint.in/world/india-court-tells-police-to-register-case-over-sonia-gandhi-voter-registration-allegations/3131203/</span></a><a href="https://www.indiatoday.in/amp/india/video/delhi-court-orders-fir-against-sonia-gandhi-over-1980-electoral-roll-allegations-ytvd-3064948-2026-12-19" target="_blank" rel="noopener noreferrer"><strong>India Today</strong><span>https://www.indiatoday.in/amp/india/video/delhi-court-orders-fir-against-sonia-gandhi-over-1980-electoral-roll-allegations-ytvd-3064948-2026-12-19</span></a></div></div>
+        </details>
+      </div>
+    </article>
+    <section id="notes" class="research-notes" aria-labelledby="notes-title">
+      <p class="eyebrow">研究備註</p><h2 id="notes-title">時間、來源與後續追蹤</h2>
+      <p class="metadata">研究截點 2026-12-20 08:00:54（Asia/Taipei）</p><details class="note"><summary>研究時間與範圍<svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-down"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></summary><div class="note-body"><p>研究截點：2026-12-20 08:00:54（Asia/Taipei）。全球新聞：2026-12-19 08:00:54 至 2026-12-20 08:00:54（Asia/Taipei）。科技產品：2026-12-06 08:00:54 至 2026-12-20 08:00:54（Asia/Taipei）。</p><div class="sources"><h4>原始來源</h4><a href="https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/daily-news-2026-12-20.md" target="_blank" rel="noopener noreferrer"><strong>每日報告</strong><span>https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/daily-news-2026-12-20.md</span></a><a href="https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/source-notes-2026-12-20.md" target="_blank" rel="noopener noreferrer"><strong>來源與時間筆記</strong><span>https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/source-notes-2026-12-20.md</span></a></div></div></details>
+    </section>
+  </main>
+  <nav class="reader-nav" aria-label="逐篇導覽">
+    <button class="icon-button" id="prev" title="上一篇" aria-label="上一篇"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-left"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m15 18-6-6 6-6" />
+</svg></button>
+    <span id="position" aria-live="polite"></span>
+    <button class="icon-button" id="next" title="下一篇" aria-label="下一篇"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-chevron-right"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m9 18 6-6-6-6" />
+</svg></button>
+  </nav>
+  <dialog id="index-dialog" aria-labelledby="index-title">
+    <div class="dialog-head"><h2 id="index-title">今日目錄</h2><button class="icon-button" data-close title="關閉目錄" aria-label="關閉目錄"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-x"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg></button></div>
+    <nav class="toc" aria-label="所有新聞"><a href="#t1" data-story-link="t1"><span>T1</span>DJI Osmo Mobile 9 手機雲台在中港推出，香港官方價 839 港元起</a><a href="#t2" data-story-link="t2"><span>T2</span>OPPO A7 Pro 5G 在香港開賣，當地版本主打 8,000 mAh 大電池</a><a href="#t3" data-story-link="t3"><span>T3</span>Readwise Books 結束邀請制，電子書商店與閱讀 App 正式向公眾開放</a><a href="#t4" data-story-link="t4"><span>T4</span>LG 公布 116 吋 MRGB99 電視，在紅綠藍之外加入青色光源</a><a href="#t5" data-story-link="t5"><span>T5</span>RomoDynamics 推出八款機器人行星減速致動器，分商用與教育系列</a><a href="#t6" data-story-link="t6"><span>T6</span>Xbox Cloud Gaming 開放在部分三星電視上直接玩《俠盜獵車手 VI》</a><a href="#t7" data-story-link="t7"><span>T7</span>Littlebird 2.0 加入會中即時找答案與會後待審工作清單</a><a href="#t8" data-story-link="t8"><span>T8</span>Thinking Machines 開放 Inkling Interaction 即時互動模型的美國免費預覽</a><a href="#t9" data-story-link="t9"><span>T9</span>美國 BIS 新增 47 個出口管制實體，台灣名下有 10 家企業及 2 人</a><a href="#t10" data-story-link="t10"><span>T10</span>AI 研究新創 World Mechanics 宣布完成 3,000 萬美元種子前輪融資</a><a href="#1" data-story-link="1"><span>1</span>續報｜羅馬尼亞總統指俄羅斯須為黑海三艘商船遇襲負責</a><a href="#2" data-story-link="2"><span>2</span>厄瓜多沿岸城鎮洪災後持續搜救，當局更新失蹤統計</a><a href="#3" data-story-link="3"><span>3</span>續報｜印度西孟加拉煤礦事故死亡增至 50 人，仍有 8 人失蹤</a><a href="#4" data-story-link="4"><span>4</span>續報｜WHO 秘書長抵剛果民主共和國東部，再籲為防疫暫停交戰</a><a href="#5" data-story-link="5"><span>5</span>法國生活成本示威在多地實際登場，內政部稱全國約 7.3 萬人參與</a><a href="#6" data-story-link="6"><span>6</span>巴西最高法院法官依新量刑法再裁減 40 人刑期</a><a href="#7" data-story-link="7"><span>7</span>續報｜蘭佩杜薩移民船難又發現四名罹難者，死亡升至 19 人</a><a href="#8" data-story-link="8"><span>8</span>續報｜塞爾維亞決定請國際專家協助調查巴里奇工廠爆炸</a><a href="#9" data-story-link="9"><span>9</span>以色列特拉維夫數千人抗議，為艾森科特就任後最大一場</a><a href="#10" data-story-link="10"><span>10</span>印度德里法院命警方就索妮亞・甘地的早期選民名冊爭議立案</a><a href="#notes">研究備註</a></nav>
+  </dialog>
+  <dialog id="ask-dialog" aria-labelledby="ask-title" aria-describedby="ask-story-title">
+    <div class="dialog-head"><h2 id="ask-title">詢問 ChatGPT</h2><button class="icon-button" data-close title="關閉" aria-label="關閉"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-x"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg></button></div>
+    <p id="ask-story-title" class="ask-story-title"></p>
+    <label for="question">你的問題 <span>選填</span></label>
+    <textarea id="question" rows="3" maxlength="2000" placeholder="例如：這項消息對我有什麼影響？"></textarea>
+    <details class="context-details"><summary>隨附文章內容</summary><label class="sr-only" for="context-text">帶入 ChatGPT 的完整文字</label><textarea id="context-text" rows="8" readonly spellcheck="false"></textarea></details>
+    <p id="handoff-note" class="handoff-note">Safari 將依裝置設定開啟 ChatGPT App 或網頁。</p>
+    <div class="handoff-actions"><a id="chatgpt-link" class="primary-action" href="https://chatgpt.com/#native" rel="noreferrer">在 ChatGPT 詢問 <svg aria-hidden="true" focusable="false"
+  class="lucide lucide-arrow-up-right"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg></a><button id="copy-context" class="icon-button" title="複製完整內容" aria-label="複製完整內容"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-copy"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg></button></div>
+    <p id="copy-status" class="status" role="status" aria-live="polite"></p>
+  </dialog>
+  <noscript><p class="noscript">完整報告可直接展開；ChatGPT 提問與逐篇導覽需要 JavaScript。</p></noscript>
+  <script type="application/json" id="report-data">{"date": "2026-12-20", "stories": [{"id": "t1", "rank": "T1", "title": "DJI Osmo Mobile 9 手機雲台在中港推出，香港官方價 839 港元起", "facts": ["原廠列出三軸穩定、水平連續 360 度轉動、內建腳架與延伸桿。", "多人構圖最多八人；DJI FAQ 將 ActiveTrack 9.0 限於 Mimo 和部分 iPhone，不能與其他追蹤模式的支援混為一談。"], "category": "tech", "published": "2026-12-17（中國首發日期，DroneXL）", "product": "DJI／Osmo Mobile 9", "time_basis": "DroneXL 記錄 12/17 中國首發，DJI 香港商店列出同款可購與價格。", "history": "新一代雲台；與 8P 的產品比較不是同一事件。", "summary": "DJI 新手機雲台導入第九代主體追蹤，香港店同步列出標準組與進階組。", "why": "拍攝多人活動或舞台時，取景可跟著人物，毋須由拍攝者持續調整方向。", "entities": "DJI／Osmo Mobile 9／DJI Mimo／ActiveTrack 9.0", "uncertainty": "港幣價格僅香港商店；未以此推定台灣上市時間。", "sources": [{"label": "DJI 香港官方商店", "url": "https://store.dji.com/hk-en/product/osmo-mobile-9?set_region=HK"}, {"label": "DroneXL 首發報導", "url": "https://dronexl.co/2026/12/17/dji-osmo-mobile-9-china-launch/"}, {"label": "Yahoo 奇摩科技", "url": "https://tw.news.yahoo.com/dji-osmo-mobile-9-%E7%99%BB%E6%B8%AF-120253686.html"}], "datetime": "2026-12-17", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/slides-2026-12-20.html?story=t1#t1"}, {"id": "t2", "rank": "T2", "title": "OPPO A7 Pro 5G 在香港開賣，當地版本主打 8,000 mAh 大電池", "facts": ["Qooah 報導香港販售 8GB RAM／256GB 儲存版本。", "OPPO 香港列出 8,000 mAh 電池、5,000 萬畫素前鏡頭與多項防塵防水等級，測試以原廠條件為準。"], "category": "tech", "published": "2026-12-18（香港上市日，Qooah）", "product": "OPPO／A7 Pro 5G", "time_basis": "本地媒體定位 12/18 上架，香港原廠產品頁核對規格。", "history": "收錄香港新上架；不把 9/28 海灣市場發表當成本週新品。", "summary": "OPPO 把配備大容量電池與超廣角前鏡頭的 A 系列手機帶到香港，當地版本建議售價 2,999 港元。", "why": "區域上架改變本地購買選項，但不同市場的容量、保固及價格不一定相同。", "entities": "OPPO A7 Pro 5G／香港／中階手機／IP69K", "uncertainty": "港價與供貨通路據本地媒體；實驗室防護等級並非一般使用下的無條件保證。", "sources": [{"label": "OPPO 香港", "url": "https://www.oppo.com/hk/smartphones/series-a/a7-pro-5g/"}, {"label": "Qooah 香港上市報導", "url": "https://qooah.com/2026/12/19/oppo-a7-pro-5g-powerful-mid-range-smartphone-arrives-in-hong-kong/"}, {"label": "OPPO 海灣地區原先公告", "url": "https://www.oppo.com/ae/newsroom/press/introducing-oppo-a7-pro-in-gcc/"}], "datetime": "2026-12-18", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/slides-2026-12-20.html?story=t2#t2"}, {"id": "t3", "rank": "T3", "title": "Readwise Books 結束邀請制，電子書商店與閱讀 App 正式向公眾開放", "facts": ["產品面向 iOS 和 Android，官方也說明可使用部分 Android 電子墨水裝置。", "正式版公告列出更多字型、預購及語音朗讀等選項，預購通常在作品發行時扣款。"], "category": "tech", "published": "2026-12-16（Readwise 公告日期）", "product": "Readwise／Readwise Books", "time_basis": "官方文章明列正式對外開放；10 月邀請測試不是這次的正式公開。", "history": "新可用性；過去 14 日日報未收該次開放。", "summary": "原本只開放給受邀者的 Readwise Books 正式推出，整合購書、閱讀、劃線和閱讀紀錄。", "why": "同一個服務可管理在店內買的書，也能手動記錄紙本等外部閱讀活動。", "entities": "Readwise Books／電子書商店／閱讀紀錄", "uncertainty": "書目、地區供應以及個別檔案支援不能從全球公告一概推定。", "sources": [{"label": "Readwise 上線公告", "url": "https://blog.readwise.io/readwise-books-launched/"}, {"label": "Readwise Books", "url": "https://readwise.io/books"}, {"label": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/"}], "datetime": "2026-12-16", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/slides-2026-12-20.html?story=t3#t3"}, {"id": "t4", "rank": "T4", "title": "LG 公布 116 吋 MRGB99 電視，在紅綠藍之外加入青色光源", "facts": ["官方標示 116 吋與 Alpha 11 AI Processor 27。", "原廠新聞稿稱取得 NCS 色彩認證；發表不等於已上市。"], "category": "tech", "published": "2026-12-16（LG 新聞室日期）", "product": "LG／Quad Color Micro RGB AI", "time_basis": "LG 在 CES 2027 前公布 MRGB99 型號、尺寸與四種光源。", "history": "新電視型號；非 12/18 日報的 45 吋 UltraGear 螢幕。", "summary": "LG 的 Quad Color Micro RGB AI 電視將紅、綠、藍及青色光源搭配對應的色彩系統。", "why": "高階 LCD 電視不只追求亮度，也開始以不同背光架構區分色彩表現。", "entities": "LG MRGB99／Micro RGB／RGBC／CES 2027", "uncertainty": "未宣布正式零售日期或價格；色彩表現仍待獨立測試。", "sources": [{"label": "LG 全球新聞室", "url": "https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-unveils-quad-color-micro-rgb-ai-tv-featuring-worlds-first-ultra-density-rgb-color-tech-with-quad-color-enhancer/"}, {"label": "Engadget", "url": "https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/"}], "datetime": "2026-12-16", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/slides-2026-12-20.html?story=t4#t4"}, {"id": "t5", "rank": "T5", "title": "RomoDynamics 推出八款機器人行星減速致動器，分商用與教育系列", "facts": ["原廠列出 RMM 系列峰值扭矩為 30 至 160 N·m；四款 EDU 面向教育與原型。", "公司提供 RMM 機械資料及產品訂購入口，兩系列共用 RoboDrive 工具。"], "category": "tech", "published": "2026-12-18 02:00:00（Asia/Taipei，公司新聞稿）", "product": "RomoDynamics／ROMOMO", "time_basis": "RomoDynamics 亞太新聞稿列 12/18 02:00 CST（上海產品發布）；12/19 外語稿為同一系列重刊。", "history": "新硬體系列；四款 RMM 和四款 EDU 是同次推出。", "summary": "RomoDynamics 發表把馬達、減速機及控制器整合的關節模組，分為商用和原型開發兩個系列。", "why": "機器人開發者可按力矩與開發階段選件，而不用在每一款原型重新整合所有零件。", "entities": "RomoDynamics／ROMOMO／RMM／EDU", "uncertainty": "負載演示和扭矩為公司所列；不是外部對所有型號做過相同測試。", "sources": [{"label": "RomoDynamics 新聞稿", "url": "https://www.prnewswire.com/apac/news-releases/inside-the-muscles-behind-a-720-humanoid-corkscrew-romodynamics-launches-romomo-high-performance-planetary-actuators-302970905.html"}, {"label": "原廠產品入口", "url": "https://roboparty.com/romodynamics_actuator"}, {"label": "Robot24", "url": "https://www.robot24.com/romodynamics-launches-eight-actuator-modules-for-humanoid-and-quadruped-robots"}], "datetime": "2026-12-17T18:00:00Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/slides-2026-12-20.html?story=t5#t5"}, {"id": "t6", "rank": "T6", "title": "Xbox Cloud Gaming 開放在部分三星電視上直接玩《俠盜獵車手 VI》", "facts": ["Xbox 列出 2021 年起部分三星智慧電視，並要求相容控制器、網路和相關帳戶資格。", "《GTA VI》需另購；同日帶來的其他 Rockstar 作品未另拆計。"], "category": "tech", "published": "2026-12-08（Xbox 首次開放日期）", "product": "Microsoft、Samsung／Xbox Cloud Gaming", "time_basis": "Xbox 12/08 公告確認首度可玩；12/18 三星稿補充裝置範圍，非另一次首發。", "history": "新串流渠道；與昨日的 GeForce NOW HDR10+ 規劃不同，也非《GTA VI》本體首發。", "summary": "符合資格的三星智慧電視可經 Xbox App 串流遊戲，無須另外接 Xbox 主機。", "why": "把原本仰賴主機的遊玩方式延伸至部分電視，但買下遊戲仍不等於擁有所有雲端條件。", "entities": "Xbox Cloud Gaming／Samsung Gaming Hub／Rockstar Games", "uncertainty": "地區、電視型號與方案須個別確認，非所有三星電視都適用。", "sources": [{"label": "Xbox Wire 首次開放公告", "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"}, {"label": "三星全球新聞室", "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming"}, {"label": "The Verge", "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs"}], "datetime": "2026-12-08", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/slides-2026-12-20.html?story=t6#t6"}, {"id": "t7", "rank": "T7", "title": "Littlebird 2.0 加入會中即時找答案與會後待審工作清單", "facts": ["Meeting Assist 以已連接資料及此前會議作為查找來源。", "Feed 會列出待審工作，公告示例中的郵件或專案草稿在使用者確認前不當成已完成。"], "category": "tech", "published": "2026-12-19 03:24:00（Asia/Taipei，公司新聞稿）", "product": "Littlebird／Meeting Assist", "time_basis": "12/18 14:24 EST 原廠正式公告；創辦人 12/14 也已公開稱推出 2.0，兩日都在本窗。", "history": "新版本，同一次釋出不拆成會議助理與 Feed 兩則。", "summary": "Littlebird 新增 Meeting Assist，在會議中從可存取的工作資料找答案；會後可先準備草稿，再由使用者審核。", "why": "讓即時資料查找與會後執行分開，使用者仍要核對引用脈絡及草稿內容。", "entities": "Littlebird 2.0／Meeting Assist／Feed／資料存取權限", "uncertainty": "官方數據與教學示例不保證每次會議皆有正確答案，使用仍受帳戶及權限限制。", "sources": [{"label": "Littlebird 公司新聞稿", "url": "https://www.prnewswire.com/news-releases/littlebird-launches-v2-with-ai-that-automatically-finds-answers-during-live-meetings-302971998.html"}, {"label": "Littlebird 隱私說明", "url": "https://littlebird.ai/privacy"}], "datetime": "2026-12-18T19:24:00Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/slides-2026-12-20.html?story=t7#t7"}, {"id": "t8", "rank": "T8", "title": "Thinking Machines 開放 Inkling Interaction 即時互動模型的美國免費預覽", "facts": ["美國滿 18 歲使用者可免費試用，需驗證付款方式；官方列每日最多 15 段、每段最長 6 分鐘。", "試用介面作品無法下載；API 僅少數設計合作夥伴已獲得預覽，其餘開發者可登記。"], "category": "tech", "published": "2026-12-17（官方公告日期）", "product": "Thinking Machines Lab／Inkling Interaction", "time_basis": "官方公告的試用段落明列可開始體驗，而非先前研究展示或已全面開放 API。", "history": "獨立模型與限量開放；不是 OpenAI GPT-Live-1.2。", "summary": "Thinking Machines Lab 開始讓符合資格的美國使用者在試用介面即時透過語音和影像與模型互動。", "why": "這次新增的是使用者可以自行試用，不再只有研究方展示，仍須區分消費者和開發者的權限。", "entities": "Thinking Machines Lab／Inkling Interaction／Tinker", "uncertainty": "不是全球推出，行動版部分功能不可用；公告的示範不能視為未來正式 API 的保證。", "sources": [{"label": "Thinking Machines Lab", "url": "https://thinkingmachines.ai/news/inkling-interaction/"}, {"label": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"}], "datetime": "2026-12-17", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/slides-2026-12-20.html?story=t8#t8"}, {"id": "t9", "rank": "T9", "title": "美國 BIS 新增 47 個出口管制實體，台灣名下有 10 家企業及 2 人", "facts": ["規則列出台灣等地；中央社依名單統計台灣名下有 10 家企業和 2 名個人。", "德晉科技已就列名發布說明，稱涉及前員工個人行為；這是公司方面的說法。"], "category": "tech", "published": "2026-12-18（美國聯邦公報文件生效日）", "product": "美國商務部 BIS／出口管制", "time_basis": "聯邦公報預閱版列 12/18 生效、12/22 排定刊登；採原始規則，而非把兩日期混為一談。", "history": "新的名單修訂，並非 12/18 日報所載晶片出口國會質詢本身。", "summary": "美國商務部工業暨安全局把分布於 12 個目的地的 47 個實體加入出口管制名單。", "why": "出現在名單上的對象涉及特定出口交易的許可限制；跨境科技供應商需核對交易對象與適用規定。", "entities": "美國 BIS／聯邦公報／Entity List／台灣科技供應鏈", "uncertainty": "列入名單是美方行政規則，不表示相關個人或公司已被刑事定罪；不推定各企業責任。", "sources": [{"label": "美國聯邦公報預閱 PDF", "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"}, {"label": "中央社", "url": "https://www.cna.com.tw/news/afe/202612190024.aspx"}, {"label": "TechNews 科技新報", "url": "https://finance.technews.tw/2026/12/19/dejin-added-to-u-s-export-control-entity-list/"}], "datetime": "2026-12-18", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/slides-2026-12-20.html?story=t9#t9"}, {"id": "t10", "rank": "T10", "title": "AI 研究新創 World Mechanics 宣布完成 3,000 萬美元種子前輪融資", "facts": ["公司自述採公益公司形式，創辦團隊包括 Sonia Joseph、Constantin Venhoff 與 Ananya Kachru。", "公司說明研究面向包括模型的行為及可解釋性，並表示已接觸初期的設計合作夥伴。"], "category": "tech", "published": "2026-12-09（公司公告日期）", "product": "World Mechanics／AI 可解釋性", "time_basis": "創辦人公開信與原廠新聞稿均記錄 12/09 宣布並揭露金額。", "history": "新創與融資同一事件；最近 14 日日報未收錄。", "summary": "World Mechanics 正式亮相，宣布由 Andreessen Horowitz 領投的 3,000 萬美元種子前融資。", "why": "這宗融資聚焦理解會在實體環境使用的模型如何做決定，和以展示機器人原型為主的資金敘事不同。", "entities": "World Mechanics／a16z／模型可解釋性／種子前輪", "uncertainty": "融資額為公司公開數字；合作或研究意圖不能證明已交付工具或驗證成效。", "sources": [{"label": "World Mechanics 執行長公開信", "url": "https://worldmechanics.ai/blog/letter-from-our-ceo/"}, {"label": "公司融資公告", "url": "https://www.prnewswire.com/news-releases/world-mechanics-launches-with-30m-pre-seed-led-by-a16z-to-reverse-engineer-ais-black-box-in-the-physical-world-302962371.html"}, {"label": "TechCrunch", "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"}], "datetime": "2026-12-09", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/slides-2026-12-20.html?story=t10#t10"}, {"id": "1", "rank": "1", "title": "續報｜羅馬尼亞總統指俄羅斯須為黑海三艘商船遇襲負責", "facts": ["各家消息均引述羅馬尼亞當局談論三艘船；不把指控寫成已獨立證實。", "報導指出事件位於羅馬尼亞附近黑海海域，與羅馬尼亞早先的破壞企圖通報有別。"], "category": "world", "published": "2026-12-19 20:25:00（Asia/Taipei，保加利亞通訊社）", "time_basis": "12/19 總統尼庫紹爾・丹公開作出歸因；商船遇襲與總統發言是不同時點。", "history": "12/18 日報收錄羅馬尼亞指控俄方涉及多起破壞企圖；這次新增三艘商船事件及總統的公開歸因。", "summary": "羅馬尼亞總統稱俄方應為三艘商船遇襲負責；路透與美聯社均報導這項指控。", "why": "黑海航運安全涉及烏克蘭對外出口和歐洲周邊海域安全，官方歸因也可能影響外交協調。", "entities": "羅馬尼亞／Nicușor Dan／黑海／商船", "uncertainty": "目前無獨立可核的完整調查結論；不據此推定責任方已獲司法認定。", "sources": [{"label": "保加利亞通訊社", "url": "https://www.bta.bg/en/news/balkans/1270880-romanian-president-accuses-russia-of-drone-attacks-on-three-commercial-ships-in-"}, {"label": "美聯社", "url": "https://apnews.com/article/1f1bd3bebc6cd421f1bbafe7d17d3b2b"}, {"label": "路透社（Al-Monitor）", "url": "https://www.al-monitor.com/originals/2026/12/romanian-president-blames-russia-drone-strikes-ships-black-sea"}], "datetime": "2026-12-19T12:25:00Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/slides-2026-12-20.html?story=1#1"}, {"id": "2", "rank": "2", "title": "厄瓜多沿岸城鎮洪災後持續搜救，當局更新失蹤統計", "facts": ["西文美聯社早稿引述 11 人死亡及 14 人失蹤；法新社 12/19 引述搜救單位列 11 人死亡及 12 人失蹤。", "美聯社後續報導記載當地仍在搜尋，並另外轉述全國自 8 月以來的累計災損，並非這一地點的死傷數。"], "category": "world", "published": "2026-12-20 01:00:37（Asia/Taipei，美聯社）", "time_basis": "12/19 美聯社報導當天實際搜救；12/19 凌晨的早稿及當局後續統計用於核對落差。", "history": "未見同一輪聖維森特洪災於既有日報收錄；錄入當天搜救與數字更新。", "summary": "厄瓜多西部城鎮在強降雨與洪水之後繼續找尋失蹤者。不同機構和發稿時點的統計有出入。", "why": "多處沿岸社區同時受災，地方單次洪災與全國長期氣候災損不能混為同一組數字。", "entities": "聖維森特／馬納比省／聖嬰現象／災害搜救", "uncertainty": "報導對地區、截止時點與失蹤人數口徑不完全一致，不以早報取代後續核對。", "sources": [{"label": "美聯社當日搜救", "url": "https://apnews.com/article/f1d18667e016db512d30bfd39027476e"}, {"label": "法新社（La Nación）", "url": "https://www.nacion.com/el-mundo/lluvias-por-el-nino-dejan-11-muertos-y-12/7BR2YZ3B2JGM3OYJFTSR6XC2NE/story/"}, {"label": "美聯社早稿（Local 10）", "url": "https://www.local10.com/espanol/2026/12/18/al-menos-11-muertos-y-14-desaparecidos-por-riada-causada-por-lluvias-en-poblado-costero-de-ecuador/"}], "datetime": "2026-12-19T17:00:37Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/slides-2026-12-20.html?story=2#2"}, {"id": "3", "rank": "3", "title": "續報｜印度西孟加拉煤礦事故死亡增至 50 人，仍有 8 人失蹤", "facts": ["死亡人數由前一日路透報導的 42 人升到 50 人。", "統計由國營 Coal India 旗下 Eastern Coalfields 主管對路透提供。"], "category": "world", "published": "2026-12-19 21:01:00（Asia/Taipei，路透社）", "time_basis": "路透 12/19 18:31 IST 發稿，東部煤業主管同日更新救援數字。", "history": "12/16 日報曾記至少 5 人死亡、53 人受困；本次是官方煤礦經營方提供的新一輪死傷與失蹤數。", "summary": "印度東部一處煤礦的搜救團隊在事故多日後再找到八名遇難者，煤礦經營方稱仍有八人下落不明。", "why": "死亡與失蹤分類的更新直接改變救援及家屬所面對的處境。", "entities": "西孟加拉／Eastern Coalfields／Coal India／煤礦救援", "uncertainty": "失蹤仍在查找；不把初步推測寫成事故的最終原因。", "sources": [{"label": "路透社（MarketScreener）", "url": "https://in.marketscreener.com/news/india-coal-mine-death-toll-rises-to-50-eight-still-missing-ce7850d2dc81f127"}, {"label": "路透社全文轉載", "url": "https://d2233.cms.socastsrm.com/2026/12/19/india-coal-mine-death-toll-rises-to-50-eight-still-missing/"}], "datetime": "2026-12-19T13:01:00Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/slides-2026-12-20.html?story=3#3"}, {"id": "4", "rank": "4", "title": "續報｜WHO 秘書長抵剛果民主共和國東部，再籲為防疫暫停交戰", "facts": ["譚德塞稱相對安定地區的應對取得進展，衝突區仍面臨阻礙。", "他此行前一天也在金夏沙與政府高層會晤。"], "category": "world", "published": "2026-12-19 19:35:47（Asia/Taipei，美聯社）", "time_basis": "12/19 抵達布尼亞，AP 報導對現場局勢和安全的表態。", "history": "12/10 已收錄 WHO 向安理會提出人道停火；新增秘書長到當地及衡量防疫受阻的第一手觀察。", "summary": "譚德塞抵達剛果民主共和國東部，呼籲各方暫停交戰，以利援助及公共衛生人員工作。", "why": "安全情況決定醫護能否接觸有需要的社群，即使非衝突區已有進展，仍不能把區域改善推及全國。", "entities": "WHO／譚德塞／剛果民主共和國／布尼亞", "uncertainty": "呼籲不是停火協議；未證明各方已同意。", "sources": [{"label": "美聯社", "url": "https://apnews.com/article/78031a8d2f121a06f79c811125fe2cee"}, {"label": "WFTV 美聯社轉載", "url": "https://cmg-cmg-tv-10070-sandbox.cdn.arcpublishing.com/news/world/who-chief-arrives/ZFSGNXT24U5KLG4TH3A4257EIE/"}], "datetime": "2026-12-19T11:35:47Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/slides-2026-12-20.html?story=4#4"}, {"id": "5", "rank": "5", "title": "法國生活成本示威在多地實際登場，內政部稱全國約 7.3 萬人參與", "facts": ["美聯社報導約 7 萬名警力部署；這與內政部統計的 7.3 萬名示威者是不同數字。", "內政部稱巴黎約 5,500 人參與；全國參加與拘捕統計均歸屬當局。"], "category": "world", "published": "2026-12-19 20:38:29（Asia/Taipei，美聯社）", "time_basis": "採 12/19 實際示威、警方部署和當局統計，不採前幾天的預告作事件。", "history": "近 14 日日報未收錄這次週六的多地示威。", "summary": "法國多地民眾抗議生活成本與其他社會問題，警方在主要城市實施限制；內政部報告逮捕數為 370 人。", "why": "年底政府面臨物價與教育投入等訴求，同時須在公共安全與集會權之間作取捨。", "entities": "法國內政部／生活成本／勞工及學生團體／集會", "uncertainty": "主辦團體與警方的計法可能不同；不能用官方初報認定所有人都涉違法。", "sources": [{"label": "美聯社", "url": "https://apnews.com/article/c08e016b4dfd0b7dc234bdb1b4d6c3e7"}, {"label": "半島電視台", "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests"}], "datetime": "2026-12-19T12:38:29Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/slides-2026-12-20.html?story=5#5"}, {"id": "6", "rank": "6", "title": "巴西最高法院法官依新量刑法再裁減 40 人刑期", "facts": ["R7 報導此批裁定後已重算 107 件，與當日新增的 40 件是不同口徑。", "最高法院對法律的說明區分刑期重算與赦免；兩者法律效果不同。"], "category": "world", "published": "2026-12-19 23:50:00（Asia/Taipei，R7）", "time_basis": "12/19 巴西利亞時間 12:50 的報導記錄同日新增 40 份減刑裁定；合憲裁定是早前背景。", "history": "過去 14 日日報未收同一批量刑裁定。", "summary": "最高法院法官莫賴斯對涉及 2023 年巴西利亞事件的 40 名已定罪者重新量刑。", "why": "新法被法院認可後，對個別已定罪案件的影響進入可辨認的裁定階段。", "entities": "巴西最高法院／Alexandre de Moraes／Lei 15.402/2026", "uncertainty": "該批裁定不等於博索納羅本人的刑期已在當天改變。", "sources": [{"label": "R7 當日更新", "url": "https://noticias.r7.com/brasilia/moraes-reduz-penas-de-mais-40-condenados-pelo-8-de-janeiro-e-total-chega-a-107-casos-19122026/"}, {"label": "美聯社", "url": "https://apnews.com/article/131deae7b1b359e8e15d430c20bea771"}, {"label": "巴西最高法院法律說明", "url": "https://noticias.stf.jus.br/postsnoticias/stf-valida-lei-da-dosimetria-e-entende-que-norma-nao-concede-anistia-para-crimes-contra-a-democracia/"}], "datetime": "2026-12-19T15:50:00Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/slides-2026-12-20.html?story=6#6"}, {"id": "7", "rank": "7", "title": "續報｜蘭佩杜薩移民船難又發現四名罹難者，死亡升至 19 人", "facts": ["美聯社引述海岸防衛隊稱死亡共 19 人，含 9 名兒童。", "ANSA 和路透早一輪僅報又發現兩人，是不同搜救時點。"], "category": "world", "published": "2026-12-19 21:25:50（Asia/Taipei，美聯社）", "time_basis": "義大利海岸防衛隊於 12/19 更新；AP 13:25:50 UTC 所核數字高於同日早稿。", "history": "12/19 日報收錄了初期 15 人死亡、含 7 名兒童；本次新增四名罹難者，兒童增至 9 名。", "summary": "義大利當局更新蘭佩杜薩外海的移民船難死亡數，搜救持續。", "why": "失事點與前一天相同；新發現改變死亡統計，不是另一艘船失事。", "entities": "蘭佩杜薩／義大利海岸防衛隊／地中海搜救", "uncertainty": "各家失蹤數仍可能變動，採註明時點的海岸防衛隊死亡統計。", "sources": [{"label": "美聯社", "url": "https://apnews.com/article/5b3e5547f3d5e8538276685fca181c6f"}, {"label": "WPXI 美聯社轉載", "url": "https://www.wpxi.com/news/world/death-toll-migrant/GU7ETVHJZEY7BCGUH2Y4YJ2SQY/"}, {"label": "ANSA 較早更新", "url": "https://www.ansa.it/sito/notizie/flash/2026/12/19/naufragio-lampedusa-pompieri-recuperano-2-cadaveri-un-uomo-e-un-bambino_90a352ee-45e7-4b01-b2e0-d1c61035cb21.html"}], "datetime": "2026-12-19T13:25:50Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/slides-2026-12-20.html?story=7#7"}, {"id": "8", "rank": "8", "title": "續報｜塞爾維亞決定請國際專家協助調查巴里奇工廠爆炸", "facts": ["代總統稱決策由高層國安會議作出，源於檢方要求。", "美聯社稱此前爆炸造成 16 人死亡、逾 1,700 人受傷；今天的新發展是調查程序。"], "category": "world", "published": "2026-12-20 02:44:00（Asia/Taipei，美聯社）", "time_basis": "代總統丘皮奇 12/19 在國安會議後對外說明決定。", "history": "12/18 日報已記檢方進場及歐盟援助；此次是應檢方要求尋求國際調查專家，不同於早前救災援助。", "summary": "塞爾維亞宣布尋求國際專業協助，調查一週前發生的巴里奇工廠爆炸。", "why": "引入外部專家改變事故調查安排，但不等於認定爆炸責任或原因。", "entities": "塞爾維亞／巴里奇／Aleksandar Čupić／事故調查", "uncertainty": "尚未公布受邀專家名單、參與範圍或調查結論。", "sources": [{"label": "美聯社", "url": "https://apnews.com/article/e3385e10545de7a929c7022408fab150"}, {"label": "塞爾維亞政府較早救災援助說明", "url": "https://www.srbija.gov.rs/vest/en/291999/government-adopts-decision-to-request-international-assistance-for-baric.php"}], "datetime": "2026-12-19T18:44:00Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/slides-2026-12-20.html?story=8#8"}, {"id": "9", "rank": "9", "title": "以色列特拉維夫數千人抗議，為艾森科特就任後最大一場", "facts": ["美聯社稱為艾森科特本月就任後最大一場反政府集會。", "前總理原先表明會親自出席，美聯社稱最後以視訊發言。"], "category": "world", "published": "2026-12-20 03:12:24（Asia/Taipei，美聯社）", "time_basis": "12/19 晚間集會實際發生，美聯社發稿與先前僅預告集會者區分。", "history": "查過去 14 日日報未見同日這場集會，早前刊載的組閣程序屬不同事件。", "summary": "數千人週六在特拉維夫抗議以色列新政府，前總理納坦雅胡透過直播對與會者發言。", "why": "新政府就職後，反對陣營在街頭動員；集會規模不等同全國民意或政府是否能維持多數。", "entities": "特拉維夫／Gadi Eisenkot／Benjamin Netanyahu／以色列國會", "uncertainty": "現場人數為媒體概估；不把個別暴力或仇恨事件歸因給所有參與者。", "sources": [{"label": "美聯社", "url": "https://apnews.com/article/e297850b3e5ef2697bd247180a929dd9"}, {"label": "以色列時報：會前背景", "url": "https://www.timesofisrael.com/cops-said-worried-young-radical-settlers-could-attack-arabs-at-anti-government-protests/"}], "datetime": "2026-12-19T19:12:24Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/slides-2026-12-20.html?story=9#9"}, {"id": "10", "rank": "10", "title": "印度德里法院命警方就索妮亞・甘地的早期選民名冊爭議立案", "facts": ["申訴人指出其名字出現在 1980 年名冊，所指取得公民身分年份為 1983。", "法院要求釐清登錄及相關文件，是否行使投票權仍待查。"], "category": "world", "published": "2026-12-19 18:00:00（Asia/Taipei，ThePrint／路透）", "time_basis": "德里法院命令落款 12/19；ThePrint 的路透稿標示 15:30 IST。", "history": "過去 14 日報未見相同的正式立案命令；不是把原指控重刊。", "summary": "德里法院要求警方立案調查，釐清索妮亞・甘地在取得印度公民身分前是否及如何被列入選民名冊。", "why": "爭議涉及選民登記資格及警方程序，法院下令調查不等於已判決指控成立。", "entities": "德里法院／Sonia Gandhi／印度國大黨／選民名冊", "uncertainty": "甘地一方質疑指控的文件與推論，未有實體有罪裁判。", "sources": [{"label": "德里法院命令 PDF", "url": "https://images.assettype.com/barandbench/2026-12-19/k154u685/Vikas_Tripathi_v_Sonia_Gandhi.pdf"}, {"label": "路透社（ThePrint）", "url": "https://theprint.in/world/india-court-tells-police-to-register-case-over-sonia-gandhi-voter-registration-allegations/3131203/"}, {"label": "India Today", "url": "https://www.indiatoday.in/amp/india/video/delhi-court-orders-fir-against-sonia-gandhi-over-1980-electoral-roll-allegations-ytvd-3064948-2026-12-19"}], "datetime": "2026-12-19T10:00:00Z", "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/slides-2026-12-20.html?story=10#10"}], "followups": [], "cutoff": "2026-12-20 08:00:54（Asia/Taipei）", "world_window": "2026-12-19 08:00:54 至 2026-12-20 08:00:54（Asia/Taipei）", "tech_window": "2026-12-06 08:00:54 至 2026-12-20 08:00:54（Asia/Taipei）", "tech_window_days": 14, "url": "https://lucaskk.github.io/daily-news/wiki/daily/2026/12/2026-12-20/slides-2026-12-20.html"}</script>
+  <script>(() => {
+  'use strict';
+  const report = JSON.parse(document.getElementById('report-data').textContent);
+  const stories = report.stories;
+  const byId = new Map(stories.map(story => [story.id, story]));
+  const articles = Array.from(document.querySelectorAll('article.story'));
+  const sections = [...articles, document.getElementById('notes')];
+  const askDialog = document.getElementById('ask-dialog');
+  const indexDialog = document.getElementById('index-dialog');
+  const question = document.getElementById('question');
+  const contextText = document.getElementById('context-text');
+  const chatLink = document.getElementById('chatgpt-link');
+  const note = document.getElementById('handoff-note');
+  const status = document.getElementById('copy-status');
+  const themeButton = document.getElementById('theme-toggle');
+  const prev = document.getElementById('prev');
+  const next = document.getElementById('next');
+  let current = 0;
+  let selected = null;
+  let opener = null;
+  let copiedContext = '';
+  let currentContext = '';
+  const MAX_LINK_LENGTH = 12000;
+
+  function setTheme(theme) {
+    document.documentElement.dataset.theme = theme;
+    const label = theme === 'dark' ? '切換淺色' : '切換深色';
+    themeButton.title = label;
+    themeButton.setAttribute('aria-label', label);
+  }
+  try { setTheme(localStorage.getItem('daily-reader-theme') === 'light' ? 'light' : 'dark'); } catch (_) { setTheme('dark'); }
+  themeButton.addEventListener('click', () => {
+    const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    setTheme(theme);
+    try { localStorage.setItem('daily-reader-theme', theme); } catch (_) { /* Private storage can be unavailable. */ }
+  });
+
+  function updatePosition() {
+    const threshold = document.querySelector('.masthead').getBoundingClientRect().height + 36;
+    let position = 0;
+    sections.forEach((section, i) => { if (section.getBoundingClientRect().top <= threshold) position = i; });
+    current = position;
+    const story = stories[current];
+    const label = story
+      ? `${story.category === 'tech' ? '科技' : '全球'} ${story.rank.replace('T', '')} / ${stories.filter(s => s.category === story.category).length}`
+      : '研究備註';
+    const counter = document.getElementById('position');
+    if (counter.textContent !== label) counter.textContent = label;
+    prev.disabled = current === 0;
+    next.disabled = current === sections.length - 1;
+    document.querySelectorAll('[data-section]').forEach(link => {
+      link.setAttribute('aria-current', String(link.dataset.section === (story ? story.category : 'notes')));
+    });
+  }
+
+  function jump(id, push = true) {
+    const target = sections.find(section => section.id === id);
+    if (!target) return;
+    if (push) {
+      const url = new URL(location.href);
+      if (byId.has(id)) url.searchParams.set('story', id);
+      else url.searchParams.delete('story');
+      url.hash = id;
+      if (url.href !== location.href) history.pushState(null, '', url);
+    }
+    target.scrollIntoView({ behavior: 'instant', block: 'start' });
+    const title = target.querySelector('h2');
+    if (title) { title.tabIndex = -1; title.focus({ preventScroll: true }); }
+    updatePosition();
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    if (link.classList.contains('skip-link')) return;
+    link.addEventListener('click', event => {
+      const id = link.hash.slice(1);
+      if (!sections.some(section => section.id === id)) return;
+      event.preventDefault();
+      if (indexDialog.open) { opener = null; indexDialog.close(); }
+      jump(id);
+    });
+  });
+  prev.addEventListener('click', () => jump(sections[Math.max(0, current - 1)].id));
+  next.addEventListener('click', () => jump(sections[Math.min(sections.length - 1, current + 1)].id));
+  let scrollPending = false;
+  document.getElementById('content').addEventListener('scroll', () => {
+    if (!scrollPending) requestAnimationFrame(() => { updatePosition(); scrollPending = false; });
+    scrollPending = true;
+  }, { passive: true });
+  window.addEventListener('resize', updatePosition);
+  function locationTarget() {
+    const hashId = location.hash.slice(1);
+    if (sections.some(section => section.id === hashId)) return hashId;
+    const queryId = new URLSearchParams(location.search).get('story');
+    return sections.some(section => section.id === queryId) ? queryId : '';
+  }
+  window.addEventListener('hashchange', () => {
+    const id = locationTarget();
+    if (id) jump(id, false);
+  });
+  window.addEventListener('keydown', event => {
+    if (askDialog.open || indexDialog.open || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey ||
+        event.target.closest('input, textarea, select, button, summary, [contenteditable]')) return;
+    if (event.key === 'ArrowLeft') { event.preventDefault(); prev.click(); }
+    if (event.key === 'ArrowRight') { event.preventDefault(); next.click(); }
+  });
+
+  function openDialog(dialog, source) {
+    opener = source;
+    dialog.showModal();
+    document.body.classList.add('modal-open');
+  }
+  for (const dialog of [askDialog, indexDialog]) {
+    dialog.querySelector('[data-close]').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('close', () => {
+      document.body.classList.remove('modal-open');
+      if (opener && !indexDialog.open && !askDialog.open) opener.focus({ preventScroll: true });
+    });
+    dialog.addEventListener('click', event => {
+      if (event.target !== dialog) return;
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    });
+  }
+  document.getElementById('open-index').addEventListener('click', event => openDialog(indexDialog, event.currentTarget));
+
+  function makeContext(story, userQuestion) {
+    const lines = [
+      '請使用繁體中文，根據下列新聞筆記協助我討論後續問題。區分已知事實、來源主張與推測；若需要最新資訊，請重新查證並附來源。',
+      '', `新聞標題：${story.title}`, `發佈時間：${story.published}`, `研究截點：${report.cutoff}`,
+      `本文連結：${story.url}`, '', `摘要：${story.summary || story.why}`, '', '關鍵事實：',
+      ...story.facts.map(fact => `- ${fact}`), '', `背景與影響：${story.why}`,
+      `事件與發佈依據：${story.time_basis}`, `不確定性：${story.uncertainty}`, `相關實體與概念：${story.entities}`,
+    ];
+    if (story.product) lines.push(`公司與產品：${story.product}`);
+    if (story.title.startsWith('續報｜')) lines.push(`前次收錄與新進展：${story.history}`);
+    lines.push('', '原始來源：', ...story.sources.map(source => `${source.label}\n${source.url}`), '',
+      `我的問題：${userQuestion.trim() || '這篇新聞還有哪些值得追問的重點？請列出後續問題，並指出回答它們需要哪些資料。'}`);
+    return lines.join('\n');
+  }
+
+  function updateHandoff() {
+    if (!selected) return;
+    currentContext = makeContext(selected, question.value);
+    contextText.value = currentContext;
+    const url = new URL('https://chatgpt.com/');
+    url.searchParams.set('prompt', currentContext);
+    const oversized = url.href.length > MAX_LINK_LENGTH;
+    chatLink.href = oversized ? 'https://chatgpt.com/#native' : url.href;
+    const ready = !oversized || copiedContext === currentContext;
+    chatLink.setAttribute('aria-disabled', String(!ready));
+    note.textContent = oversized
+      ? (ready ? '完整內容已複製。開啟 ChatGPT 後可貼上提問。' : '文章與問題較長，請先複製完整內容，再開啟 ChatGPT 貼上。')
+      : 'Safari 將依裝置設定開啟 ChatGPT App 或網頁。若未帶入文字，可使用右側複製按鈕。';
+  }
+  document.querySelectorAll('[data-ask]').forEach(button => {
+    button.addEventListener('click', () => {
+      selected = byId.get(button.dataset.ask);
+      document.getElementById('ask-story-title').textContent = selected.title;
+      question.value = '';
+      status.textContent = '';
+      copiedContext = '';
+      askDialog.querySelector('.context-details').open = false;
+      updateHandoff();
+      openDialog(askDialog, button);
+    });
+  });
+  document.querySelectorAll('[data-share]').forEach(button => {
+    button.addEventListener('click', async () => {
+      const story = byId.get(button.dataset.share);
+      if (!story) return;
+      const shareData = {
+        title: story.title,
+        text: `每日新聞｜${story.title}`,
+        url: story.url,
+      };
+      if (navigator.share) {
+        try {
+          await navigator.share(shareData);
+          return;
+        } catch (error) {
+          if (error && error.name === 'AbortError') return;
+        }
+      }
+      const label = button.querySelector('span');
+      try {
+        await navigator.clipboard.writeText(story.url);
+        label.textContent = '已複製';
+        button.setAttribute('aria-label', '新聞連結已複製');
+      } catch (_) {
+        const helper = document.createElement('textarea');
+        helper.value = story.url;
+        helper.setAttribute('readonly', '');
+        helper.style.position = 'fixed';
+        helper.style.opacity = '0';
+        document.body.appendChild(helper);
+        helper.select();
+        let copied = false;
+        try { copied = document.execCommand('copy'); } catch (_) { /* Keep the normal label when copying is blocked. */ }
+        helper.remove();
+        if (!copied) return;
+        label.textContent = '已複製';
+        button.setAttribute('aria-label', '新聞連結已複製');
+      }
+      setTimeout(() => {
+        label.textContent = '分享';
+        button.setAttribute('aria-label', '分享這則新聞');
+      }, 1800);
+    });
+  });
+  question.addEventListener('input', () => { status.textContent = ''; updateHandoff(); });
+  chatLink.addEventListener('click', event => {
+    if (chatLink.getAttribute('aria-disabled') === 'true') {
+      event.preventDefault();
+      status.textContent = '請先複製完整內容。';
+      document.getElementById('copy-context').focus();
+    }
+    // Keep a normal, user-initiated HTTPS navigation so Safari can hand off to iOS.
+  });
+  document.getElementById('copy-context').addEventListener('click', async () => {
+    const pending = currentContext;
+    let copied = false;
+    try { await navigator.clipboard.writeText(pending); copied = true; } catch (_) {
+      askDialog.querySelector('.context-details').open = true;
+      contextText.focus();
+      contextText.select();
+      contextText.setSelectionRange(0, contextText.value.length);
+      try { copied = document.execCommand('copy'); } catch (_) { /* Keep the text selected for manual copying. */ }
+    }
+    if (copied) {
+      copiedContext = pending;
+      status.textContent = '已複製完整文章與問題。';
+      updateHandoff();
+    } else {
+      status.textContent = '無法自動複製。完整文字已選取，可長按複製。';
+    }
+  });
+  contextText.addEventListener('copy', () => {
+    if (contextText.selectionStart === 0 && contextText.selectionEnd === contextText.value.length) {
+      copiedContext = contextText.value;
+      setTimeout(updateHandoff, 0);
+    }
+  });
+  document.querySelectorAll('.story-media img').forEach(img => {
+    const failure = () => {
+      const figure = img.closest('figure');
+      figure.classList.add('image-failed');
+      figure.querySelector('figcaption').prepend(figure.querySelector('.cover-fallback') ? '原圖暫時無法載入，改顯示示意卡。' : '圖片暫時無法載入。');
+    };
+    img.addEventListener('error', failure, { once: true });
+    if (img.complete && !img.naturalWidth) failure();
+  });
+  window.addEventListener('load', () => {
+    const id = locationTarget();
+    if (id) jump(id, false);
+    updatePosition();
+  });
+  updatePosition();
+})();
+</script>
+</body>
+</html>

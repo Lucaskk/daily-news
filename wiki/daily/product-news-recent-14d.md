@@ -1,7 +1,7 @@
 ---
 title: "科技產品新聞最近 14 天比對表"
 type: product-news-ledger-recent
-updated: 2026-12-18
+updated: 2026-12-19
 status: generated
 tags: [daily-news, tech-products, deduplication, recent]
 ---
@@ -11,11 +11,21 @@ tags: [daily-news, tech-products, deduplication, recent]
 本檔只整理產製日前 14 天的日報，可完整讀取做去重確認；不搜尋更早日報、完整歷史表或來源筆記。實際發布窗仍以當日研究截點與來源筆記判定。
 
 - 掃描日報：11 份。
-- 最近 14 天項目：100 則。
-- 日報日期範圍：2026-12-05 至 2026-12-18。
+- 最近 14 天項目：105 則。
+- 日報日期範圍：2026-12-06 至 2026-12-19。
 
 | 公司 | 產品 | 更新內容 | 發佈時間 | 收錄日期 | 狀態 | 來源網址 | 比對鍵 |
 |---|---|---|---|---|---|---|---|
+| 美國 FTC、司法部 | 美國 FTC、司法部發布「反向人才收購」申報指引 | 美國 FTC、司法部發布「反向人才收購」申報指引 | 2026-12-17（司法部公告日期） | 2026-12-19 | 首次收錄 | https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability<br>https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust | 39b438c174d8 |
+| 台積電正式 | 台積電正式宣布在德州規劃 2 奈米廠 | 台積電正式宣布在德州規劃 2 奈米廠，預估支出 226 億美元 | 2026-12-17（台積電公告日期） | 2026-12-19 | 首次收錄 | https://pr.tsmc.com/system/files/newspdf/attachment/292ba38fd62413d47da1c1c46f22f17c9b82ca3b/TSMC%20Announces%20Plan%20to%20Build%20and%20Operate%20an%20Advanced%20Semiconductor%20Fab%20in%20Texas%20%28E%29_final_wmn.pdf<br>https://technews.tw/2026/12/17/arizona-state-university-taiwan-visit/<br>https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab | ac858d77a0d5 |
+| NVIDIA | 三星與 NVIDIA 規劃 2027 上半年為 GeForce NOW | 三星與 NVIDIA 規劃 2027 上半年為 GeForce NOW 加入 HDR10+ | 2026-12-18（三星全球新聞室日期） | 2026-12-19 | 首次收錄 | https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now<br>https://www.whathifi.com/tv-home-cinema/televisions/hdr10-comes-to-geforce-now-gaming-service-in-a-blow-to-dolby-vision | 26255764286e |
+| Poncle 首度在 Steam 發行四人派對遊戲《Vampire | Party》 | Poncle 首度在 Steam 發行四人派對遊戲《Vampire Party》 | 2026-12-18（Steam 發行日期） | 2026-12-19 | 首次收錄 | https://store.steampowered.com/app/5711280/Vampire_Party/<br>https://www.theverge.com/games/1059335/vampire-survivors-party-poncle<br>https://steamdb.info/patchnotes/27516042/ | 566a244990f4 |
+| OpenAI | GPT-Live-1.2 | OpenAI 推出 GPT-Live-1.2，ChatGPT 語音可同步處理即時影片 | 2026-12-18（OpenAI 公告日期） | 2026-12-19 | 首次收錄 | https://openai.com/index/introducing-gpt-live-1-2/ | 2045f969989d |
+| Mistral AI | Mistral 5 Nano 與 Flash | Mistral 5 Nano 與 Flash 開放權重並啟動公開預覽 | 2026-12-17（Mistral 公告日期） | 2026-12-19 | 首次收錄 | https://mistral.ai/news/mistral-5/<br>https://docs.mistral.ai/fr/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview<br>https://www.inside.com.tw/article/43214-mistral-5-nano-flash-open-weight-deepseek | 6d09d4c06416 |
+| Google | Gemini Helium | Google 開放 Gemini Helium，開始導入 Gemini App 與開發工具 | 2026-12-18（Google 公告日期） | 2026-12-19 | 首次收錄 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/<br>https://deepmind.google/models/model-cards/gemini-helium/<br>https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/ | fb8d7d0826dc |
+| GitHub | Mobile 的 Copilot 權限正式可獨立管理 | GitHub Mobile 的 Copilot 權限正式可獨立管理 | 2026-12-18 21:32:36（Asia/Taipei，GitHub RSS） | 2026-12-19 | 首次收錄 | https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/ | 63be7534be90 |
+| Google | EFF 發布 Just the Links | EFF 發布 Just the Links，讓使用者自行隱藏 Google 與 Bing 的 AI 搜尋摘要 | 2026-12-14（EFF 首發新聞稿日期） | 2026-12-19 | 首次收錄 | https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews<br>https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/ | 27a3530bafa6 |
+| Anthropic | Claude Quick Write 開始跨 App 語音輸入測試 | Claude Quick Write 開始跨 App 語音輸入測試，支援 Mac、Windows 和 Linux | 2026-12-17（Anthropic 公告日期） | 2026-12-19 | 首次收錄 | https://claude.com/changelog/dictate-with-quick-write<br>https://techorange.com/2026/12/18/claude-voice-quick-write-cross-app/ | 348ef99ae43a |
 | ByteDance | 歐盟以成癮式設計違反《數位服務法》對 TikTok 開罰 19.1 億歐元 | 歐盟以成癮式設計違反《數位服務法》對 TikTok 開罰 19.1 億歐元 | 2026-12-17（來源日期） | 2026-12-18 | 首次收錄 | https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act<br>https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf<br>https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/ | 8692cf8e75ea |
 | 三星公布 CES 廚房新品路線，冰箱辨識食材、電磁爐偵測沸騰 | 三星公布 CES 廚房新品路線 | 三星公布 CES 廚房新品路線，冰箱辨識食材、電磁爐偵測沸騰 | 2026-12-17（來源日期） | 2026-12-18 | 首次收錄 | https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027 | 2994c6a2d531 |
 | Scout Motors 計畫投資 8 | 億美元 | Scout Motors 計畫投資 8 億美元，在美國南卡廠生產 Audi 專用新車 | 2026-12-17（來源日期） | 2026-12-18 | 首次收錄 | https://www.scoutmotors.com/newsroom/scout-motors-to-manufacture-all-new-audi-vehicle-for-the-u-s-market-at-its-south-carolina-production-center<br>https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/<br>https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/ | 09f1c1ad7065 |
@@ -111,8 +121,3 @@ tags: [daily-news, tech-products, deduplication, recent]
 | Google | Googlebook 12 月更新：側欄可釘選資料夾 | Googlebook 12 月更新：側欄可釘選資料夾，虛擬桌面與遊戲控制同步改善 | 2026-12-03（來源日期） | 2026-12-06 | 首次收錄 | https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/<br>https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/ | 2b873ebb0f64 |
 | GitHub | Code Quality | GitHub Code Quality 開放儲存庫程式碼涵蓋率檢視公開預覽 | 2026-12-05 02:06:45（Asia/Taipei） | 2026-12-06 | 首次收錄 | https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/ | f8eddd620a25 |
 | Epic | Fortnite Infinite | Epic 推出 Fortnite Infinite，勝隊可帶著現有裝備加入下一局 | 2026-12-05（來源日期） | 2026-12-06 | 首次收錄 | https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning<br>https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person | efef4a848992 |
-| 台積電亞利桑那州園區第五階段動土，白宮出席典禮 | 台積電亞利桑那州園區第五階段動土 | 台積電亞利桑那州園區第五階段動土，白宮出席典禮 | 2026-12-05 06:57:28（Asia/Taipei） | 2026-12-05 | 首次收錄 | https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm<br>https://www.youtube.com/watch?v=mygLtBKgP-w<br>https://apnews.com/article/trump-tsmc-arizona-jensen-huang-nvidia-66ca03be56e2b6c5606e1bb82b4d3b06 | ccfc6c035eda |
-| Apple | Sonos 推送 27.5 版 | Sonos 推送 27.5 版，iPhone 主畫面可直接啟動播放 | 2026-12-02 23:28（Asia/Taipei） | 2026-12-05 | 首次收錄 | https://en.community.sonos.com/product-updates/2nd-dec-2026-new-sonos-app-player-updates-now-available-6935358<br>https://support.sonos.com/en/article/release-notes-sonos-app-updates | 16deefaba03b |
-| OpenAI | 與加州合作 | OpenAI 與加州合作，向合資格公部門提供 ChatGPT Enterprise 採購方案 | 2026-12-04（來源日期） | 2026-12-05 | 首次收錄 | https://openai.com/index/expanding-ai-access-california-government/ | 0943ceb3a774 |
-| GitHub | 新註冊的 GitHub Apps 與 OAuth 應用將改用到期權杖 | GitHub 宣布新註冊的 GitHub Apps 與 OAuth 應用將改用到期權杖 | 2026-12-05 06:59:55（Asia/Taipei） | 2026-12-05 | 首次收錄 | https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/ | ae48fb06fb59 |
-| Commodore 開通行動服務，Callback 8020 掀蓋手機開始出貨 | Commodore 開通行動服務 | Commodore 開通行動服務，Callback 8020 掀蓋手機開始出貨 | 2026-12-04（來源日期） | 2026-12-05 | 首次收錄 | https://www.prnewswire.com/news-releases/commodore-launches-commodore-mobile-cellular-service-as-its-callback-8020-flip-phone-starts-to-ship-in-select-territories-302957957.html<br>https://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/ | 2d804b7f69e4 |
