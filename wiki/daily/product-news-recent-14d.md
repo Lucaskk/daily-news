@@ -1,7 +1,7 @@
 ---
 title: "科技產品新聞最近 14 天比對表"
 type: product-news-ledger-recent
-updated: 2026-12-21
+updated: 2026-12-22
 status: generated
 tags: [daily-news, tech-products, deduplication, recent]
 ---
@@ -12,10 +12,20 @@ tags: [daily-news, tech-products, deduplication, recent]
 
 - 掃描日報：11 份。
 - 最近 14 天項目：110 則。
-- 日報日期範圍：2026-12-08 至 2026-12-21。
+- 日報日期範圍：2026-12-09 至 2026-12-22。
 
 | 公司 | 產品 | 更新內容 | 發佈時間 | 收錄日期 | 狀態 | 來源網址 | 比對鍵 |
 |---|---|---|---|---|---|---|---|
+| 海信在杜拜首發 PureSmart Duo 四門冰箱，配 | 21 吋螢幕 | 海信在杜拜首發 PureSmart Duo 四門冰箱，配 21 吋螢幕 | 2026-12-21 17:00:00（Asia/Taipei） | 2026-12-22 | 首次收錄 | https://www.prnewswire.com/news-releases/hisense-brings-its-social-kitchen-vision-to-life-with-global-debut-of-puresmart-duo-in-dubai-302972594.html | 47e7258b4d87 |
+| Apple | 日本公平交易委員會公布 iPhone 配件互通路線 | 日本公平交易委員會公布 iPhone 配件互通路線，規劃第三方手錶可回覆通知 | 2026-12-18（JFTC 年報日期） | 2026-12-22 | 首次收錄 | https://www.jftc.go.jp/en/pressreleases/yearly-2026/December/261218.html<br>https://www.inside.com.tw/article/43225-iphone-notification-replies-third-party-smartwatches-japan | 9eff91e9b073 |
+| 三星公布 2027 聲霸系列，旗艦 HW-Q1000J | 加入雙低音與模組化擴充 | 三星公布 2027 聲霸系列，旗艦 HW-Q1000J 加入雙低音與模組化擴充 | 2026-12-22 07:00:00（Asia/Taipei） | 2026-12-22 | 首次收錄 | https://www.engadget.com/2353144/samsung-unveils-2027-soundbar-lineup-ahead-of-ces/<br>https://www.youtube.com/watch?v=4LTI-rGQ5cU | cf1d13daabdd |
+| Volvo Cars 與吉利擬合資經營比利時根特工廠，Volvo 擬出售 | 75% 股權 | Volvo Cars 與吉利擬合資經營比利時根特工廠，Volvo 擬出售 75% 股權 | 2026-12-18 19:11:00（Asia/Taipei） | 2026-12-22 | 首次收錄 | https://www.volvocars.com/intl/media/press-releases/BED10A5F95CC3267/<br>https://www.inside.com.tw/article/43224-volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival | aec73ff19444 |
+| Meta | Muse Network | Meta 推出 Muse Network，兩位使用者的助理可協調共同計畫 | 2026-12-22 04:20:58（Asia/Taipei） | 2026-12-22 | 首次收錄 | https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/<br>https://muse.ai/blog/how-we-built-muse-network | 825e5d68996c |
+| Linux 7.4 正式 | Linux 7.4 正式發布 | Linux 7.4 正式發布，AMD 顯示卡的 HDMI 2.1 支援預設啟用 | 2026-12-22 05:42:20（Asia/Taipei） | 2026-12-22 | 首次收錄 | https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1<br>https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.4<br>https://www.phoronix.com/news/Linux-7.4-Released | e4c626325027 |
+| Google | Analytics 的 Ask Advisor 測試版可直接查 Google Trends | Google Analytics 的 Ask Advisor 測試版可直接查 Google Trends | 2026-12-21（Google 公告日期） | 2026-12-22 | 首次收錄 | https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/ | d00cdc0ff866 |
+| GitHub | 議題時間軸預覽將預設開啟 | GitHub 議題時間軸預覽將預設開啟，工作流程新增草稿狀態 | 2026-12-22 02:07:50（Asia/Taipei） | 2026-12-22 | 首次收錄 | https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/ | f31c8eb6bf07 |
+| Epic Games | 限制用 Fortnite 等自家遊戲內容訓練生成式 AI | Epic Games 預告限制用 Fortnite 等自家遊戲內容訓練生成式 AI | 2026-12-13（官方預覽文件標示日期） | 2026-12-22 | 首次收錄 | https://legal.epicgames.com/epicgames/tos/preview?eulaKey=preview_epicgames_tos<br>https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/ | c85129cfa119 |
+| Anthropic | Claude Opus 5.6 和 Sonnet 5.6 | Anthropic 發布 Claude Opus 5.6 和 Sonnet 5.6，GitHub Copilot 同日加入 | 2026-12-22 06:00:36（Asia/Taipei） | 2026-12-22 | 首次收錄 | https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6<br>https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/ | 4705e14def10 |
 | 芯原 | 芯原發表 ZSPAgent | 芯原發表 ZSPAgent，為 ZSP 數位訊號處理器加入程式生成與驗證工具 | 2026-12-17（芯原公告日期） | 2026-12-21 | 首次收錄 | https://www.verisilicon.com/en/PressRelease/ZSPAgent<br>https://www.prnewswire.com/news-releases/verisilicon-launches-zspagent-bringing-ai-driven-code-generation-and-optimization-to-dsp-application-development-302968842.html | b59b968efa34 |
 | 美國參議院通過獨立 AI 晶片出口管制套案，仍待眾議院 | 美國參議院通過獨立 AI 晶片出口管制套案 | 美國參議院通過獨立 AI 晶片出口管制套案，仍待眾議院 | 2026-12-21 03:46:38（Asia/Taipei，美聯社） | 2026-12-21 | 首次收錄 | https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac<br>https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/<br>https://mobile.aa.com.tr/en/americas/us-senate-passes-bill-to-tighten-chip-export-controls-amid-claims-of-diversion-to-china/4165357 | 4ed172be4ecb |
 | Xmax AI | X2.2 即時串流影片編輯模型 | Xmax AI 發布 X2.2 即時串流影片編輯模型 | 2026-12-19 08:00:00（Asia/Taipei，公司新聞稿） | 2026-12-21 | 首次收錄 | https://www.prnewswire.com/news-releases/xmax-ai-launches-x2-2-real-time-ai-video-model-that-edits-reality-instead-of-generating-it-302971795.html<br>https://xmax.ai/docs/capabilities/realtime-video | 8eb508420373 |
@@ -116,13 +126,3 @@ tags: [daily-news, tech-products, deduplication, recent]
 | Google | Gemini Notebook 新增漫畫工具 | Gemini Notebook 新增漫畫工具，可將筆記內容轉成圖文敘事 | 2026-12-08（來源日期） | 2026-12-09 | 首次收錄 | https://blog.google/innovation-and-ai/products/gemini-notebook/comic/ | a76b9d0db8c1 |
 | Every | 1,750 萬美元 A 輪募資 | Every 完成 1,750 萬美元 A 輪募資，投後估值 1.1 億美元 | 2026-11-25（來源日期） | 2026-12-09 | 首次收錄 | https://every.to/on-every/we-raised-17-5-million-to-make-you-and-your-team-ai-native<br>https://technews.tw/2026/12/09/ai-startup-every-secures-series-a-funding/ | 14591fca547a |
 | Canva | Cora | Canva 發布 Cora，可跨簡報、文件、網站與影片製作可編輯內容 | 2026-12-08（來源日期） | 2026-12-09 | 首次收錄 | https://www.canva.com/newsroom/news/cora-ai-creative-partner/<br>https://via.tt.se/pressmeddelande/4680806/canva-unveils-cora-a-breakthrough-in-creative-ai?lang=en&publisherId=259167<br>https://www.watch.impress.co.jp/docs/news/2162853.html<br>https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/ | 6bf414525a1a |
-| VeriSilicon | AIVP9000 影像處理 IP | VeriSilicon 發表 AIVP9000 影像處理 IP，主打 AI 降噪與 HDR 強化 | 2026-12-08 08:00:00（Asia/Taipei） | 2026-12-08 | 首次收錄 | https://www.prnewswire.com/news-releases/verisilicon-advances-ai-video-processing-with-aivp9000-redefining-the-limits-of-image-quality-by-intelligent-enhancement-302958999.html | 75d72cbca234 |
-| Reddit | 青少年帳戶防護 | Reddit 擴大青少年帳戶防護，限制成熟內容與陌生聊天邀請 | 2026-12-08 01:00:00（Asia/Taipei） | 2026-12-08 | 首次收錄 | https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit<br>https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/ | cdc8050d0ebf |
-| Park Systems | VectorScan | Park Systems 推出 VectorScan，可在相容原子力顯微鏡上量測晶圓側壁 | 2026-12-08 08:00:00（Asia/Taipei） | 2026-12-08 | 首次收錄 | https://www.prnewswire.com/news-releases/park-systems-launches-vectorscan-extending-conventional-afm-to-vertical-sidewall-metrology-for-wafer-scale-sample-302959077.html | 338c3664a283 |
-| Meta | 將個人 AI 助理 Muse | Meta 將個人 AI 助理 Muse 開放至歐盟，可在 App 或 WhatsApp 使用 | 2026-12-07 22:00:55（Asia/Taipei） | 2026-12-08 | 首次收錄 | https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/ | f83812a2d73f |
-| Light Phone III 透過 | LightOS v610 | Light Phone III 透過 LightOS v610 開放第三方工具庫 | 2026-12-07（來源日期） | 2026-12-08 | 首次收錄 | https://support.thelightphone.com/hc/en-us/articles/360031105751-Software-Versions-Change-Log<br>https://www.engadget.com/2338199/the-light-phone-iii-now-has-a-third-party-library-of-apps-and-tools/ | 5ba3aa5a5053 |
-| Google | Fitbit Edge | Google 更新 Fitbit Edge，加入自動就寢模式與更細緻的運動控制 | 2026-12-07（來源日期） | 2026-12-08 | 首次收錄 | https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-december-2026-update/<br>https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update | a89b462a8dcb |
-| Google | Labs 為 Pomelli | Google Labs 為 Pomelli 加入短片功能，可用照片與既有影片製作宣傳素材 | 2026-12-07（來源日期） | 2026-12-08 | 首次收錄 | https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/ | 30d182bfdbbb |
-| Erebor Bank | 向 AI 推論晶片業者 Positron | Erebor Bank 宣布向 AI 推論晶片業者 Positron 提供 1.25 億美元授信 | 2026-12-08 06:30:00（Asia/Taipei） | 2026-12-08 | 首次收錄 | https://www.prnewswire.com/news-releases/erebor-bank-to-provide-125-million-credit-facility-to-positron-ai-302959601.html | c1deb6266329 |
-| Blue Origin | 首輪外部融資逾 100 億美元 | Blue Origin 宣布首輪外部融資逾 100 億美元，Coatue 等參與 | 2026-12-07（來源日期） | 2026-12-08 | 首次收錄 | https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a<br>https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/<br>https://www.blueorigin.com/fr-FR/news/blue-origin-raises-more-than-10-billion-in-series-a<br>https://www.investing.com/news/stock-market-news/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation-5070315 | b2cb3c8bbd28 |
-| Amazon / AWS | 在美國測試 Kindle Author Notes | Amazon 在美國測試 Kindle Author Notes，可在段落內閱讀作者幕後註解 | 2026-12-07 23:59:58（Asia/Taipei） | 2026-12-08 | 首次收錄 | https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes<br>https://www.engadget.com/2338693/amazon-is-beta-testing-author-notes-in-the-kindle-app/ | 86adfca31c94 |
