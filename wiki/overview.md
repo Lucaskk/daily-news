@@ -2,7 +2,7 @@
 title: "Overview"
 type: overview
 created: 2026-05-24
-updated: 2026-11-10
+updated: 2026-12-25
 status: seed
 tags: [overview]
 sources: ["https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"]
@@ -19,6 +19,10 @@ sources: ["https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"]
 - 抽出持續出現的人物、組織、事件、政策、技術與市場概念。
 - 維護跨來源的矛盾、時間線、趨勢與待查問題。
 - 將重要查詢結果回寫成可累積的 wiki 頁面。
+
+## 2026-12-25 Daily News Synthesis
+
+[今日報告](daily/2026/12/2026-12-25/daily-news-2026-12-25.md) 比較三種不同的權限：Things 的本機連線可讀取完整待辦資料，雲端連線只能處理新建項目；台灣核准 TAD 路測，尚未核准一般車主使用；荷蘭法院對 Meta 智慧眼鏡的臨時裁定同時限制銷售和資料處理。後續追蹤應分別核對權限變化、測試完成後的審查及法院後續裁判。
 
 ## 2026-11-10 Daily News Synthesis
 
