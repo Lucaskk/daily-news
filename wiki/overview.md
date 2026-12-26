@@ -2,7 +2,7 @@
 title: "Overview"
 type: overview
 created: 2026-05-24
-updated: 2026-12-25
+updated: 2026-12-26
 status: seed
 tags: [overview]
 sources: ["https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"]
@@ -19,6 +19,10 @@ sources: ["https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"]
 - 抽出持續出現的人物、組織、事件、政策、技術與市場概念。
 - 維護跨來源的矛盾、時間線、趨勢與待查問題。
 - 將重要查詢結果回寫成可累積的 wiki 頁面。
+
+## 2026-12-26 Daily News Synthesis
+
+[今日報告](daily/2026/12/2026-12-26/daily-news-2026-12-26.md) 記錄三種不同的可用性變化：X 放寬長文發表權限、Arc 結束桌面服務、Rivian 僅向受邀車主推送駕駛輔助。後續追蹤分別核對 Android 開放日、資料移轉限制及車主試用擴大範圍。
 
 ## 2026-12-25 Daily News Synthesis
 
