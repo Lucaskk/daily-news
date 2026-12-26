@@ -1,7 +1,7 @@
 ---
 title: "科技產品新聞最近 14 天比對表"
 type: product-news-ledger-recent
-updated: 2026-12-24
+updated: 2026-12-25
 status: generated
 tags: [daily-news, tech-products, deduplication, recent]
 ---
@@ -10,12 +10,22 @@ tags: [daily-news, tech-products, deduplication, recent]
 
 本檔只整理產製日前 14 天的日報，可完整讀取做去重確認；不搜尋更早日報、完整歷史表或來源筆記。實際發布窗仍以當日研究截點與來源筆記判定。
 
-- 掃描日報：11 份。
-- 最近 14 天項目：110 則。
-- 日報日期範圍：2026-12-14 至 2026-12-24。
+- 掃描日報：12 份。
+- 最近 14 天項目：120 則。
+- 日報日期範圍：2026-12-14 至 2026-12-25。
 
 | 公司 | 產品 | 更新內容 | 發佈時間 | 收錄日期 | 狀態 | 來源網址 | 比對鍵 |
 |---|---|---|---|---|---|---|---|
+| Meta | 荷蘭法院下令 Meta 立即停售智慧眼鏡 | 荷蘭法院下令 Meta 立即停售智慧眼鏡，限制居民影像處理與 AI 訓練 | 2026-12-24 20:34:55（Asia/Taipei） | 2026-12-25 | 首次收錄 | https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden<br>https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands | 0cee9b8c5b7a |
+| 美國 FCC 禁止部分換牌無人機及相機進口與銷售，零售商須限期下架 | 美國 FCC 禁止部分換牌無人機及相機進口與銷售 | 美國 FCC 禁止部分換牌無人機及相機進口與銷售，零售商須限期下架 | 2026-12-22（官方發布日期） | 2026-12-25 | 首次收錄 | https://docs.fcc.gov/public/attachments/DA-26-1374A1.pdf<br>https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/ | 0aac64ce6f51 |
+| 索尼中國 | 索尼中國發表 198 克開放式監聽耳機 MDR-MV700 與 USB 解碼耳放 UAB-C200 | 索尼中國發表 198 克開放式監聽耳機 MDR-MV700 與 USB 解碼耳放 UAB-C200 | 2026-12-18（官方發布日期） | 2026-12-25 | 首次收錄 | https://www.sony.com.cn/content/sonyportal/zh-cn/cms/newscenter/product/2026/20261218-1.html<br>https://www.cool3c.com/article/254972 | af9866509344 |
+| 微星 | 微星推出 STRIKE 700 WIRELESS 8K HE | 微星推出 STRIKE 700 WIRELESS 8K HE，無線與有線模式均支援 8,000 Hz | 2026-12-15（官方發布日期） | 2026-12-25 | 首次收錄 | https://us.msi.com/news/detail/MSI-Unveils-STRIKE-700-WIRELESS-8K-HE-Magnetic-Gaming-Keyboard--Magnetic-Speed--8K-Precision--150398<br>https://www.cool3c.com/article/254891 | 5e23877dd266 |
+| 台灣核准特斯拉 TAD 道路測試，12 月 | 28 日起驗證 40 種情境 | 台灣核准特斯拉 TAD 道路測試，12 月 28 日起驗證 40 種情境 | 2026-12-24 15:53:52（Asia/Taipei） | 2026-12-25 | 首次收錄 | https://www.inside.com.tw/article/43254-tesla-tw-tad-fsd<br>https://www.motc.gov.tw/ch/app/news_list/view?id=14&module=news&serno=a9ca7987-6017-47cb-8094-f0ef233ac480 | 873924a67530 |
+| Things 3.26 | MCP 公測 | Things 3.26 開放 MCP 公測，Mac 本機與雲端連線採不同資料權限 | 2026-12-22（官方發布日期） | 2026-12-25 | 首次收錄 | https://culturedcode.com/things/blog/2026/12/hi-there-mcp/<br>https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/ | 9af3480396dc |
+| Supermicro | 4U 全快閃儲存伺服器 | Supermicro 推出 4U 全快閃儲存伺服器，原始容量最高 20 PB | 2026-12-17（官方發布日期） | 2026-12-25 | 首次收錄 | https://www.supermicro.com/hi/pressreleases/supermicro-pioneers-ultra-capacity-20pb-petascale-all-flash-storage-server-ai-data<br>https://technews.tw/2026/12/21/supermicro-petascale/ | d067dc967551 |
+| Quarterhill | 收購 Conduent 收費系統業務 | Quarterhill 完成收購 Conduent 收費系統業務，現金對價 7,000 萬美元 | 2026-12-25 01:13:00（Asia/Taipei） | 2026-12-25 | 首次收錄 | https://www.prnewswire.com/news-releases/quarterhill-completes-acquisition-of-conduent-tolling-solutions-business-302974895.html | 376aba1d9ee4 |
+| GitHub | Copilot for JetBrains | GitHub Copilot for JetBrains 加入 cron 排程與行內對話接續功能 | 2026-12-25 03:35:18（Asia/Taipei） | 2026-12-25 | 首次收錄 | https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/ | 1af62d6bc506 |
+| Actively AI | 銷售模型 ACT-1 | Actively AI 發表銷售模型 ACT-1，先由合作夥伴測試 | 2026-12-25 05:35:00（Asia/Taipei） | 2026-12-25 | 首次收錄 | https://www.prnewswire.com/news-releases/actively-ai-releases-act-1-the-first-specialized-model-for-sales-and-customer-facing-work-that-outperforms-frontier-models-302974918.html | 8202e113e08f |
 | Qualcomm | 高通更新 Adreno 驅動 | 高通更新 Adreno 驅動，修復 Snapdragon X 筆電執行語言模型效能下滑 | 2026-12-23 06:22:11（Asia/Taipei） | 2026-12-24 | 首次收錄 | https://softwarecenter.qualcomm.com/catalog/item/Windows_Graphics_Driver?osArch=ARM64&osType=Windows&version=2026.12.1<br>https://wccftech.com/qualcomm-adreno-driver-update-restores-llm-speeds/<br>https://www.cool3c.com/article/255093 | 17467163cc06 |
 | 特斯拉確認首輛 Cybercab 交付私人買家 | 特斯拉確認首輛 Cybercab 交付私人買家 | 特斯拉確認首輛 Cybercab 交付私人買家 | 2026-12-24 05:09:22（Asia/Taipei） | 2026-12-24 | 首次收錄 | https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet<br>https://www.investing.com/news/stock-market-news/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny-5102723 | 01c7278f3c2f |
 | 佰維旗下 Origin Code | Vector 120 風扇 | 佰維旗下 Origin Code 推出 Vector 120 風扇，首次跨足 PC 散熱 | 2026-12-18（Origin Code 新聞稿日期） | 2026-12-24 | 首次收錄 | https://www.origincode.com/news/vector-120-pc-cooling-fan-launch/<br>https://www.cool3c.com/article/255102 | 5bbeb10f1534 |
