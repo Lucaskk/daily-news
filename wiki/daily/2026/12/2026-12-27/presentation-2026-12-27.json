@@ -1,0 +1,246 @@
+{
+  "images": {
+    "1": {
+      "src": "https://winnipeg.citynews.ca/wp-content/blogs.dir/sites/13/2026/12/62813286a056d1039dc2dae08f21d2386a866d48e6ee4c96ee86e4ce1908bbd4.jpg",
+      "alt": "基輔遇襲報導預覽",
+      "caption": "基輔遇襲報導預覽",
+      "credit": "CityNews／美聯社",
+      "source_url": "https://winnipeg.citynews.ca/2026/12/26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/",
+      "original_url": "https://winnipeg.citynews.ca/wp-content/blogs.dir/sites/13/2026/12/62813286a056d1039dc2dae08f21d2386a866d48e6ee4c96ee86e4ce1908bbd4.jpg",
+      "rights": "媒體預覽圖，僅連結",
+      "fit": "cover"
+    },
+    "2": {
+      "src": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261226/11d0519c8c77-Israel_Palestinians_Gaza_45722--4c972.jpg",
+      "alt": "加薩攻擊報導預覽",
+      "caption": "加薩攻擊報導預覽",
+      "credit": "Arab News／美聯社",
+      "source_url": "https://www.arabnews.com/middle-east/israeli-strikes-in-gaza-kill-eight-people-palestinian-officials-say-3017848",
+      "original_url": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261226/11d0519c8c77-Israel_Palestinians_Gaza_45722--4c972.jpg",
+      "rights": "媒體預覽圖，僅連結",
+      "fit": "cover"
+    },
+    "3": {
+      "src": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798317626988-92af30cfd7c18fdc.jpg",
+      "alt": "黎巴嫩空襲報導預覽",
+      "caption": "黎巴嫩空襲報導預覽",
+      "credit": "Arab News",
+      "source_url": "https://www.arabnews.com/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-3017873",
+      "original_url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798317626988-92af30cfd7c18fdc.jpg",
+      "rights": "媒體預覽圖，僅連結",
+      "fit": "cover"
+    },
+    "6": {
+      "src": "https://www.reuters.com/resizer/v2/73DXHIP7SBOWDNKIOXE7GNEDLU.jpg?auth=61649770ab95008fa557cb5585b0f4b9026b965e4ef377d0ece188773bfb1230&height=1005&width=1920&quality=80&smart=true",
+      "alt": "孟加拉返國計畫報導預覽",
+      "caption": "孟加拉返國計畫報導預覽",
+      "credit": "路透社／The Reader",
+      "source_url": "https://thereader.ai/news/world/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it-6b2fb2dfedb5af7e7437bd92",
+      "original_url": "https://www.reuters.com/resizer/v2/73DXHIP7SBOWDNKIOXE7GNEDLU.jpg?auth=61649770ab95008fa557cb5585b0f4b9026b965e4ef377d0ece188773bfb1230&height=1005&width=1920&quality=80&smart=true",
+      "rights": "媒體預覽圖，僅連結",
+      "fit": "cover"
+    },
+    "8": {
+      "src": "https://hermes.media.static.aol.com/media/2026/12/26/48cb76b4-f6d0-3f49-9315-59f66de5621c/7a52dcde-4b11-4965-b98a-d0399eea4173.jpg",
+      "alt": "芬蘭領空事件報導預覽，非涉事軍機確認照片",
+      "caption": "芬蘭領空事件報導預覽，非涉事軍機確認照片",
+      "credit": "The Guardian／AOL",
+      "source_url": "https://www.aol.co.uk/articles/ukraine-war-briefing-finland-reports-031449000.html",
+      "original_url": "https://hermes.media.static.aol.com/media/2026/12/26/48cb76b4-f6d0-3f49-9315-59f66de5621c/7a52dcde-4b11-4965-b98a-d0399eea4173.jpg",
+      "rights": "媒體預覽圖，僅連結",
+      "fit": "cover"
+    },
+    "9": {
+      "src": "https://images.wral.com/c79e81e0-66ea-55d0-a84d-b62170f048e0?w=1200&h=630&height=630",
+      "alt": "美國風暴報導預覽",
+      "caption": "美國風暴報導預覽",
+      "credit": "WRAL／美聯社",
+      "source_url": "https://www.wral.com/news/ap/629c5-weekend-pause-in-violent-storms-as-skies-reload-for-early-week-impact-on-east-and-west-coasts/",
+      "original_url": "https://images.wral.com/c79e81e0-66ea-55d0-a84d-b62170f048e0?w=1200&h=630&height=630",
+      "rights": "媒體預覽圖，僅連結",
+      "fit": "cover"
+    },
+    "10": {
+      "src": "https://gdb.voanews.com/aba8d79a-acf5-464e-94ce-09106bf86fe1_w1200_h630.jpg",
+      "alt": "12/24 古巴北岸軍艦資料照，非官員回應當日照片",
+      "caption": "12/24 古巴北岸軍艦資料照，非官員回應當日照片",
+      "credit": "美國之音／Scott Sanfilippo",
+      "source_url": "https://www.voanews.com/a/pentagon-official-to-voa-military-movements-near-cuba-routine/8240355.html",
+      "original_url": "https://gdb.voanews.com/aba8d79a-acf5-464e-94ce-09106bf86fe1_w1200_h630.jpg",
+      "rights": "媒體預覽圖，僅連結",
+      "fit": "cover"
+    },
+    "t2": {
+      "src": "https://img.technews.tw/wp-content/uploads/2026/12/22115809/snippingtool-textmarkup.png",
+      "alt": "剪取工具文字標註示意",
+      "caption": "剪取工具文字標註示意",
+      "credit": "科技新報",
+      "source_url": "https://technews.tw/2026/12/26/microsoft-finally-brings-this-important-feature-to-the-snipping-tool/",
+      "original_url": "https://img.technews.tw/wp-content/uploads/2026/12/22115809/snippingtool-textmarkup.png",
+      "rights": "媒體預覽圖，僅連結",
+      "fit": "cover"
+    },
+    "t3": {
+      "src": "assets/gnm.png",
+      "alt": "GNM Body 模型範本圖",
+      "caption": "GNM Body 模型範本圖",
+      "credit": "Google",
+      "source_url": "https://google.github.io/GNM/body/index.html",
+      "original_url": "https://google.github.io/GNM/assets/media/body/sec2/template.png",
+      "rights": "官方公告提供的素材，來源：Google",
+      "fit": "contain"
+    },
+    "t4": {
+      "src": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/191:100/w_1280,c_limit/GettyImages-2248947426.jpg",
+      "alt": "Gemini 報導資料圖，非新介面截圖",
+      "caption": "Gemini 報導資料圖，非新介面截圖",
+      "credit": "WIRED／Getty Images",
+      "source_url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "original_url": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/191:100/w_1280,c_limit/GettyImages-2248947426.jpg",
+      "rights": "媒體預覽圖，僅連結",
+      "fit": "cover"
+    },
+    "t5": {
+      "src": "https://s.yimg.com/lo/mysterio/api/30fb5fe4351c100e4ad32b1570e70ecab1483ac6006e7783d1b27636718bbcf3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fsetn.com.tw%2F37248efb69ea0cb41a57bd0fff21430d.jpg",
+      "alt": "中華電信 5G A+ 服務報導預覽",
+      "caption": "中華電信 5G A+ 服務報導預覽",
+      "credit": "Yahoo奇摩／三立新聞網",
+      "source_url": "https://tw.news.yahoo.com/%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A15g-sa%E7%B6%B2%E8%B7%AF-5g-%E6%AD%A3%E5%BC%8F%E5%95%9F%E7%94%A8-%E9%80%99%E9%A1%9E%E4%BA%BA%E5%85%8D%E8%B2%BB-030300103.html",
+      "original_url": "https://s.yimg.com/lo/mysterio/api/30fb5fe4351c100e4ad32b1570e70ecab1483ac6006e7783d1b27636718bbcf3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fsetn.com.tw%2F37248efb69ea0cb41a57bd0fff21430d.jpg",
+      "rights": "媒體預覽圖，僅連結",
+      "fit": "cover"
+    },
+    "t6": {
+      "src": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/b68491e4-fa65-46c9-bb02-09d1b9c19a53.webp",
+      "alt": "iOS 安全更新報導預覽",
+      "caption": "iOS 安全更新報導預覽",
+      "credit": "INSIDE",
+      "source_url": "https://www.inside.com.tw/article/43228-apple-ios-27-3-1-vulnerability-fix",
+      "original_url": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/b68491e4-fa65-46c9-bb02-09d1b9c19a53.webp",
+      "rights": "媒體預覽圖，僅連結",
+      "fit": "cover"
+    },
+    "t8": {
+      "src": "assets/micro.jpg",
+      "alt": "micro1 與 OpenHands 收購公告",
+      "caption": "micro1 與 OpenHands 收購公告",
+      "credit": "micro1",
+      "source_url": "https://www.micro1.ai/blog/micro1-acquires-openhands",
+      "original_url": "https://www.micro1.ai/blog/images/micro1-acquires-openhands/og.jpg",
+      "rights": "官方公告提供的素材，來源：micro1",
+      "fit": "contain"
+    },
+    "t9": {
+      "src": "assets/st.jpg",
+      "alt": "ST Lumiere 光互連平台示意",
+      "caption": "ST Lumiere 光互連平台示意",
+      "credit": "STMicroelectronics",
+      "source_url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html",
+      "original_url": "https://newsroom.st.com/wp-content/uploads/2026/12/Lumiere-newsroom-image.jpg",
+      "rights": "官方公告提供的素材，來源：STMicroelectronics",
+      "fit": "contain"
+    },
+    "t10": {
+      "src": "https://techcrunch.com/wp-content/uploads/2026/10/php-web-bug-padlock-2300746159.jpg?resize=1200,800",
+      "alt": "資安主題示意圖，非募資現場",
+      "caption": "資安主題示意圖，非募資現場",
+      "credit": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "original_url": "https://techcrunch.com/wp-content/uploads/2026/10/php-web-bug-padlock-2300746159.jpg?resize=1200,800",
+      "rights": "媒體預覽圖，僅連結",
+      "fit": "cover"
+    }
+  },
+  "image_audit": {
+    "1": {
+      "checked_url": "https://winnipeg.citynews.ca/2026/12/26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/",
+      "status": "link_preview"
+    },
+    "2": {
+      "checked_url": "https://www.arabnews.com/middle-east/israeli-strikes-in-gaza-kill-eight-people-palestinian-officials-say-3017848",
+      "status": "link_preview"
+    },
+    "3": {
+      "checked_url": "https://www.arabnews.com/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-3017873",
+      "status": "link_preview"
+    },
+    "4": {
+      "checked_url": "https://new.streetinsider.com/Reuters/Iraq%2Bputs%2Bsecurity%2Bforces%2Bon%2Bhighest%2Balert%2Bnationwide%2Bafter%2BKataib%2BHezbollah%2Bthreats/27514841.html",
+      "status": "cover_card",
+      "reason": "source_blocked",
+      "note": "路透轉載有示威資料照圖說，但未能讀取預覽欄位，未另取內文照片。"
+    },
+    "5": {
+      "checked_url": "https://wtbx.com/2026/12/26/ethiopia-calls-sudan-border-conflict-alarming-denies-attacks-came-from-its-territory/",
+      "status": "cover_card",
+      "reason": "not_relevant",
+      "note": "WTBX 轉載的社群預覽僅為電台識別圖，路透轉載頁未取得預覽。"
+    },
+    "6": {
+      "checked_url": "https://thereader.ai/news/world/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it-6b2fb2dfedb5af7e7437bd92",
+      "status": "link_preview"
+    },
+    "7": {
+      "checked_url": "https://www.ourmidland.com/news/world/article/el-ni-o-golpea-a-esmeraldas-con-nuevas-22598203.php",
+      "status": "cover_card",
+      "reason": "source_blocked",
+      "note": "美聯社西語轉載可查內文，原頁要求 JavaScript，未取得預覽網址。"
+    },
+    "8": {
+      "checked_url": "https://www.aol.co.uk/articles/ukraine-war-briefing-finland-reports-031449000.html",
+      "status": "link_preview"
+    },
+    "9": {
+      "checked_url": "https://www.wral.com/news/ap/629c5-weekend-pause-in-violent-storms-as-skies-reload-for-early-week-impact-on-east-and-west-coasts/",
+      "status": "link_preview"
+    },
+    "10": {
+      "checked_url": "https://www.voanews.com/a/pentagon-official-to-voa-military-movements-near-cuba-routine/8240355.html",
+      "status": "link_preview"
+    },
+    "t1": {
+      "checked_url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "status": "cover_card",
+      "reason": "not_relevant",
+      "note": "GitHub 更新頁只有通用 improvements 社群圖，未展示此次新增偵測項目。"
+    },
+    "t2": {
+      "checked_url": "https://technews.tw/2026/12/26/microsoft-finally-brings-this-important-feature-to-the-snipping-tool/",
+      "status": "link_preview"
+    },
+    "t3": {
+      "checked_url": "https://google.github.io/GNM/body/index.html",
+      "status": "official_asset"
+    },
+    "t4": {
+      "checked_url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "status": "link_preview"
+    },
+    "t5": {
+      "checked_url": "https://tw.news.yahoo.com/%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A15g-sa%E7%B6%B2%E8%B7%AF-5g-%E6%AD%A3%E5%BC%8F%E5%95%9F%E7%94%A8-%E9%80%99%E9%A1%9E%E4%BA%BA%E5%85%8D%E8%B2%BB-030300103.html",
+      "status": "link_preview"
+    },
+    "t6": {
+      "checked_url": "https://www.inside.com.tw/article/43228-apple-ios-27-3-1-vulnerability-fix",
+      "status": "link_preview"
+    },
+    "t7": {
+      "checked_url": "https://www.prnewswire.com/news-releases/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e-302975041.html",
+      "status": "cover_card",
+      "reason": "no_image_in_source",
+      "note": "公司新聞稿檢查無產品圖或預覽圖，另查官方新聞室僅找到舊款十二層送樣。"
+    },
+    "t8": {
+      "checked_url": "https://www.micro1.ai/blog/micro1-acquires-openhands",
+      "status": "official_asset"
+    },
+    "t9": {
+      "checked_url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html",
+      "status": "official_asset"
+    },
+    "t10": {
+      "checked_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "status": "link_preview"
+    }
+  }
+}

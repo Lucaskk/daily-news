@@ -1,7 +1,7 @@
 ---
 title: "科技產品新聞最近 14 天比對表"
 type: product-news-ledger-recent
-updated: 2026-12-25
+updated: 2026-12-26
 status: generated
 tags: [daily-news, tech-products, deduplication, recent]
 ---
@@ -10,12 +10,22 @@ tags: [daily-news, tech-products, deduplication, recent]
 
 本檔只整理產製日前 14 天的日報，可完整讀取做去重確認；不搜尋更早日報、完整歷史表或來源筆記。實際發布窗仍以當日研究截點與來源筆記判定。
 
-- 掃描日報：12 份。
-- 最近 14 天項目：120 則。
-- 日報日期範圍：2026-12-14 至 2026-12-25。
+- 掃描日報：13 份。
+- 最近 14 天項目：130 則。
+- 日報日期範圍：2026-12-14 至 2026-12-26。
 
 | 公司 | 產品 | 更新內容 | 發佈時間 | 收錄日期 | 狀態 | 來源網址 | 比對鍵 |
 |---|---|---|---|---|---|---|---|
+| X 向免費帳號 | X 向免費帳號開放長文發表 | X 向免費帳號開放長文發表，iOS 同步推出原生編輯器 | 2026-12-25 19:02:53（Asia/Taipei） | 2026-12-26 | 首次收錄 | https://www.engadget.com/2356544/x-free-users-long-form-articles/<br>https://x.com/singhai/status/2136260380812779717 | b3df98ba8f75 |
+| Rivian 向受邀車主推送 Point to | Point | Rivian 向受邀車主推送 Point to Point，駕駛輔助延伸至市區 | 2026-12-17 03:30:20（Asia/Taipei） | 2026-12-26 | 首次收錄 | https://rivian.com/stories/point-to-point-questions-answered<br>https://www.inside.com.tw/article/43205-rivian-point-to-point-launch | 7d33c87cea20 |
+| Pool | Sign in with Photos | Pool 發表 Sign in with Photos，讓使用者按用途挑選授權照片 | 2026-12-18 01:00:00（Asia/Taipei） | 2026-12-26 | 首次收錄 | https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/<br>https://pool.day/ | cb3554e2f775 |
+| Liquid AI | 兩款 LFM3 草稿模型 | Liquid AI 發布兩款 LFM3 草稿模型，降低手機端生成等待時間 | 2026-12-22 02:12:39（Asia/Taipei） | 2026-12-26 | 首次收錄 | https://huggingface.co/blog/LiquidAI/lfm3-dflash2<br>https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2 | cc945d1d0864 |
+| Light Origins | LightManip-0 API 公測 | Light Origins 開放 LightManip-0 API 公測，供機器人廠商測試操作任務 | 2026-12-24 20:03:00（Asia/Taipei） | 2026-12-26 | 首次收錄 | https://www.prnewswire.com/news-releases/light-origins-unveils-lightmanip-0-a-general-purpose-foundation-model-for-zero-shot-manipulation-across-robots-environments-and-tasks-302974753.html<br>https://www.lightorigins.com/blog/lightmanip-0 | 02b9b1f027c6 |
+| Google | 生醫版 EmbeddingGemma | Google 發布生醫版 EmbeddingGemma，整合影像、文字與單細胞資料 | 2026-12-18 01:00:00（Asia/Taipei） | 2026-12-26 | 首次收錄 | https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/ | d06e2e42c430 |
+| GitHub | Copilot 正式整合進 Xcode 27.3 | GitHub Copilot 正式整合進 Xcode 27.3，免裝測試版 | 2026-12-17 09:09:56（Asia/Taipei） | 2026-12-26 | 首次收錄 | https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/ | 7274995e36ad |
+| Earendil | Pi Roam | Earendil 推出 Pi Roam，讓多人共用長時間運作的 AI 代理 | 2026-12-22 01:00:00（Asia/Taipei） | 2026-12-26 | 首次收錄 | https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/<br>https://pi.dev/roam | 707575a0c031 |
+| Arc 桌面瀏覽器停止運作，帳號與同步服務一併停用 | Arc 桌面瀏覽器停止運作 | Arc 桌面瀏覽器停止運作，帳號與同步服務一併停用 | 2026-12-22（官方事件日） | 2026-12-26 | 首次收錄 | https://resources.arc.net/hc/en-us/articles/44412972248471-Arc-Sunset-Key-Dates-and-What-to-Expect<br>https://www.inside.com.tw/article/43240-arc-browser-shutdown-december-22-export-tabs-import-dia-spaces-profiles-boosts-easels | 1f0206733d93 |
+| AMD | EPYC 9006 SP8 伺服器處理器進入量產 | AMD 宣布 EPYC 9006 SP8 伺服器處理器進入量產 | 2026-12-21（官方發布日期） | 2026-12-26 | 首次收錄 | https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html<br>https://www.cool3c.com/article/255125 | d74a0dcb73c9 |
 | Meta | 荷蘭法院下令 Meta 立即停售智慧眼鏡 | 荷蘭法院下令 Meta 立即停售智慧眼鏡，限制居民影像處理與 AI 訓練 | 2026-12-24 20:34:55（Asia/Taipei） | 2026-12-25 | 首次收錄 | https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden<br>https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands | 0cee9b8c5b7a |
 | 美國 FCC 禁止部分換牌無人機及相機進口與銷售，零售商須限期下架 | 美國 FCC 禁止部分換牌無人機及相機進口與銷售 | 美國 FCC 禁止部分換牌無人機及相機進口與銷售，零售商須限期下架 | 2026-12-22（官方發布日期） | 2026-12-25 | 首次收錄 | https://docs.fcc.gov/public/attachments/DA-26-1374A1.pdf<br>https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/ | 0aac64ce6f51 |
 | 索尼中國 | 索尼中國發表 198 克開放式監聽耳機 MDR-MV700 與 USB 解碼耳放 UAB-C200 | 索尼中國發表 198 克開放式監聽耳機 MDR-MV700 與 USB 解碼耳放 UAB-C200 | 2026-12-18（官方發布日期） | 2026-12-25 | 首次收錄 | https://www.sony.com.cn/content/sonyportal/zh-cn/cms/newscenter/product/2026/20261218-1.html<br>https://www.cool3c.com/article/254972 | af9866509344 |
