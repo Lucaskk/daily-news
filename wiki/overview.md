@@ -2,7 +2,7 @@
 title: "Overview"
 type: overview
 created: 2026-05-24
-updated: 2026-12-26
+updated: 2026-12-27
 status: seed
 tags: [overview]
 sources: ["https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"]
@@ -19,6 +19,10 @@ sources: ["https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"]
 - 抽出持續出現的人物、組織、事件、政策、技術與市場概念。
 - 維護跨來源的矛盾、時間線、趨勢與待查問題。
 - 將重要查詢結果回寫成可累積的 wiki 頁面。
+
+## 2026-12-27 Daily News Synthesis
+
+[今日報告](daily/2026/12/2026-12-27/daily-news-2026-12-27.md) 記錄兩項不同的資料權限變化：GitHub 擴大憑證偵測，但預設推送攔截僅涵蓋部分新項目；Google 移除個人帳號的 Gems，部分附件不會移轉。硬體方面，SK hynix 的八層 HBM4E 進入量產，與六月十二層產品送樣分屬不同階段。
 
 ## 2026-12-26 Daily News Synthesis
 
