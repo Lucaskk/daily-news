@@ -2,7 +2,7 @@
 title: "Overview"
 type: overview
 created: 2026-05-24
-updated: 2026-12-27
+updated: 2026-12-28
 status: seed
 tags: [overview]
 sources: ["https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"]
@@ -19,6 +19,10 @@ sources: ["https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"]
 - 抽出持續出現的人物、組織、事件、政策、技術與市場概念。
 - 維護跨來源的矛盾、時間線、趨勢與待查問題。
 - 將重要查詢結果回寫成可累積的 wiki 頁面。
+
+## 2026-12-28 Daily News Synthesis
+
+[今日報告](daily/2026/12/2026-12-28/daily-news-2026-12-28.md) 比較兩種代理權限變化：Gemini for Mac 向部分免費帳號開放電腦操作，Antigravity 桌面版則在同步含本機掛鉤的外掛時先暫停等候確認。美國晶片出口管制法案方面，川普改稱不簽署，仍須區分國會通過、總統表態與法律生效。
 
 ## 2026-12-27 Daily News Synthesis
 
