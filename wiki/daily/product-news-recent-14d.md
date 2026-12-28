@@ -1,7 +1,7 @@
 ---
 title: "科技產品新聞最近 14 天比對表"
 type: product-news-ledger-recent
-updated: 2026-12-26
+updated: 2026-12-27
 status: generated
 tags: [daily-news, tech-products, deduplication, recent]
 ---
@@ -10,12 +10,22 @@ tags: [daily-news, tech-products, deduplication, recent]
 
 本檔只整理產製日前 14 天的日報，可完整讀取做去重確認；不搜尋更早日報、完整歷史表或來源筆記。實際發布窗仍以當日研究截點與來源筆記判定。
 
-- 掃描日報：13 份。
-- 最近 14 天項目：130 則。
-- 日報日期範圍：2026-12-14 至 2026-12-26。
+- 掃描日報：14 份。
+- 最近 14 天項目：140 則。
+- 日報日期範圍：2026-12-14 至 2026-12-27。
 
 | 公司 | 產品 | 更新內容 | 發佈時間 | 收錄日期 | 狀態 | 來源網址 | 比對鍵 |
 |---|---|---|---|---|---|---|---|
+| 資安公司 Cyera 募得 10 | 億美元 | 資安公司 Cyera 募得 10 億美元，估值升至 200 億美元 | 2026-12-16（官方發布日期） | 2026-12-27 | 首次收錄 | https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise<br>https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/ | 173bc5ac393c |
+| 意法半導體 | 意法半導體推出 ST Lumiere 光互連平台 | 意法半導體推出 ST Lumiere 光互連平台，取得 Almae 雷射技術 | 2026-12-16 14:00:47（Asia/Taipei） | 2026-12-27 | 首次收錄 | https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html<br>https://technews.tw/2026/12/21/stmicroelectronics-st-lumiere/ | 83bdf916cff7 |
+| 中華電信啟用 5G A+ 獨立組網，首波涵蓋八都與交通樞紐 | 中華電信啟用 5G A+ 獨立組網 | 中華電信啟用 5G A+ 獨立組網，首波涵蓋八都與交通樞紐 | 2026-12-21（官方發布日期） | 2026-12-27 | 首次收錄 | https://www.cht.com.tw/home/cht/messages/2026/1221-1000?category=86F3795F01B14D7FADFD148D9FC695EA&list=%7B8DAECF69-AEF0-4F1B-B066-3306E547C0CC%7D&month=12&year=2026<br>https://tw.news.yahoo.com/%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A15g-sa%E7%B6%B2%E8%B7%AF-5g-%E6%AD%A3%E5%BC%8F%E5%95%9F%E7%94%A8-%E9%80%99%E9%A1%9E%E4%BA%BA%E5%85%8D%E8%B2%BB-030300103.html | e2c46b4389d5 |
+| micro1 簽署 | micro1 簽署收購 OpenHands 協議 | micro1 簽署收購 OpenHands 協議，交易價值超過 1 億美元 | 2026-12-21（官方發布日期） | 2026-12-27 | 首次收錄 | https://www.micro1.ai/blog/micro1-acquires-openhands<br>https://technews.tw/2026/12/22/micro1-acquires-openhands-over-100m/ | 383d5edf803f |
+| Microsoft | Windows 11 剪取工具開始測試文字標註與通知直接分享 | Windows 11 剪取工具開始測試文字標註與通知直接分享 | 2026-12-15（官方發布日期） | 2026-12-27 | 首次收錄 | https://learn.microsoft.com/en-us/windows-insider/release-notes/apps/snipping-tool<br>https://technews.tw/2026/12/26/microsoft-finally-brings-this-important-feature-to-the-snipping-tool/ | 8e38beba1f21 |
+| SK hynix | 提前量產八層 HBM4E | SK hynix 宣布提前量產八層 HBM4E，單顆容量 32 GB | 2026-12-27 07:31:00（Asia/Taipei） | 2026-12-27 | 首次收錄 | https://www.prnewswire.com/news-releases/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e-302975041.html | 8dfca6335d0d |
+| Google | 釋出 GNM Body 預覽版 | Google 釋出 GNM Body 預覽版，把身體、臉部與雙手納入同一套 3D 骨架 | 2026-12-21（官方發布日期） | 2026-12-27 | 首次收錄 | https://github.com/google/gnm/blob/main/README.md<br>https://google.github.io/GNM/body/index.html<br>https://www.inside.com.tw/article/43258-google-gnm-body-preview-open-source-parametric-human-model-pytorch-tensorflow | e8f8a285db69 |
+| Google | 移除個人帳號的 Gemini Gems | Google 移除個人帳號的 Gemini Gems，既有指令轉為 Skills | 2026-12-17（官方事件日） | 2026-12-27 | 首次收錄 | https://support.google.com/gemini/answer/18560919?hl=en<br>https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/ | 4f30e24c07d1 |
+| GitHub | Anthropic 與 Baseten 憑證偵測 | GitHub 新增 Anthropic 與 Baseten 憑證偵測，推送保護擴及 Anthropic | 2026-12-27 04:43:11（Asia/Taipei） | 2026-12-27 | 首次收錄 | https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/ | b9d9cca3fcf8 |
+| Apple | iOS 與 iPadOS 27.3.1 | Apple 發布 iOS 與 iPadOS 27.3.1，修補三項安全問題 | 2026-12-21（官方發布日期） | 2026-12-27 | 首次收錄 | https://support.apple.com/en-ae/150281<br>https://www.inside.com.tw/article/43228-apple-ios-27-3-1-vulnerability-fix | b154e050263a |
 | X 向免費帳號 | X 向免費帳號開放長文發表 | X 向免費帳號開放長文發表，iOS 同步推出原生編輯器 | 2026-12-25 19:02:53（Asia/Taipei） | 2026-12-26 | 首次收錄 | https://www.engadget.com/2356544/x-free-users-long-form-articles/<br>https://x.com/singhai/status/2136260380812779717 | b3df98ba8f75 |
 | Rivian 向受邀車主推送 Point to | Point | Rivian 向受邀車主推送 Point to Point，駕駛輔助延伸至市區 | 2026-12-17 03:30:20（Asia/Taipei） | 2026-12-26 | 首次收錄 | https://rivian.com/stories/point-to-point-questions-answered<br>https://www.inside.com.tw/article/43205-rivian-point-to-point-launch | 7d33c87cea20 |
 | Pool | Sign in with Photos | Pool 發表 Sign in with Photos，讓使用者按用途挑選授權照片 | 2026-12-18 01:00:00（Asia/Taipei） | 2026-12-26 | 首次收錄 | https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/<br>https://pool.day/ | cb3554e2f775 |

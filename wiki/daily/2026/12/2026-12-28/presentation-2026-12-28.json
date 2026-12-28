@@ -1,0 +1,222 @@
+{
+  "images": {
+    "1": {
+      "src": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/27/97cf88b3-a070-4c3f-a155-113f2f54dacc/thumbnail/1200x630/be95b40bca5e6bfa19debe29ab16fce4/gettyimages-2310719563.jpg",
+      "alt": "川普資料照",
+      "caption": "川普資料照",
+      "credit": "CBS News／Getty Images",
+      "source_url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/",
+      "original_url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/27/97cf88b3-a070-4c3f-a155-113f2f54dacc/thumbnail/1200x630/be95b40bca5e6bfa19debe29ab16fce4/gettyimages-2310719563.jpg",
+      "rights": "媒體預覽圖，僅連結",
+      "fit": "cover"
+    },
+    "2": {
+      "src": "https://vancouver.citynews.ca/wp-content/blogs.dir/sites/9/2026/12/e2039895d40bb59325fa8927f6065927eff4b79cf100560b89ecb2626db8d6fd.jpg",
+      "alt": "烏克蘭戰事報導配圖",
+      "caption": "烏克蘭戰事報導配圖",
+      "credit": "CityNews／美聯社",
+      "source_url": "https://vancouver.citynews.ca/2026/12/27/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/",
+      "original_url": "https://vancouver.citynews.ca/wp-content/blogs.dir/sites/9/2026/12/e2039895d40bb59325fa8927f6065927eff4b79cf100560b89ecb2626db8d6fd.jpg",
+      "rights": "媒體預覽圖，僅連結",
+      "fit": "cover"
+    },
+    "3": {
+      "src": "https://assets.maestronewsroom.com/media/system/proxies/d3371026-2ef8-431a-a95a-279ca32662ca.webp",
+      "alt": "黎巴嫩真主黨指揮官遇襲報導配圖",
+      "caption": "黎巴嫩真主黨指揮官遇襲報導配圖",
+      "credit": "Arab News",
+      "source_url": "https://www.arabnews.pk/middle-east/hezbollah-says-commanders-killing-will-have-dangerous-consequences-vows-more-protests-3011173",
+      "original_url": "https://assets.maestronewsroom.com/media/system/proxies/d3371026-2ef8-431a-a95a-279ca32662ca.webp",
+      "rights": "媒體預覽圖，僅連結",
+      "fit": "cover"
+    },
+    "5": {
+      "src": "https://i.abcnewsfe.com/a/96c52244-98b1-4cda-aa99-496cd800bfd6/wirestory_138c48e208b6eb7d3f000722a7a5308c_16x9.jpg?w=1600",
+      "alt": "厄瓜多沿海洪災與船難報導配圖",
+      "caption": "厄瓜多沿海洪災與船難報導配圖",
+      "credit": "ABC News／美聯社",
+      "source_url": "https://abcnews.com/International/wireStory/6-killed-boat-capsizes-off-ecuadors-coast-heavy-139197961",
+      "original_url": "https://i.abcnewsfe.com/a/96c52244-98b1-4cda-aa99-496cd800bfd6/wirestory_138c48e208b6eb7d3f000722a7a5308c_16x9.jpg?w=1600",
+      "rights": "媒體預覽圖，僅連結",
+      "fit": "cover"
+    },
+    "6": {
+      "src": "https://lahoremirror.com/wp-content/uploads/2026/12/CVJLEPRWPRK5PEQ3HT77FOPAOE.webp",
+      "alt": "哈西娜返國計畫報導配圖",
+      "caption": "哈西娜返國計畫報導配圖",
+      "credit": "Lahore Mirror／路透社",
+      "source_url": "https://lahoremirror.com/indias-west-bengal-promises-security-for-sheikh-hasina-bangladesh-vows-to-arrest-her/",
+      "original_url": "https://lahoremirror.com/wp-content/uploads/2026/12/CVJLEPRWPRK5PEQ3HT77FOPAOE.webp",
+      "rights": "媒體預覽圖，僅連結",
+      "fit": "cover"
+    },
+    "7": {
+      "src": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/27/c0b3ff96-5038-4260-81eb-62208f1ed1f1/thumbnail/1200x630/4e633a8a89fb296956a59c62f641a1ae/gettyimages-2310851909.jpg",
+      "alt": "特拉維夫示威報導配圖",
+      "caption": "特拉維夫示威報導配圖",
+      "credit": "CBS News／AFP",
+      "source_url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
+      "original_url": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/27/c0b3ff96-5038-4260-81eb-62208f1ed1f1/thumbnail/1200x630/4e633a8a89fb296956a59c62f641a1ae/gettyimages-2310851909.jpg",
+      "rights": "媒體預覽圖，僅連結",
+      "fit": "cover"
+    },
+    "8": {
+      "src": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-17T181208Z_959225504_RC237PANVP6E_RTRMADP_3_IRAN-CRISIS-HORMUZ.jpg",
+      "alt": "12 月 13 日荷姆茲海峽船舶資料照，非本次遇襲現場",
+      "caption": "12 月 13 日荷姆茲海峽船舶資料照，非本次遇襲現場",
+      "credit": "gCaptain／路透社",
+      "source_url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/",
+      "original_url": "https://gcaptain.com/wp-content/uploads/2026/12/2026-12-17T181208Z_959225504_RC237PANVP6E_RTRMADP_3_IRAN-CRISIS-HORMUZ.jpg",
+      "rights": "媒體預覽圖，僅連結",
+      "fit": "cover"
+    },
+    "10": {
+      "src": "https://cdn.i24news.tv/uploads/2c/43/39/ec/5d/08/90/f9/55/12/fa/44/fd/6b/80/a5/2c4339ec5d0890f95512fa44fd6b80a5.jpg",
+      "alt": "敘利亞南部供水站事件報導配圖",
+      "caption": "敘利亞南部供水站事件報導配圖",
+      "credit": "i24NEWS",
+      "source_url": "https://www.i24news.tv/en/news/middle-east/levant-turkey/artc-israeli-shelling-knocks-out-water-station-serving-15-000-in-southern-syria-damascus-says",
+      "original_url": "https://cdn.i24news.tv/uploads/2c/43/39/ec/5d/08/90/f9/55/12/fa/44/fd/6b/80/a5/2c4339ec5d0890f95512fa44fd6b80a5.jpg",
+      "rights": "媒體預覽圖，僅連結",
+      "fit": "cover"
+    },
+    "t1": {
+      "src": "https://www.engadget.com/img/gallery/google-makes-geminis-ability-to-do-repetitive-tasks-on-mac-available-to-free-users/l-intro-1797390731.jpg",
+      "alt": "Gemini for Mac 功能報導配圖",
+      "caption": "Gemini for Mac 功能報導配圖",
+      "credit": "Engadget",
+      "source_url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+      "original_url": "https://www.engadget.com/img/gallery/google-makes-geminis-ability-to-do-repetitive-tasks-on-mac-available-to-free-users/l-intro-1797390731.jpg",
+      "rights": "媒體預覽圖，僅連結",
+      "fit": "cover"
+    },
+    "t5": {
+      "src": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/22/35634743.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=854&sl=W&fw=1050&exp=3600",
+      "alt": "JR 九州掃碼乘車報導配圖",
+      "caption": "JR 九州掃碼乘車報導配圖",
+      "credit": "經濟日報",
+      "source_url": "https://money.udn.com/money/story/5720/9955260?from=edn_next_story",
+      "original_url": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/22/35634743.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=854&sl=W&fw=1050&exp=3600",
+      "rights": "媒體預覽圖，僅連結",
+      "fit": "cover"
+    },
+    "t7": {
+      "src": "https://i.guim.co.uk/img/media/226b55bd09ada7567f518c514f893ec0bf561438/508_76_4072_3258/master/4072.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0e1ec009538ebfc72a0ecb4e15efe79a",
+      "alt": "Vodafone 英國業務資料照",
+      "caption": "Vodafone 英國業務資料照",
+      "credit": "衛報",
+      "source_url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+      "original_url": "https://i.guim.co.uk/img/media/226b55bd09ada7567f518c514f893ec0bf561438/508_76_4072_3258/master/4072.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0e1ec009538ebfc72a0ecb4e15efe79a",
+      "rights": "媒體預覽圖，僅連結",
+      "fit": "cover"
+    },
+    "t8": {
+      "src": "assets/free.jpg",
+      "alt": "Freebuff 募資公告配圖",
+      "caption": "Freebuff 募資公告配圖",
+      "credit": "Freebuff",
+      "source_url": "https://freebuff.com/blog/we-raised-15m-to-keep-ai-free",
+      "original_url": "https://freebuff.com/press/series-a-og.jpg",
+      "rights": "Freebuff 官方募資公告素材，出處：Freebuff",
+      "fit": "contain"
+    }
+  },
+  "image_audit": {
+    "1": {
+      "checked_url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/",
+      "status": "link_preview"
+    },
+    "2": {
+      "checked_url": "https://vancouver.citynews.ca/2026/12/27/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/",
+      "status": "link_preview"
+    },
+    "3": {
+      "checked_url": "https://www.arabnews.pk/middle-east/hezbollah-says-commanders-killing-will-have-dangerous-consequences-vows-more-protests-3011173",
+      "status": "link_preview"
+    },
+    "4": {
+      "checked_url": "https://new.streetinsider.com/Reuters/Sudan%2Bsays%2Bit%2Brecalled%2Bambassador%2Bin%2BEthiopias%2BAddis%2BAbaba%2Bafter%2Bborder%2Bconflict/27514934.html",
+      "status": "cover_card",
+      "reason": "source_blocked",
+      "note": "路透社轉載頁未能讀取預覽圖，文字另由搜尋結果核實。"
+    },
+    "5": {
+      "checked_url": "https://abcnews.com/International/wireStory/6-killed-boat-capsizes-off-ecuadors-coast-heavy-139197961",
+      "status": "link_preview"
+    },
+    "6": {
+      "checked_url": "https://lahoremirror.com/indias-west-bengal-promises-security-for-sheikh-hasina-bangladesh-vows-to-arrest-her/",
+      "status": "link_preview"
+    },
+    "7": {
+      "checked_url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
+      "status": "link_preview"
+    },
+    "8": {
+      "checked_url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/",
+      "status": "link_preview"
+    },
+    "9": {
+      "checked_url": "https://new.streetinsider.com/Reuters/Iraq%2Bappoints%2Bnew%2Bnavy%2Band%2Bair%2Bdefence%2Bcommanders%2Bamid%2Bheightened%2Bsecurity%2Balert/27514907.html",
+      "status": "cover_card",
+      "reason": "source_blocked",
+      "note": "路透社轉載頁未能讀取預覽圖，另以搜尋結果核對任命內容。"
+    },
+    "10": {
+      "checked_url": "https://www.i24news.tv/en/news/middle-east/levant-turkey/artc-israeli-shelling-knocks-out-water-station-serving-15-000-in-southern-syria-damascus-says",
+      "status": "link_preview"
+    },
+    "t1": {
+      "checked_url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+      "status": "link_preview"
+    },
+    "t2": {
+      "checked_url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
+      "status": "cover_card",
+      "reason": "not_relevant",
+      "note": "版本公告僅有通用新版本圖卡，非 3.23 功能畫面。"
+    },
+    "t3": {
+      "checked_url": "https://www.prnewswire.com/news-releases/appy-pie-launches-on-chatgpt-and-claude-bringing-native-app-building-into-ai-conversations-302971835.html",
+      "status": "cover_card",
+      "reason": "not_relevant",
+      "note": "新聞稿預覽為 Appy Pie 標誌，未附外掛操作圖。"
+    },
+    "t4": {
+      "checked_url": "https://discuss.ai.google.dev/t/antigravity-updates-this-week-dec-22-24-app-2-43-and-cli-1-6-4/217563",
+      "status": "cover_card",
+      "reason": "not_relevant",
+      "note": "Google 開發者論壇預覽與網站圖示相同，非同步功能畫面。"
+    },
+    "t5": {
+      "checked_url": "https://money.udn.com/money/story/5720/9955260?from=edn_next_story",
+      "status": "link_preview"
+    },
+    "t6": {
+      "checked_url": "https://www.prnewswire.com/news-releases/everthine-brings-its-interactive-3d-ai-companion-to-ces-2027-302966377.html",
+      "status": "cover_card",
+      "reason": "not_relevant",
+      "note": "新聞稿配圖為品牌及展覽宣傳，非上架 App 操作畫面。"
+    },
+    "t7": {
+      "checked_url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+      "status": "link_preview"
+    },
+    "t8": {
+      "checked_url": "https://freebuff.com/blog/we-raised-15m-to-keep-ai-free",
+      "status": "official_asset"
+    },
+    "t9": {
+      "checked_url": "https://www.prnewswire.com/news-releases/artly-closes-8-8-million-funding-round-bringing-total-investment-to-23-million-302970249.html",
+      "status": "cover_card",
+      "reason": "not_relevant",
+      "note": "新聞稿只提供 Artly 標誌，未附本輪部署照片。"
+    },
+    "t10": {
+      "checked_url": "https://www.prnewswire.com/news-releases/fullcast-raises-34m-to-accelerate-ai-native-revenue-platform-strategy-and-strategic-acquisitions-302968423.html",
+      "status": "cover_card",
+      "reason": "not_relevant",
+      "note": "新聞稿配圖為 Fullcast 標誌，未見平台操作圖。"
+    }
+  }
+}
