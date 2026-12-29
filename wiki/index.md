@@ -2,13 +2,15 @@
 title: "Knowledge Base Index"
 type: overview
 created: 2026-05-24
-updated: 2026-12-28
+updated: 2026-12-29
 status: seed
 tags: [index]
 sources: []
 ---
 
 # Knowledge Base Index
+
+- [2026-12-29 每日新聞](daily/2026/12/2026-12-29/daily-news-2026-12-29.md)：科技 10 則、全球 10 則。[簡報](daily/2026/12/2026-12-29/slides-2026-12-29.html) · [來源筆記](daily/2026/12/2026-12-29/source-notes-2026-12-29.md)
 
 - [2026-12-28 每日新聞](daily/2026/12/2026-12-28/daily-news-2026-12-28.md)：科技 10 則、全球 10 則。[簡報](daily/2026/12/2026-12-28/slides-2026-12-28.html) · [來源筆記](daily/2026/12/2026-12-28/source-notes-2026-12-28.md)
 

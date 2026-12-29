@@ -2,7 +2,7 @@
 title: "Overview"
 type: overview
 created: 2026-05-24
-updated: 2026-12-28
+updated: 2026-12-29
 status: seed
 tags: [overview]
 sources: ["https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"]
@@ -19,6 +19,10 @@ sources: ["https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"]
 - 抽出持續出現的人物、組織、事件、政策、技術與市場概念。
 - 維護跨來源的矛盾、時間線、趨勢與待查問題。
 - 將重要查詢結果回寫成可累積的 wiki 頁面。
+
+## 2026-12-29 Daily News Synthesis
+
+[今日報告](daily/2026/12/2026-12-29/daily-news-2026-12-29.md) 記錄 GitHub Copilot 雲端操作與 PR 附件預覽兩項不同功能：前者可回傳測試畫面，後者把證據連到特定提交。全球方面，美軍空襲哈瓦那後古巴宣布斷交；芬蘭取得俄方對越境飛彈的確認，但故障原因仍待調查。
 
 ## 2026-12-28 Daily News Synthesis
 
