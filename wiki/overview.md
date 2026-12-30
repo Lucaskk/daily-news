@@ -2,7 +2,7 @@
 title: "Overview"
 type: overview
 created: 2026-05-24
-updated: 2026-12-29
+updated: 2026-12-30
 status: seed
 tags: [overview]
 sources: ["https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"]
@@ -19,6 +19,10 @@ sources: ["https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"]
 - 抽出持續出現的人物、組織、事件、政策、技術與市場概念。
 - 維護跨來源的矛盾、時間線、趨勢與待查問題。
 - 將重要查詢結果回寫成可累積的 wiki 頁面。
+
+## 2026-12-30 Daily News Synthesis
+
+[今日報告](daily/2026/12/2026-12-30/daily-news-2026-12-30.md) 區分兩起資料事件：MyData 涉及可能遭不當讀取的戶籍資料，Google 則確認兩款 Gemini 模型部分程式碼遭複製，未見使用者資料遭存取的跡象。古巴空襲後，安理會未採取行動，美方縮小禁飛區但航班尚未全面恢復。
 
 ## 2026-12-29 Daily News Synthesis
 
