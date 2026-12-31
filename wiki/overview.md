@@ -2,7 +2,7 @@
 title: "Overview"
 type: overview
 created: 2026-05-24
-updated: 2026-12-30
+updated: 2026-12-31
 status: seed
 tags: [overview]
 sources: ["https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"]
@@ -19,6 +19,10 @@ sources: ["https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"]
 - 抽出持續出現的人物、組織、事件、政策、技術與市場概念。
 - 維護跨來源的矛盾、時間線、趨勢與待查問題。
 - 將重要查詢結果回寫成可累積的 wiki 頁面。
+
+## 2026-12-31 Daily News Synthesis
+
+[今日報告](daily/2026/12/2026-12-31/daily-news-2026-12-31.md) 記錄 AI 工具的使用權限變化：GitHub 對部分企業開放 GPT-Ada 私人預覽，韓國個資委員會則建議 AI 代理只取得完成任務所需的權限。俄烏已完成首批各 350 人的戰俘交接；哈瓦那恢復部分貨運和包機，定期航班仍受限制。
 
 ## 2026-12-30 Daily News Synthesis
 
