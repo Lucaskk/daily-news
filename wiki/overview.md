@@ -2,7 +2,7 @@
 title: "Overview"
 type: overview
 created: 2026-05-24
-updated: 2026-12-31
+updated: 2027-01-01
 status: seed
 tags: [overview]
 sources: ["https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"]
@@ -19,6 +19,10 @@ sources: ["https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"]
 - 抽出持續出現的人物、組織、事件、政策、技術與市場概念。
 - 維護跨來源的矛盾、時間線、趨勢與待查問題。
 - 將重要查詢結果回寫成可累積的 wiki 頁面。
+
+## 2027-01-01 Daily News Synthesis
+
+[今日報告](daily/2027/01/2027-01-01/daily-news-2027-01-01.md) 區分加州兩類年齡限制：Apple 新帳號下載 18+ App 須確認年齡，聯邦法院則拒絕暫停未滿 16 歲者的社群功能限制。俄烏完成第二批各 350 人的交接，停火期間仍互控違規。
 
 ## 2026-12-31 Daily News Synthesis
 
