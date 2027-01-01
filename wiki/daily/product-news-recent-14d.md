@@ -1,7 +1,7 @@
 ---
 title: "科技產品新聞最近 14 天比對表"
 type: product-news-ledger-recent
-updated: 2026-12-30
+updated: 2026-12-31
 status: generated
 tags: [daily-news, tech-products, deduplication, recent]
 ---
@@ -12,10 +12,20 @@ tags: [daily-news, tech-products, deduplication, recent]
 
 - 掃描日報：14 份。
 - 最近 14 天項目：140 則。
-- 日報日期範圍：2026-12-17 至 2026-12-30。
+- 日報日期範圍：2026-12-18 至 2026-12-31。
 
 | 公司 | 產品 | 更新內容 | 發佈時間 | 收錄日期 | 狀態 | 來源網址 | 比對鍵 |
 |---|---|---|---|---|---|---|---|
+| 韓國公布 AI 代理個資指南，要求業者限縮權限並讓用戶管理記憶 | 韓國公布 AI 代理個資指南 | 韓國公布 AI 代理個資指南，要求業者限縮權限並讓用戶管理記憶 | 2026-12-28（官方發布日期） | 2026-12-31 | 首次收錄 | https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=&nttId=12762<br>https://techorange.com/2026/12/30/south-korea-pipc-agentic-ai-privacy-guide/ | bfbc50afaabe |
+| Xiaomi | 小米公布 Xiaomi-Robotics-2 | 小米公布 Xiaomi-Robotics-2，48 項開放任務測試成功率為 54.2% | 2026-12-30 17:00:47（Asia/Taipei） | 2026-12-31 | 首次收錄 | https://robotics.xiaomi.com/xiaomi-robotics-2.html<br>https://technews.tw/2026/12/30/xiaomi-unveils-next-generation-general-purpose-robotics-model/<br>https://roboticsdaily.robotshop.com/capsules/xiaomi-robotics-2-release-2026-12/ | f53f900e70d4 |
+| Snap 與美國檢察長達成協議，擬限制青少年每日使用時間並調整帳號預設值 | Snap 與美國檢察長達成協議 | Snap 與美國檢察長達成協議，擬限制青少年每日使用時間並調整帳號預設值 | 2026-12-30 23:23:46（Asia/Taipei） | 2026-12-31 | 首次收錄 | https://newsroom.snap.com/snap-attorneys-general-new-protections-for-teens-on-snapchat?lang=en-US<br>https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement | 6a0b1699644d |
+| Pixelcut | 去背模型 v4 | Pixelcut 推出去背模型 v4，標準 API 每張降至 0.02 美元 | 2026-12-31 05:37:00（Asia/Taipei） | 2026-12-31 | 首次收錄 | https://www.prnewswire.com/news-releases/pixelcut-launches-background-remover-v4-and-cuts-api-pricing-by-60-302976635.html | b1a0941d3501 |
+| OpenAI | 在更嚴格條件下恢復內部模型 EIM-1 測試 | OpenAI 在更嚴格條件下恢復內部模型 EIM-1 測試 | 2026-12-24 18:50:37（Asia/Taipei） | 2026-12-31 | 首次收錄 | https://openai.com/safety-alignment/misalignment-reports/<br>https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident | 1254a003a0b9 |
+| Google | 通知 Pixel 10 與 11 用戶 | Google 通知 Pixel 10 與 11 用戶，Camera Coach 將於 1 月 31 日移除 | 2026-12-30 19:00:48（Asia/Taipei） | 2026-12-31 | 首次收錄 | https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature<br>https://tech.yahoo.com/ai/gemini/articles/google-issues-30-day-warning-155535027.html | 2c5012f83e77 |
+| GitHub | 企業公開監控新增非特定服務商的機密外洩警示 | GitHub 企業公開監控新增非特定服務商的機密外洩警示 | 2026-12-23 01:03:34（Asia/Taipei） | 2026-12-31 | 首次收錄 | https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/ | b1598f5b0113 |
+| GitHub | Copilot 向部分企業客戶開放 GPT-Ada 私人預覽 | GitHub Copilot 向部分企業客戶開放 GPT-Ada 私人預覽 | 2026-12-21 22:43:59（Asia/Taipei） | 2026-12-31 | 首次收錄 | https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/ | 2bf5e8689503 |
+| OpenAI | Firecrawl 為 ChatGPT 與 Claude 新增人物搜尋 | Firecrawl 為 ChatGPT 與 Claude 新增人物搜尋 | 2026-12-28（官方發布日期） | 2026-12-31 | 首次收錄 | https://www.firecrawl.dev/changelog/people-search<br>https://www.inside.com.tw/article/43285-firecrawl-people-search-chatgpt-claude-250-million-profiles-65-providers-alexandria | 8354ec32f2b0 |
+| Google | Catch | Catch 開放 iOS 與 Android 用戶分享方便通話的時段 | 2026-12-29 22:00:00（Asia/Taipei） | 2026-12-31 | 首次收錄 | https://www.globenewswire.com/news-release/2026/12/29/3428046/0/en/catch-makes-the-phone-app-smart.html<br>https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks | ab401f869ae7 |
 | 緯謙 | 緯謙推出 WiMaaS | 緯謙推出 WiMaaS，企業可使用國網中心算力與多款 AI 模型 | 2026-12-21（官方發布日期） | 2026-12-30 | 首次收錄 | https://www.wiadvance.com/news-article/20261212-wimaas/<br>https://techorange.com/2026/12/22/wiadvance-wimaas-sovereign-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss | 6319dde8d7b0 |
 | 數發部公布 MyData 事件範圍，458,986 戶資料可能遭不當讀取 | 數發部公布 MyData 事件範圍 | 數發部公布 MyData 事件範圍，458,986 戶資料可能遭不當讀取 | 2026-12-29 07:26:52（Asia/Taipei） | 2026-12-30 | 首次收錄 | https://moda.gov.tw/press/press-releases/21940<br>https://infosecu.technews.tw/2026/12/29/mydata-data-breach-security-incident-ministry-of-information-and-communications-450000-household-registration-data-may-be-improperly-downloaded/ | 729dc415ec5c |
 | 學術出版平台 Valency 募得 620 | 萬美元種子資金 | 學術出版平台 Valency 募得 620 萬美元種子資金 | 2026-12-17 04:40（Asia/Taipei） | 2026-12-30 | 首次收錄 | https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/<br>https://dealroom.co/news/182621-valency-raises-6-2m-for-an-ai-era-research-platform-independent-of-the-l/<br>https://technews.tw/2026/12/23/valency-raises-6-2-million-for-a-research-platform-independent-of-the-ai-labs/ | dcb5bab8888a |
@@ -146,13 +156,3 @@ tags: [daily-news, tech-products, deduplication, recent]
 | GitHub | 的 PR 概覽預覽新增重跑失敗檢查與撤銷審查 | GitHub 的 PR 概覽預覽新增重跑失敗檢查與撤銷審查 | 2026-12-18 04:17:50（Asia/Taipei） | 2026-12-18 | 首次收錄 | https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/ | a7e96f947aa8 |
 | GitHub | Copilot 新增個人 dotfiles 同步 | GitHub Copilot 新增個人 dotfiles 同步，雲端工作階段可沿用技能與指令 | 2026-12-18 01:45:23（Asia/Taipei） | 2026-12-18 | 首次收錄 | https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/ | 218d7d8ae69a |
 | Dyson | HushJet BP10、MP01 在台開賣 | Dyson HushJet BP10、MP01 在台開賣，兩款面向不同空間 | 2026-12-16 12:00:00（Asia/Taipei） | 2026-12-18 | 首次收錄 | https://shop.dyson.tw/promotions/latest-offers/dyson-hushjet-purifier-compact<br>https://www.cool3c.com/article/254954<br>https://aws.feds.com.tw/tw/1/Event/Detail/33780?EntryPoint=activity_list_web&Source=Website<br>https://www.havefunytchannel.com/dyson-hushjet-bp10-mp01-taiwan-price/ | 3c35e7d6e205 |
-| Spotify | Audiobooks+ 增加每月 30 小時選項與不限時書目 | Spotify Audiobooks+ 增加每月 30 小時選項與不限時書目 | 2026-12-15 18:57:27（Asia/Taipei） | 2026-12-17 | 首次收錄 | https://newsroom.spotify.com/2026-12-15/audiobooks-plus-unlimited-listening-updates/<br>https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/ | 1e5a82e6f13f |
-| Qualcomm | 自 Stellantis 收購 aiMotive | Qualcomm 完成自 Stellantis 收購 aiMotive，擴充 Snapdragon Ride 技術 | 2026-12-15（官方發布日期） | 2026-12-17 | 首次收錄 | https://www.qualcomm.com/news/releases/2026/12/-qualcomm-completes-aimotive-acquisition--building-on-snapdragon<br>https://www.cool3c.com/article/254929 | 4e89e35acaec |
-| Apple | Micron 與 Apple 簽署約 85 億美元承諾 | Micron 與 Apple 簽署約 85 億美元承諾，規劃在維州生產 5G 數據機記憶體 | 2026-12-16（官方發布日期） | 2026-12-17 | 首次收錄 | https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ | 4e5fbfbfae8c |
-| Meta | Muse Image 2 與 Muse Video 2 | Meta 推出 Muse Image 2 與 Muse Video 2，短片可同步生成聲音 | 2026-12-16 18:00:38（Asia/Taipei） | 2026-12-17 | 首次收錄 | https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/<br>https://www.testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis/ | c138092ff084 |
-| Hugging Face | 釋出 Tokenizers 1.0 | Hugging Face 釋出 Tokenizers 1.0，加入 WebAssembly 綁定 | 2026-12-16（官方發布日期） | 2026-12-17 | 首次收錄 | https://huggingface.co/blog/tokenizers-v1-release | 9f7d962b0fb6 |
-| Google | 同意支付 10 億美元和解 | Google 同意支付 10 億美元和解，FTC 要求家長和校方能關閉搜尋 AI | 2026-12-17 01:29:30（Asia/Taipei） | 2026-12-17 | 首次收錄 | https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law<br>https://apnews.com/article/39f1e77e7fe235b8b00e10af06ef8b27<br>https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/<br>https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-AlphabetInc-Complaint.pdf | 7abea8700309 |
-| GitHub | Copilot App 公開預覽 MCP Apps | GitHub Copilot App 公開預覽 MCP Apps，可在對話內操作圖表和表單 | 2026-12-17 00:50:08（Asia/Taipei） | 2026-12-17 | 首次收錄 | https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/ | 8d08978fb2b3 |
-| Google | Gemini Notebook | Gemini Notebook 開放沉浸式音訊概覽測試 | 2026-12-16（官方發布日期） | 2026-12-17 | 首次收錄 | https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/ | 93c646e8e079 |
-| Apple | Home Collection 首批 LG 智慧家庭配件開賣 | Apple Home Collection 首批 LG 智慧家庭配件開賣 | 2026-12-16（官方發布日期） | 2026-12-17 | 首次收錄 | https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/ | 69f464f58855 |
-| Amazon / AWS | 在手機版 Photos 整合 Alexa | Amazon 在手機版 Photos 整合 Alexa，首波面向美國訂戶 | 2026-12-17 04:06:29（Asia/Taipei） | 2026-12-17 | 首次收錄 | https://www.aboutamazon.com/news/amazon-prime/how-to-use-amazon-photos-storage<br>https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search | 9adad5611911 |
