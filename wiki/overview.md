@@ -2,7 +2,7 @@
 title: "Overview"
 type: overview
 created: 2026-05-24
-updated: 2027-01-01
+updated: 2027-01-02
 status: seed
 tags: [overview]
 sources: ["https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"]
@@ -19,6 +19,10 @@ sources: ["https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"]
 - 抽出持續出現的人物、組織、事件、政策、技術與市場概念。
 - 維護跨來源的矛盾、時間線、趨勢與待查問題。
 - 將重要查詢結果回寫成可累積的 wiki 頁面。
+
+## 2027-01-02 Daily News Synthesis
+
+[今日報告](daily/2027/01/2027-01-02/daily-news-2027-01-02.md) 區分兩項資料事件：Plaud 的錄音與逐字稿遭未授權存取，Anthropic 則誤將標題和部分定位資料傳給防詐供應商。英國開始依出生日期限制菸草銷售，歐盟則就台海現狀與航運安全表態。
 
 ## 2027-01-01 Daily News Synthesis
 
